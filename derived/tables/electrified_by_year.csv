@@ -1,85 +1,88 @@
-scope,year,fuel,vehicles,basis
-Montréal,2011,H,2418,inferred
-Montréal,2012,H,3356,inferred
-Montréal,2013,H,4126,inferred
-Montréal,2014,H,4874,inferred
-Montréal,2015,H,5630,inferred
-Montréal,2016,H,6661,inferred
-Montréal,2017,H,8336,published
-Montréal,2018,H,9453,published
-Montréal,2019,H,10816,published
-Montréal,2020,H,12168,published
-Montréal,2021,H,14693,published
-Montréal,2022,H,17007,published
-Montréal,2023,H,17472,inferred
-Montréal,2024,H,18573,inferred
-Montréal,2011,L,48,inferred
-Montréal,2012,L,95,inferred
-Montréal,2013,L,184,inferred
-Montréal,2014,L,354,inferred
-Montréal,2015,L,668,inferred
-Montréal,2016,L,1021,inferred
-Montréal,2017,L,1728,published
-Montréal,2018,L,2955,published
-Montréal,2019,L,4665,published
-Montréal,2020,L,6695,published
-Montréal,2021,L,9474,published
-Montréal,2022,L,13684,published
-Montréal,2023,L,20839,inferred
-Montréal,2024,L,27615,inferred
-Montréal,2011,W,25,inferred
-Montréal,2012,W,96,inferred
-Montréal,2013,W,172,inferred
-Montréal,2014,W,352,inferred
-Montréal,2015,W,508,inferred
-Montréal,2016,W,850,inferred
-Montréal,2017,W,1183,published
-Montréal,2018,W,2004,published
-Montréal,2019,W,3313,published
-Montréal,2020,W,4392,published
-Montréal,2021,W,6228,published
-Montréal,2022,W,7663,published
-Montréal,2023,W,9064,inferred
-Montréal,2024,W,10477,inferred
-Québec,2011,H,13744,inferred
-Québec,2012,H,19657,inferred
-Québec,2013,H,24435,inferred
-Québec,2014,H,28834,inferred
-Québec,2015,H,32426,inferred
-Québec,2016,H,37721,inferred
-Québec,2017,H,43720,published
-Québec,2018,H,49382,published
-Québec,2019,H,57650,published
-Québec,2020,H,64896,published
-Québec,2021,H,80951,published
-Québec,2022,H,96036,published
-Québec,2023,H,110060,inferred
-Québec,2024,H,117858,inferred
-Québec,2011,L,384,inferred
-Québec,2012,L,727,inferred
-Québec,2013,L,1284,inferred
-Québec,2014,L,2461,inferred
-Québec,2015,L,4227,inferred
-Québec,2016,L,6663,inferred
-Québec,2017,L,10557,published
-Québec,2018,L,19799,published
-Québec,2019,L,35457,published
-Québec,2020,L,51910,published
-Québec,2021,L,73774,published
-Québec,2022,L,105156,published
-Québec,2023,L,160332,inferred
-Québec,2024,L,218962,inferred
-Québec,2011,W,101,inferred
-Québec,2012,W,794,inferred
-Québec,2013,W,1587,inferred
-Québec,2014,W,3273,inferred
-Québec,2015,W,4767,inferred
-Québec,2016,W,7806,inferred
-Québec,2017,W,11880,published
-Québec,2018,W,20881,published
-Québec,2019,W,32161,published
-Québec,2020,W,41100,published
-Québec,2021,W,55497,published
-Québec,2022,W,65606,published
-Québec,2023,W,74298,inferred
-Québec,2024,W,85607,inferred
+scope,year,fuel,vehicles,basis,source
+Montréal,2011,H,2418,inferred,"inferred from make, model and model year"
+Montréal,2012,H,3356,inferred,"inferred from make, model and model year"
+Montréal,2013,H,4126,inferred,"inferred from make, model and model year"
+Montréal,2014,H,4874,inferred,"inferred from make, model and model year"
+Montréal,2015,H,5630,inferred,"inferred from make, model and model year"
+Montréal,2016,H,6661,inferred,"inferred from make, model and model year"
+Montréal,2017,H,8336,published,SAAQ open data
+Montréal,2018,H,9453,published,SAAQ open data
+Montréal,2019,H,10816,published,SAAQ open data
+Montréal,2020,H,12168,published,SAAQ open data
+Montréal,2021,H,14693,published,SAAQ open data
+Montréal,2022,H,17007,published,SAAQ open data
+Montréal,2023,H,17472,inferred,"inferred from make, model and model year"
+Montréal,2024,H,18573,inferred,"inferred from make, model and model year"
+Montréal,2011,L,48,inferred,"inferred from make, model and model year"
+Montréal,2012,L,95,inferred,"inferred from make, model and model year"
+Montréal,2013,L,184,inferred,"inferred from make, model and model year"
+Montréal,2014,L,354,inferred,"inferred from make, model and model year"
+Montréal,2015,L,668,inferred,"inferred from make, model and model year"
+Montréal,2016,L,1021,inferred,"inferred from make, model and model year"
+Montréal,2017,L,1728,published,SAAQ open data
+Montréal,2018,L,2955,published,SAAQ open data
+Montréal,2019,L,4665,published,SAAQ open data
+Montréal,2020,L,6695,published,SAAQ open data
+Montréal,2021,L,9474,published,SAAQ open data
+Montréal,2022,L,13684,published,SAAQ open data
+Montréal,2023,L,20839,inferred,"inferred from make, model and model year"
+Montréal,2024,L,27615,inferred,"inferred from make, model and model year"
+Montréal,2011,W,25,inferred,"inferred from make, model and model year"
+Montréal,2012,W,96,inferred,"inferred from make, model and model year"
+Montréal,2013,W,172,inferred,"inferred from make, model and model year"
+Montréal,2014,W,352,inferred,"inferred from make, model and model year"
+Montréal,2015,W,508,inferred,"inferred from make, model and model year"
+Montréal,2016,W,850,inferred,"inferred from make, model and model year"
+Montréal,2017,W,1183,published,SAAQ open data
+Montréal,2018,W,2004,published,SAAQ open data
+Montréal,2019,W,3313,published,SAAQ open data
+Montréal,2020,W,4392,published,SAAQ open data
+Montréal,2021,W,6228,published,SAAQ open data
+Montréal,2022,W,7663,published,SAAQ open data
+Montréal,2023,W,9064,inferred,"inferred from make, model and model year"
+Montréal,2024,W,10477,inferred,"inferred from make, model and model year"
+Québec,2011,H,13744,inferred,"inferred from make, model and model year"
+Québec,2012,H,19657,inferred,"inferred from make, model and model year"
+Québec,2013,H,24435,inferred,"inferred from make, model and model year"
+Québec,2014,H,28834,inferred,"inferred from make, model and model year"
+Québec,2015,H,32426,inferred,"inferred from make, model and model year"
+Québec,2016,H,37721,inferred,"inferred from make, model and model year"
+Québec,2017,H,43720,published,SAAQ open data
+Québec,2018,H,49382,published,SAAQ open data
+Québec,2019,H,57650,published,SAAQ open data
+Québec,2020,H,64896,published,SAAQ open data
+Québec,2021,H,80951,published,SAAQ open data
+Québec,2022,H,96036,published,SAAQ open data
+Québec,2023,H,120022,published,"SAAQ tables, access release 03.06.35334"
+Québec,2024,H,145402,published,"SAAQ tables, access release 03.06.35334"
+Québec,2025,H,193292,published,"SAAQ tables, access release 03.06.35334"
+Québec,2011,L,384,inferred,"inferred from make, model and model year"
+Québec,2012,L,727,inferred,"inferred from make, model and model year"
+Québec,2013,L,1284,inferred,"inferred from make, model and model year"
+Québec,2014,L,2461,inferred,"inferred from make, model and model year"
+Québec,2015,L,4227,inferred,"inferred from make, model and model year"
+Québec,2016,L,6663,inferred,"inferred from make, model and model year"
+Québec,2017,L,10557,published,SAAQ open data
+Québec,2018,L,19799,published,SAAQ open data
+Québec,2019,L,35457,published,SAAQ open data
+Québec,2020,L,51910,published,SAAQ open data
+Québec,2021,L,73774,published,SAAQ open data
+Québec,2022,L,105156,published,SAAQ open data
+Québec,2023,L,162487,published,"SAAQ tables, access release 03.06.35334"
+Québec,2024,L,266528,published,"SAAQ tables, access release 03.06.35334"
+Québec,2025,L,310974,published,"SAAQ tables, access release 03.06.35334"
+Québec,2011,W,101,inferred,"inferred from make, model and model year"
+Québec,2012,W,794,inferred,"inferred from make, model and model year"
+Québec,2013,W,1587,inferred,"inferred from make, model and model year"
+Québec,2014,W,3273,inferred,"inferred from make, model and model year"
+Québec,2015,W,4767,inferred,"inferred from make, model and model year"
+Québec,2016,W,7806,inferred,"inferred from make, model and model year"
+Québec,2017,W,11880,published,SAAQ open data
+Québec,2018,W,20881,published,SAAQ open data
+Québec,2019,W,32161,published,SAAQ open data
+Québec,2020,W,41100,published,SAAQ open data
+Québec,2021,W,55497,published,SAAQ open data
+Québec,2022,W,65606,published,SAAQ open data
+Québec,2023,W,82626,published,"SAAQ tables, access release 03.06.35334"
+Québec,2024,W,109943,published,"SAAQ tables, access release 03.06.35334"
+Québec,2025,W,129814,published,"SAAQ tables, access release 03.06.35334"

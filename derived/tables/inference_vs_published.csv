@@ -1,0 +1,31 @@
+year,scope,quantity,footing,published,inferred,inferred_minus_published,difference_pct
+2023,Québec,automobiles and light trucks,automobiles and light trucks,5610044,5613821,3777,0.067
+2024,Québec,automobiles and light trucks,automobiles and light trucks,5629065,5630431,1366,0.024
+2023,Québec,electric,all vehicles,162487,160332,-2155,-1.326
+2024,Québec,electric,all vehicles,266528,218962,-47566,-17.847
+2023,Québec,plug-in hybrid,all vehicles,82626,74298,-8328,-10.079
+2024,Québec,plug-in hybrid,all vehicles,109943,85607,-24336,-22.135
+2023,Québec,hybrid,all vehicles,120022,110060,-9962,-8.3
+2024,Québec,hybrid,all vehicles,145402,117858,-27544,-18.943
+2023,Québec,gasoline,all vehicles,6193938,6205056,11118,0.179
+2024,Québec,gasoline,all vehicles,6053233,6140570,87337,1.443
+2023,Québec,diesel,all vehicles,599098,579077,-20021,-3.342
+2024,Québec,diesel,all vehicles,604488,582173,-22315,-3.692
+2023,Québec,electric,automobiles and light trucks,158577,157070,-1507,-0.95
+2024,Québec,electric,automobiles and light trucks,260163,215006,-45157,-17.357
+2023,Québec,plug-in hybrid,automobiles and light trucks,82601,74283,-8318,-10.07
+2024,Québec,plug-in hybrid,automobiles and light trucks,109919,85592,-24327,-22.132
+2023,Québec,hybrid,automobiles and light trucks,119003,108956,-10047,-8.443
+2024,Québec,hybrid,automobiles and light trucks,144306,116751,-27555,-19.095
+2023,Québec,gasoline,automobiles and light trucks,5137624,5166667,29043,0.565
+2024,Québec,gasoline,automobiles and light trucks,5003940,5108664,104724,2.093
+2023,Québec,diesel,automobiles and light trucks,105856,102979,-2877,-2.718
+2024,Québec,diesel,automobiles and light trucks,106212,100672,-5540,-5.216
+2023,Québec,snowmobiles,snowmobiles,238267,236584,-1683,-0.706
+2024,Québec,snowmobiles,snowmobiles,231134,229497,-1637,-0.708
+2023,Québec,mopeds,mopeds,38415,37810,-605,-1.575
+2024,Québec,mopeds,mopeds,37632,36831,-801,-2.129
+2023,Island of Montréal (region 06),automobiles and light trucks,automobiles and light trucks,907668,910299,2631,0.29
+2024,Island of Montréal (region 06),automobiles and light trucks,automobiles and light trucks,905854,907743,1889,0.209
+2023,Island of Montréal (region 06),electric,all vehicles,28316,27545,-771,-2.723
+2024,Island of Montréal (region 06),electric,all vehicles,41885,36056,-5829,-13.917

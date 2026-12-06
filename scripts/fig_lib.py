@@ -18,6 +18,12 @@ SRC = {
     "fr": "Sources : SAAQ, données ouvertes « Véhicules en circulation », 2011–2022 (fichiers du 18 décembre 2023) ; "
           "SAAQ, fichiers communiqués en vertu de la Loi sur l’accès, dossier 03.06.34729 (décision du 17 septembre 2025), 2023–2024.",
 }
+# The same with a third source, for the figures that show the SAAQ's published counts of 2023-2025 (province or
+# region; nothing is published for a municipality or a postal area after 2022). Pass it to finish(..., src=SRC_PUBLISHED).
+SRC_PUBLISHED = {
+    "en": SRC["en"][:-1] + "; SAAQ, tables released under the access Act to another requester, file 03.06.35334 (July 20, 2026), 2023–2025.",
+    "fr": SRC["fr"][:-1] + " ; SAAQ, tableaux communiqués à une autre personne en vertu de la Loi sur l’accès, dossier 03.06.35334 (20 juillet 2026), 2023–2025.",
+}
 
 plt.rcParams.update({
     "font.family": "Helvetica Neue", "font.size": 10, "text.color": INK, "axes.labelcolor": MUTED,
@@ -44,10 +50,10 @@ def thousands(ax, lang):
     ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: num(v, lang)))
 
 
-def finish(fig, here, stem, lang, title, subtitle, note, bottom=0.2):
+def finish(fig, here, stem, lang, title, subtitle, note, bottom=0.2, src=None):
     fig.text(0.012, 0.975, title, fontsize=13, fontweight="bold", va="top")
     fig.text(0.012, 0.915, subtitle, fontsize=10, color=MUTED, va="top")
-    fig.text(0.012, 0.012, note + "\n" + SRC[lang], fontsize=7.5, color=MUTED, va="bottom", wrap=True)
+    fig.text(0.012, 0.012, note + "\n" + (src or SRC)[lang], fontsize=7.5, color=MUTED, va="bottom", wrap=True)
     fig.subplots_adjust(top=0.82, bottom=bottom, left=0.07, right=0.97)
     for ext in ("png", "svg"):
         fig.savefig(Path(here) / f"{stem}_{lang}.{ext}", dpi=200)

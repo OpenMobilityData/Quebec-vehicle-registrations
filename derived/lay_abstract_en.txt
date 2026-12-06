@@ -1,13 +1,15 @@
-Until 2022 the SAAQ published a yearly file with one line for every vehicle registered in Québec. It then stopped. The files it released for 2023 and 2024 under the access-to-information law give only the make, model, model year and place of registration. This note joins the two sources so that the same questions can be followed from 2011 to 2024.
+Until 2022 the SAAQ published a yearly file with one line per vehicle registered in Québec. Its files for 2023 and 2024, released under the access-to-information law, give only make, model, model year and place of registration. This note joins the two sources.
 
-The kind of vehicle is worked out from its make, model and model year, using the earlier files as the key. The method was tested on the years where the answer is known: for automobiles and light trucks in Montréal it lands within 0.13 per cent of the published count. It runs low for electric vehicles, whose newest models are missing from the key, so their 2023 and 2024 counts are likely low.
+Kind of vehicle and fuel are worked out from make, model and model year. In July 2026 the SAAQ released its own counts for 2023 to 2025 by region, kind of vehicle and fuel. For Québec this note now uses them: 310,974 electric vehicles at the end of 2025. Against them, the worked-out count of automobiles and light trucks was within 0.3 per cent, for Québec and the island of Montréal; that of Québec's electric vehicles was 1 per cent low for 2023 and 18 per cent for 2024. For a municipality or postal area nothing is published: the counts stay worked out.
 
-In the municipality of Montréal there were 674,497 automobiles and light trucks in 2011 and 750,071 in 2021. The published count for 2022 is lower. The counts worked out for 2023 and 2024 are about 757,000, some 18,000 below where the growth of 2011 to 2021 was heading.
+The municipality of Montréal had 674,497 automobiles and light trucks in 2011, 750,071 in 2021 and fewer in 2022. The counts worked out for 2023 and 2024 are about 757,000, some 18,000 below where the growth of 2011–2021 was heading.
 
-Vehicles are kept longer. Of the automobiles on the road at three years old, half were still registered at 13 years early in the period and at 16 years at its end. They are also heavier: in Montréal the average went from 1,458 to 1,559 kilograms between 2011 and 2022.
+On the island of Montréal, a larger territory, the SAAQ's own counts go back to 1998: 767,000 vehicles then, 1,007,000 in 2021, 996,000 in 2025. Older official figures, from 1907, count other things and are not joined.
 
-The newer files also give the first three characters of the postal code. The two postal areas crossed by rue de Terrebonne have 0.79 and 0.70 automobiles per household, against a middle value of 1.16 for the island of Montréal and Laval.
+Vehicles are kept longer: half of the automobiles registered at age three remained at 13 years early on, 16 at the end. They are heavier: 1,458 kilograms on average in Montréal in 2011, 1,559 in 2022.
 
-The files count vehicles that are owned, including those of businesses. They do not say how far a vehicle is driven or where it is parked.
+The two postal areas crossed by rue de Terrebonne have 0.79 and 0.70 automobiles per household; the middle value for the island and Laval is 1.16.
 
-(300 words; v2026-11-23-09-18-41)
+The files count vehicles owned, businesses included, with no distance driven or place of parking.
+
+(300 words; v2026-12-06-17-51-40)

@@ -1,19 +1,29 @@
-"""Slide deck (beamer 16:9, English) from derived/tables/ and derived/figures/. DRAFT banner until --final.
-Every number on a slide is read from a table at build time.
-Run:  ~/.venvs/omd/bin/python scripts/build_docs.py [--final]   ->  docs/vehicle_registrations_deck_en.pdf
+"""Slide deck (beamer 16:9, English) and written note from derived/tables/ and derived/figures/. DRAFT banner until --final.
+Every number on a slide or in the note is read from a table at build time.
+Since the revision of December 6, 2026 the figures for Québec for 2023-2025 are the SAAQ's published counts
+(published_2023_2025.py); the inferred figures of 2023-2024 remain for the municipalities and the postal areas, and
+for Québec only in the comparison table (inference_vs_published.csv). Run published_2023_2025.py and the figure
+scripts electric, automobile-fuel, snowmobiles-mopeds and growth-by-city before this one.
+The same revision adds the historical series (scripts/history.py, tables history_*): the island of Montréal from 1980,
+the same per 1,000 residents, and the long record from 1899; run the figure scripts island-series, per-1000-residents
+and long-record before this one. The island (the SAAQ's region 06) is never the municipality of Montréal.
+Run:  ~/.venvs/omd/bin/python scripts/build_docs.py [--final]   ->  docs/vehicle_registrations_deck_en.pdf, docs/vehicle_registrations_note_en.pdf
 """
 import datetime
 import subprocess
 import sys
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pandas as pd
 
+import history as hist
 import paths
+import published_2023_2025 as pub
 
 FINAL = "--final" in sys.argv
 DOCS = paths.REPO / "docs"
-FIG = paths.REPO / "derived" / "figures"
+FIG = Path("..") / "derived" / "figures"        # as written into the .tex files: relative to docs/, where pdflatex runs
 T = paths.TABLES
 now = datetime.datetime.now(ZoneInfo("America/Toronto"))
 TAG = now.strftime("v%Y-%m-%d-%H-%M-%S")
@@ -59,12 +69,143 @@ ev = pd.read_csv(T / "electrified_by_year.csv"); evq = ev[ev.scope == "Québec"]
 af = pd.read_csv(T / "automobile_fuel_by_year.csv"); afq = af[af.scope == "Québec"].pivot(index="year", columns="fuel", values="vehicles"); afm = af[af.scope == "Montréal"].pivot(index="year", columns="fuel", values="vehicles")
 hbk = pd.read_csv(T / "holdout_backward.csv"); hbk = hbk[hbk.scope == "Québec"]
 sg = lambda v: ("$+$" if v >= 0 else "$-$") + n(abs(v))
-br = lambda f: p(hbk[hbk.fuel == f].pct_error.min(), 0) + r"~\% to " + ("$+$" if hbk[hbk.fuel == f].pct_error.max() >= 0 else "") + p(hbk[hbk.fuel == f].pct_error.max(), 0) + r"~\%"
+br = lambda f: ("$+$" if hbk[hbk.fuel == f].pct_error.min() > 0 else "") + p(hbk[hbk.fuel == f].pct_error.min(), 0) + r"~\% to " + ("$+$" if hbk[hbk.fuel == f].pct_error.max() >= 0 else "") + p(hbk[hbk.fuel == f].pct_error.max(), 0) + r"~\%"
 sb = pd.read_csv(T / "street_space_bounds.csv").set_index("quantity").value
 fa = pd.read_csv(T / "fsa_vehicle_age.csv").set_index("fsa")
 fc = pd.read_csv(T / "fsa_census_comparison.csv").set_index("fsa"); fc = fc[fc.households >= 1000]
 qt = pd.read_csv(T / "type_by_year_quebec.csv")
 enc = pd.read_csv(T / "vehicles_by_municipality.csv", dtype={"muni_code": str}); enc = enc[enc.muni_code.isin(["66062", "66047", "66058", "66032"])].groupby("year").n.sum()
+
+# The SAAQ's published counts of 2023-2025 (tables released under the access Act to another requester, file 03.06.35334):
+# Québec and the Montréal region (06, the island). Nothing is published for a municipality or a postal area.
+QC, ISL, AUG, ALLV = "Québec", "Island of Montréal (region 06)", "automobiles and light trucks", "all vehicles"
+FIVE = ["E", "D", "H", "W", "L"]
+pqa, pqu = pub.series("published_quebec_2023_2025.csv", group=ALLV), pub.series("published_quebec_2023_2025.csv", group=AUG)
+pia, piu = pub.series("published_montreal_region_2023_2025.csv", group=ALLV), pub.series("published_montreal_region_2023_2025.csv", group=AUG)
+pmn, pcy = pub.series("published_quebec_2023_2025.csv", group="snowmobiles")["all"], pub.series("published_quebec_2023_2025.csv", group="mopeds")["all"]
+cmpt = pub.comparison().set_index(["scope", "quantity", "footing", "year"])          # the % recomputed from the two counts
+cd = lambda scope, q, foot, y: float(cmpt.loc[(scope, q, foot, y), "difference_pct"])          # inferred against published, in %
+sp = lambda x, d=1: ("$+$" if x >= 0 else "$-$") + f"{abs(x):.{d}f}"
+ab = lambda x, d=1: f"{abs(x):.{d}f}"
+# Québec, automobiles and light trucks by fuel: the published counts replace the inferred ones of 2023-2024, and 2025 is added
+afq = pd.concat([afq[FIVE].loc[:2022], pqu[FIVE].astype(float)])
+# electrified_by_year.csv and growth_by_city.csv are written by their figure scripts: stop if they were not rerun
+assert all(evq[f][y] == pqa[f][y] for f in ("L", "W", "H") for y in (2023, 2024, 2025)), "run derived/figures/electric/electric.py first"
+assert gc.vehicles_2024["All of Québec"] == pqu["all"][2024], "run derived/figures/growth-by-city/growth_by_city.py first"
+assert all(cd(s_, AUG, AUG, y) > 0 and abs(cd(s_, AUG, AUG, y)) <= 0.3 for s_ in (QC, ISL) for y in (2023, 2024))   # « within 0.3 % », « higher »
+assert all(cd(QC, f_, foot, y) < 0 for f_ in ("electric", "plug-in hybrid", "hybrid") for foot in (ALLV, AUG) for y in (2023, 2024))   # « low »
+assert all(cd(QC, "gasoline", AUG, y) > 0 for y in (2023, 2024)) and all(cd(ISL, "electric", ALLV, y) < 0 for y in (2023, 2024))   # « high », « low »
+au_max = max(abs(cd(s_, AUG, AUG, y)) for s_ in (QC, ISL) for y in (2023, 2024))
+
+# The historical series (stage 13, scripts/history.py; sources and tests in history/README.md): the island of Montréal
+# (the SAAQ's region 06) from 1980, the same per 1,000 residents, and the long record from 1899. Read from the tables
+# history_*; the figures of the tests are read from history_tests_island.txt. The island is never the municipality.
+hist.check()
+HI, H1, H14, HMU, HL, HT = hist.island(), hist.per_1000("all"), hist.per_1000("14"), hist.municipality_per_1000(), hist.long_record(), hist.tests()
+IA, IU, IP, IF = (HI.island_all_vehicles, HI.island_automobiles_light_trucks_every_use, HI.island_automobiles_light_trucks_personal_use,
+                  HI.island_automobiles_trucks_buses_road_network)
+rg = lambda idx: f"{min(idx)}--{max(idx)}"
+Y_REGIE = HI.index[HI.source.str.startswith("Régie")]; Y_FED = HI.index[HI.source.str.startswith("Statistics Canada")]
+Y_CHAIN = HI.index[HI.source.str.startswith("SAAQ, Bilan 2003")]; Y_WB = HI.index[HI.source.str.startswith("SAAQ table republished")]
+Y_PUB = HI.index[HI.source.str.contains("03.06.35334")]
+I0, I1 = int(Y_CHAIN.min()), int(HI.index.max())                      # first and last year of the SAAQ's series for the island
+IPEAK = int(IA.idxmax()); assert IPEAK == 2021 == int(IU.idxmax())
+P0 = int(IP.first_valid_index())                                      # first year of the personal-use line
+OFFNET = hist.status_number(HI, I0, r"\((\d+) in 2000\)")            # restricted and off-network automobiles left out of 1998-1999
+assert HT["chain_years"][0] == P0 == int(Y_WB.min()) and HT["federal_year"] == I0
+MR = hist.mont_royal()
+_fn = pd.read_csv(T / "mont_royal_fleet_note.csv").set_index(["group", "quantity", "file_year"]).vehicles   # scripts/fleet_note.py
+FN = lambda group, quantity, year: int(_fn.loc[(group, quantity, year)])
+FN_B3J = "rows with no Québec region, postal area B3J"
+RES, RES14 = H1.residents_july_1, H14.residents_july_1
+A1, U1, P1 = H1.all_vehicles_per_1000, H1.automobiles_light_trucks_every_use_per_1000, H1.automobiles_light_trucks_personal_use_per_1000
+A14, U14, P14 = H14.all_vehicles_per_1000, H14.automobiles_light_trucks_every_use_per_1000, H14.automobiles_light_trucks_personal_use_per_1000
+assert int(A1.idxmax()) == IPEAK == int(A14.idxmax())
+PP1, PP14 = int(P1.loc[:2020].idxmax()), int(P14.loc[:2020].idxmax())  # the personal-use rate's highest year before 2021
+MA_, MU_ = HMU.all_vehicles_per_1000, HMU.automobiles_light_trucks_every_use_per_1000
+LC, LI, LT = hist.segment(HL, "city"), hist.segment(HL, "island"), hist.segment(HL, "transactions")
+L_THESIS = HL[HL.status.str.contains("thesis")]; L_ADDR = HL[HL.what_is_counted.str.startswith("vehicles by owner's home address")]
+L_OFFICE = HL[(HL.series == "city") & HL.what_is_counted.str.startswith("licences issued by issuing office")]
+L_PROV = HL[(HL.series == "city") & HL.what_is_counted.str.startswith("registrations as compiled by the province")]
+L_COUNTY = HL[(HL.series == "island") & ~HL.status.str.contains("thesis") & ~HL.what_is_counted.str.startswith("vehicles by owner")]
+LCIRC = hist.segment(HL, "circulation")
+PARK = (sb["parking bound: vehicles at 6.0 m each"], sb["parking bound: vehicles at 5.0 m each"])
+DRIVE = (sb["driving bound: vehicles at 8.0 m each"], sb["driving bound: vehicles at 6.0 m each"])
+BENCH = [int(Y_REGIE.min()), int(Y_REGIE.max()), int(Y_FED.min()), int(Y_FED.max()), I0, P0, int(Y_WB.max()), int(Y_WB.max()) + 1, IPEAK, 2022, 2023, 2024, I1]
+HSRC = (("Régie", "Régie, 1990 (context)"), ("Statistics Canada", "Statistics Canada, 53-219"), ("SAAQ, Bilan 2003", "SAAQ, Bilan 2003"),
+        ("SAAQ table republished", "SAAQ table (Ville de Montréal)"), ("SAAQ open data", "SAAQ, open data"), ("SAAQ, tables by region", "SAAQ, tables 03.06.35334"))
+
+
+def hrow(y):
+    src = next(v for k, v in HSRC if HI.source[y].startswith(k))
+    cell = lambda v, it=False: "" if pd.isna(v) else (r"\textit{" + n(v) + "}" if it else n(v))
+    return f"{y} & {cell(IA[y], HI.source[y].startswith('Régie'))} & {cell(IU[y])} & {cell(IP[y])} & {cell(IF[y])} & {src} \\\\"
+
+
+def hslide(title, name, stem, items, h=0.62):
+    """A slide of the historical series: one chart and at most three bullets."""
+    assert len(items) <= 3
+    return ("\\begin{frame}{" + title + "}\n\\begin{center}\\includegraphics[height=" + str(h) + "\\textheight]{" + str(FIG / name / (stem + "_en.png"))
+            + "}\\end{center}\n\\vspace{-7pt}\\scriptsize\n\\begin{itemize}\\setlength\\itemsep{0pt}\n" + "\n".join("\\item " + i for i in items) + "\n\\end{itemize}\n\\end{frame}\n")
+
+
+SL_ISLAND = hslide("The island of Montréal, " + rg(HI.index), "island-series", "island_series", [
+    "The island (the SAAQ's region 06): " + n(IA[I0]) + " vehicles in " + str(I0) + ", " + n(IA[IPEAK]) + " in " + str(IPEAK) + " and " + n(IA[I1]) + " in " + str(I1)
+    + "; automobiles and light trucks of personal use, " + n(IP[P0]) + " in " + str(P0) + " and " + n(IP[I1]) + " in " + str(I1) + ".",
+    "The SAAQ's publications give the same series back to " + str(I0) + " (tested). Statistics Canada's " + rg(Y_FED) + " and the Régie's " + rg(Y_REGIE)
+    + " count other things and are not joined. Nothing was found for " + str(Y_REGIE.max() + 1) + "--" + str(Y_FED.min() - 1) + ".",
+    "The island is not the municipality, which has no published series before " + str(Y_WB.max() + 1) + ". A commercial fleet registered in the town of Mont-Royal is in the island's count of 2021 and 2022."])
+SL_PER1000 = hslide("The island per 1{,}000 residents, " + rg(H1.index), "per-1000-residents", "per_1000_residents_all_ages", [
+    "Per 1{,}000 residents of the island: " + p(A1[I0]) + " vehicles in " + str(I0) + ", " + p(A1[IPEAK]) + " in " + str(IPEAK) + " and " + p(A1[I1]) + " in " + str(I1)
+    + "; automobiles and light trucks of personal use, " + p(P1[P0]) + " in " + str(P0) + " and " + p(P1[I1]) + " in " + str(I1) + ".",
+    "A count of registered vehicles over a population estimate, not a measure of use. The estimate falls by " + n(RES[2020] - RES[2021]) + " residents in 2021 and rises by "
+    + n(RES[2024] - RES[2022]) + " from 2022 to 2024.",
+    "Diamonds: the municipality of Montréal, at the years for which its estimate was read (automobiles and light trucks of 2023--2024 inferred)."])
+SL_PER1000_14 = hslide("The island per 1{,}000 residents aged 14 and over, " + rg(H14.index), "per-1000-residents", "per_1000_residents_aged_14_and_over", [
+    "Residents aged 14 and over are the denominator of the Institut de la statistique du Québec's own rate of light personal-use vehicles; its estimates by age begin in " + str(H14.index.min()) + ".",
+    "All vehicles: " + p(A14[I0]) + " (" + str(I0) + "), " + p(A14[IPEAK]) + " (" + str(IPEAK) + "), " + p(A14[I1]) + " (" + str(I1) + "). Automobiles and light trucks of personal use: "
+    + p(P14[P0]) + " (" + str(P0) + "), " + p(P14[PP14]) + " (" + str(PP14) + "), " + p(P14[I1]) + " (" + str(I1) + ").",
+    "The same cautions: the rate moves with the population estimate; the estimates of 2022--2024 are revised ones and that of 2025 is provisional."])
+SL_LONG = hslide("The long record, 1899--" + str(I1), "long-record", "long_record", [
+    "First automobile, November 1899; City licence, May 1, 1904; compulsory provincial register, March 9, 1906. No date is established for the first registered vehicle in Montréal.",
+    "The segments count different things (registrations or licences issued; vehicles by owner's address; vehicles in circulation), for territories that changed. None is joined. "
+    + str(L_ADDR.year.max() + 1) + "--" + str(LCIRC.index.min() - 1) + " has no count of vehicles.",
+    "City of Montréal: " + n(LC[LC.index.min()]) + " vehicles in " + str(LC.index.min()) + " (a secondary source) and " + n(LC[LC.index.max()]) + " in " + str(LC.index.max())
+    + ". Island: " + n(IA[IPEAK]) + " in " + str(IPEAK) + "."], h=0.63)
+M_LAST = int(HI.municipality_all_vehicles.dropna().index.max())        # last year of the municipality's lines
+SL_LIMITS = hslide("The City and the municipality against two hypothetical limits, 1899--" + str(M_LAST), "long-record", "long_record_with_limits", [
+    "The bands are hypothetical limits for the municipality of Montréal on today's streets: " + p(PARK[0] / 1e6, 2) + " to " + p(PARK[1] / 1e6, 2)
+    + " million vehicles parked at the curb, " + p(DRIVE[0] / 1e6, 2) + " to " + p(DRIVE[1] / 1e6, 2) + " million in the travel lanes.",
+    "The lines are the City of Montréal as it then was (to " + str(LC.index.max()) + ") and the municipality (from " + str(Y_WB.max() + 1) + "): not the same territory, and no count was found for either in between. The island is not drawn: the bands are the municipality's. Vehicles registered in the island's other towns, and beyond, are also driven and parked in the municipality, in numbers not measured here.",
+    "They are never measurements of parking or of congestion: off-street parking is in neither, the fleet is never all on the road, and vehicles from outside are not counted."], h=0.63)
+
+
+def cmprow(label, scope, q, foot):
+    r = [cmpt.loc[(scope, q, foot, y)] for y in (2023, 2024)]
+    return label + " & " + " & ".join(f"{n(x.published)} & {n(x.inferred)} & {sp(x.difference_pct, 2 if abs(x.difference_pct) < 1 else 1)}" for x in r) + r" \\"
+
+
+CMPROWS = [("Québec: automobiles and light trucks", QC, AUG, AUG),
+           ("Québec: electric, all vehicle types", QC, "electric", ALLV),
+           ("Québec: plug-in hybrid, all vehicle types", QC, "plug-in hybrid", ALLV),
+           ("Québec: hybrid, all vehicle types", QC, "hybrid", ALLV),
+           ("Québec: gasoline, automobiles and light trucks", QC, "gasoline", AUG),
+           ("Québec: diesel, automobiles and light trucks", QC, "diesel", AUG),
+           ("Québec: electric, automobiles and light trucks", QC, "electric", AUG),
+           ("Québec: snowmobiles", QC, "snowmobiles", "snowmobiles"),
+           ("Québec: mopeds", QC, "mopeds", "mopeds"),
+           ("Island of Montréal (region 06): automobiles and light trucks", ISL, AUG, AUG),
+           ("Island of Montréal (region 06): electric, all vehicle types", ISL, "electric", ALLV)]
+DECKLAB = {"Québec: automobiles and light trucks": "\\quad Automobiles and light trucks", "Québec: electric, all vehicle types": "\\quad Electric, all vehicle types",
+           "Québec: plug-in hybrid, all vehicle types": "\\quad Plug-in hybrid, all vehicle types", "Québec: hybrid, all vehicle types": "\\quad Hybrid, all vehicle types",
+           "Québec: gasoline, automobiles and light trucks": "\\quad Gasoline, automobiles and light trucks", "Québec: diesel, automobiles and light trucks": "\\quad Diesel, automobiles and light trucks",
+           "Québec: electric, automobiles and light trucks": "\\quad Electric, automobiles and light trucks",
+           "Québec: snowmobiles": "\\quad Snowmobiles", "Québec: mopeds": "\\quad Mopeds",
+           "Island of Montréal (region 06): automobiles and light trucks": "\\quad Automobiles and light trucks", "Island of Montréal (region 06): electric, all vehicle types": "\\quad Electric, all vehicle types"}
+CMPHEAD = r"""\toprule
+ & \multicolumn{3}{c}{December 31, 2023} & \multicolumn{3}{c}{December 31, 2024} \\\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Published & Inferred & \% & Published & Inferred & \% \\\midrule
+"""
 
 
 def fsarow(f):
@@ -79,7 +220,7 @@ DECK = r"""\documentclass[aspectratio=169,10pt]{beamer}\usetheme{default}\usecol
 \setbeamersize{text margin left=0.7cm,text margin right=0.7cm}\setbeamerfont{frametitle}{size=\large,series=\bfseries}
 """ + BANNER + r"""
 \title{Vehicle registrations in Québec, 2011--2024}
-\subtitle{Joining the SAAQ's open data with the files released under the access Act}
+\subtitle{Joining the SAAQ's open data with the files released under the access Act,\\ with the SAAQ's published tables for 2023--2025 and the historical record for Montréal}
 \author{Rick Hoge, PhD}\date{""" + ("" if FINAL else r"Draft, ") + now.strftime("%B %-d, %Y") + r""" \quad {\footnotesize """ + TAG + r"""}}
 \begin{document}
 \begin{frame}\titlepage\end{frame}
@@ -88,27 +229,31 @@ DECK = r"""\documentclass[aspectratio=169,10pt]{beamer}\usetheme{default}\usecol
 """ + fig("montreal-automobiles", "montreal_automobiles") + r"""
 \end{frame}
 
-\begin{frame}{Two sources, one row per registered vehicle}
-\small
-\begin{tabular}{@{}p{1.9cm}p{5.6cm}p{6.4cm}@{}}\toprule
+\begin{frame}{Two files of one row per vehicle, and the SAAQ's tables for 2023--2025}
+\footnotesize
+\begin{tabular}{@{}p{1.6cm}p{5.6cm}p{6.3cm}@{}}\toprule
 Years & Source & Columns \\\midrule
-2011--2022 & SAAQ open data, « Véhicules en circulation » (CC BY 4.0), files as revised by the SAAQ on December 18, 2023 & class, type, make, model, model year, net mass, cylinders, displacement, axles, colour, fuel (from 2017), region, MRC, municipality code \\[4pt]
-2023--2024 & Files released by the SAAQ under the access Act, file 03.06.34729 (decision of September 17, 2025) & year, make, model, model year, municipality name, region, first three characters of the postal code (FSA) \\\bottomrule
+2011--2022 & SAAQ open data, « Véhicules en circulation » (CC BY 4.0), files as revised by the SAAQ on December 18, 2023 & class, type, make, model, model year, net mass, cylinders, displacement, axles, colour, fuel (from 2017), region, MRC, municipality code \\[3pt]
+2023--2024 & Files released by the SAAQ under the access Act, file 03.06.34729 (decision of September 17, 2025) & year, make, model, model year, municipality name, region, first three characters of the postal code (FSA) \\[3pt]
+2023--2025 & Tables released by the SAAQ under the access Act to another requester, file 03.06.35334 (July 20, 2026) & counts, not rows: vehicles in circulation on December 31 by administrative region, type of use, type of vehicle and fuel; no municipality, no FSA \\\bottomrule
 \end{tabular}
 \medskip
-\begin{itemize}\setlength\itemsep{3pt}
+\begin{itemize}\setlength\itemsep{2pt}
 \item Rows: """ + n(ing.n_rows[2011]) + r""" in 2011, """ + n(ing.n_rows[2022]) + r""" in 2022, """ + n(ing.n_rows[2023]) + r""" in 2023, """ + n(ing.n_rows[2024]) + r""" in 2024.
+\item The SAAQ's tables are the same series: """ + n(pqa["all"][2023]) + r""" vehicles in Québec in 2023 (the number of rows of the released file), """ + n(pqa["all"][2024]) + r""" in 2024 (""" + n(pqa["all"][2024] - ing.n_rows[2024]) + r""" more than the file), """ + n(pqa["all"][2025]) + r""" in 2025.
 \item The portal holds no year after 2022. Its note: « Les données ont été révisées pour respecter les nouvelles dispositions de la loi 25 ».
-\item The decision withheld the other columns under section 53 of the Act.
+\item The decision on file 03.06.34729 withheld the other columns under section 53 of the Act.
 \end{itemize}
 \end{frame}
 
-\begin{frame}{What the two sources share}
+\begin{frame}{What the two sources share, and what is published for 2023--2025}
 \begin{itemize}\setlength\itemsep{6pt}
-\item \textbf{Shared:} make, model, model year, and the municipality.
-\item \textbf{Only in 2011--2022:} class, type, fuel, net mass. A type or fuel figure for 2023--2024 is therefore \textbf{inferred}, and is labelled so wherever it appears.
+\item \textbf{Shared by the two files:} make, model, model year, and the municipality.
+\item \textbf{Only in 2011--2022:} class, type, fuel, net mass.
+\item \textbf{Québec and its regions, 2023--2025:} type of use, type and fuel are the SAAQ's \textbf{published} counts (file 03.06.35334).
+\item \textbf{Municipalities and FSAs, 2023--2024:} nothing is published. A type or fuel figure is \textbf{inferred}, and is labelled so wherever it appears.
 \item \textbf{Only in 2023--2024:} the FSA. A figure by FSA exists for two years only.
-\item \textbf{Not inferred for 2023--2024:} the class (personal or commercial use). It describes the use made of a vehicle, not the vehicle, so make, model and model year do not settle it.
+\item \textbf{Never inferred:} the class (personal or commercial use). It describes the use made of a vehicle, not the vehicle, so make, model and model year do not settle it.
 \end{itemize}
 \end{frame}
 
@@ -152,8 +297,24 @@ Plug-in hybrid, Québec, one year ahead & """ + p(fr("W", 1)[0]) + r"""~\% to $+
 \medskip
 \begin{itemize}\setlength\itemsep{3pt}
 \item Type is recovered to a fraction of one per cent.
-\item Electric vehicles are under-counted, because the newest model years are missing from the reference: the inferred electric counts for 2023--2024 run low.
-\item The test uses the open data's own codes. It does not measure the effect of the release's unedited codes.
+\item Electric vehicles are under-counted, because the newest model years are missing from the reference.
+\item The test uses the open data's own codes. It does not measure the effect of the release's unedited codes. The next slide sets the inference of 2023--2024, made on those unedited codes, against the SAAQ's published counts.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The inference against the SAAQ's published counts, 2023--2024}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrrrr@{}}""" + CMPHEAD + r"\multicolumn{7}{@{}l}{\textbf{Québec}} \\" + "\n" + "\n".join(cmprow(DECKLAB[r[0]], *r[1:]) for r in CMPROWS[:7]) + "\n" + r"\midrule\multicolumn{7}{@{}l}{\textbf{Island of Montréal (the SAAQ's region 06)}} \\" + "\n" + "\n".join(cmprow(DECKLAB[r[0]], *r[1:]) for r in CMPROWS[9:]) + r"""
+\bottomrule
+\end{tabular}
+
+{\scriptsize \%: inferred against published. Published: SAAQ, tables released under the access Act, file 03.06.35334. Island: the municipalities whose code begins with 66.}
+\smallskip
+\begin{itemize}\setlength\itemsep{2pt}
+\item The comparison was made after the published counts were seen. Nothing in the inference was changed.
+\item Type within """ + ab(au_max) + r"""~\%. Electric """ + ab(cd(QC, "electric", ALLV, 2023)) + r"""~\% low (2023) and """ + ab(cd(QC, "electric", ALLV, 2024)) + r"""~\% low (2024). Gasoline automobiles """ + ab(cd(QC, "gasoline", AUG, 2023)) + r"""~\% and """ + ab(cd(QC, "gasoline", AUG, 2024)) + r"""~\% high.
+\item From here on, Québec's figures for 2023--2025 are the published ones; municipal and FSA figures stay inferred.
 \end{itemize}
 \end{frame}
 
@@ -171,9 +332,11 @@ Automobiles and light trucks & """ + " & ".join(n(mau[y]) for y in (2011, 2021, 
 \item 2011 to 2021: """ + n(mau[2021] - mau[2011]) + r""" more automobiles and light trucks ($+$""" + p(100 * (mau[2021] / mau[2011] - 1)) + r"""~\%).
 \item 2022 is lower than 2021 by """ + n(mau[2021] - mau[2022]) + r""" in the published files; all vehicles fall by """ + n(allv[2021] - allv[2022]) + r""" the same year.
 \item 2023 and 2024 (inferred) stand """ + n(mau[2023] - mau[2021]) + r""" and """ + n(mau[2024] - mau[2021]) + r""" above 2021; the two years differ by """ + n(abs(mau[2024] - mau[2023])) + r""".
+\item Nothing is published for the municipality after 2022. On the island of Montréal (the SAAQ's region 06) the published count of automobiles and light trucks, """ + n(piu["all"][2023]) + r""" in 2023 and """ + n(piu["all"][2024]) + r""" in 2024, is within """ + ab(au_max) + r"""~\% of the count the same inference gives for the island.
 \end{itemize}
 \end{frame}
 
+""" + SL_ISLAND + "\n" + SL_PER1000 + "\n" + SL_PER1000_14 + "\n" + SL_LONG + "\n" + SL_LIMITS + r"""
 \begin{frame}{Vehicles by age: nothing inferred}
 """ + fig("age-bands", "age_bands") + r"""
 \end{frame}
@@ -233,15 +396,15 @@ FSA & Automobiles and light & Households, & Per & Commuters who & Rank from the 
 \end{itemize}
 \end{frame}
 
-\begin{frame}{Electric and hybrid vehicles, 2011--2024 (published 2017--2022, inferred before and after)}
+\begin{frame}{Electric and hybrid vehicles: Québec to 2025 (published), Montréal to 2024}
 """ + fig("electric", "electric") + r"""
 \end{frame}
 
-\begin{frame}{Automobiles and light trucks by fuel: Québec}
+\begin{frame}{Automobiles and light trucks by fuel: Québec (published 2017--2025)}
 """ + fig("automobile-fuel", "automobile_fuel_quebec") + r"""
 \end{frame}
 
-\begin{frame}{Automobiles and light trucks by fuel: Montréal}
+\begin{frame}{Automobiles and light trucks by fuel: Montréal (2023--2024 inferred)}
 """ + fig("automobile-fuel", "automobile_fuel_montreal") + r"""
 \end{frame}
 
@@ -258,8 +421,8 @@ FSA & Automobiles and light & Households, & Per & Commuters who & Rank from the 
 \begin{itemize}\setlength\itemsep{4pt}
 \item """ + str(len(rc)) + r""" legend values of the 2025 charts were recomputed: """ + str(int((rc.difference == 0).sum())) + r""" are identical. The other differs by """ + str(int(abs(rc.difference).max())) + r""" vehicles whose model year is invalid, which the application counted as 16 years or more.
 \item Hampstead, Montréal-Ouest, Côte-Saint-Luc and Westmount together: """ + n(enc[2011]) + r""" vehicles in 2011, """ + n(enc.max()) + r""" in """ + str(enc.idxmax()) + r""", """ + n(enc[2024]) + r""" in 2024 (nothing inferred).
-\item Snowmobiles in Québec: """ + n(qt[(qt.vtype == "MN") & (qt.year == 2011)].n.sum()) + r""" in 2011, """ + n(qt[(qt.vtype == "MN") & (qt.year == 2022)].n.sum()) + r""" in 2022 (published), """ + n(qt[(qt.vtype == "MN") & (qt.year == 2024)].n.sum()) + r""" in 2024 (inferred).
-\item Mopeds in Québec: """ + n(qt[(qt.vtype == "CY") & (qt.year == 2011)].n.sum()) + r""" in 2011, """ + n(qt[(qt.vtype == "CY") & (qt.year == 2022)].n.sum()) + r""" in 2022 (published), """ + n(qt[(qt.vtype == "CY") & (qt.year == 2024)].n.sum()) + r""" in 2024 (inferred).
+\item Snowmobiles in Québec: """ + n(qt[(qt.vtype == "MN") & (qt.year == 2011)].n.sum()) + r""" in 2011, """ + n(qt[(qt.vtype == "MN") & (qt.year == 2022)].n.sum()) + r""" in 2022, """ + n(pmn[2024]) + r""" in 2024 and """ + n(pmn[2025]) + r""" in 2025 (all published; 2023--2025 from the SAAQ's tables).
+\item Mopeds in Québec: """ + n(qt[(qt.vtype == "CY") & (qt.year == 2011)].n.sum()) + r""" in 2011, """ + n(qt[(qt.vtype == "CY") & (qt.year == 2022)].n.sum()) + r""" in 2022, """ + n(pcy[2024]) + r""" in 2024 and """ + n(pcy[2025]) + r""" in 2025 (all published; 2023--2025 from the SAAQ's tables).
 \end{itemize}
 \begin{center}\includegraphics[height=0.42\textheight]{""" + str(FIG / "enclaves" / "enclaves_en.png") + r"""}\end{center}
 \end{frame}
@@ -293,12 +456,15 @@ FSA & Automobiles and light & Households, & Per & Commuters who & Rank from the 
 \end{frame}
 
 \begin{frame}{Limits, and what is not yet done}
-\begin{itemize}\setlength\itemsep{5pt}
-\item Type and fuel for 2023--2024 are inferred; class cannot be. Electric and plug-in counts outside 2017--2022 are inferred and shown as such; forward they run low (electric by 4 to 19~\% on published years).
+\small
+\begin{itemize}\setlength\itemsep{4pt}
+\item Québec, 2023--2025: type and fuel are the SAAQ's published counts. Municipalities and FSAs, 2023--2024: type and fuel are inferred, and shown as such; class cannot be inferred. Fuel before 2017 is inferred everywhere.
+\item The inference measured against the published counts of 2023 and 2024: type within """ + ab(au_max) + r"""~\% (Québec and the island of Montréal); electric vehicles in Québec """ + ab(cd(QC, "electric", ALLV, 2023)) + r"""~\% low one year ahead and """ + ab(cd(QC, "electric", ALLV, 2024)) + r"""~\% low two years ahead; gasoline automobiles """ + ab(cd(QC, "gasoline", AUG, 2023)) + r"""~\% and """ + ab(cd(QC, "gasoline", AUG, 2024)) + r"""~\% high. The error of a municipal or FSA figure cannot be measured: nothing is published for them.
+\item The SAAQ's tables give regions. The island of Montréal (region 06) is not the municipality of Montréal. The island's series is tested back to """ + str(P0) + r""" and joined by a chain for """ + rg(Y_CHAIN) + r"""; earlier figures count other things, and the long record is not one series.
 \item Mass and licences stop at 2022. By FSA there are two years, so no local trend.
 \item Registrations count vehicles owned, not trips made or distance driven. Vehicles owned by businesses are included everywhere.
 \item The reason for the lower published count of 2022 is not established here.
-\item Not yet done: electric vehicles for 2023--2024 with an outside reference for new models; yearly population estimates; the French versions of the note and deck.
+\item Not yet done: the French versions of the note and deck.
 \item Code, tables and figures: \texttt{github.com/OpenMobilityData/Quebec-vehicle-registrations}
 \end{itemize}
 \end{frame}
@@ -306,20 +472,25 @@ FSA & Automobiles and light & Households, & Per & Commuters who & Rank from the 
 """
 
 LAY = (
-    "Until 2022 the SAAQ published a yearly file with one line for every vehicle registered in Québec. It then stopped. "
-    "The files it released for 2023 and 2024 under the access-to-information law give only the make, model, model year and place of registration. "
-    "This note joins the two sources so that the same questions can be followed from 2011 to 2024.\n\n"
-    "The kind of vehicle is worked out from its make, model and model year, using the earlier files as the key. The method was tested on the years where the answer is known: "
-    f"for automobiles and light trucks in Montréal it lands within {p(aum.abs().max(), 2)} per cent of the published count. It runs low for electric vehicles, "
-    "whose newest models are missing from the key, so their 2023 and 2024 counts are likely low.\n\n"
-    f"In the municipality of Montréal there were {n(mau[2011]).replace('{,}', ',')} automobiles and light trucks in 2011 and {n(mau[2021]).replace('{,}', ',')} in 2021. "
-    f"The published count for 2022 is lower. The counts worked out for 2023 and 2024 are about {n(round(mau[2024], -3)).replace('{,}', ',')}, "
-    f"some {n(round(abs(sc.count_minus_trend[2024]), -3)).replace('{,}', ',')} below where the growth of 2011 to 2021 was heading.\n\n"
-    f"Vehicles are kept longer. Of the automobiles on the road at three years old, half were still registered at {half[PER[0]]} years early in the period "
-    f"and at {half[PER[2]]} years at its end. They are also heavier: in Montréal the average went from {n(mam.mean_kg[2011]).replace('{,}', ',')} to {n(mam.mean_kg[2022]).replace('{,}', ',')} kilograms between 2011 and 2022.\n\n"
-    f"The newer files also give the first three characters of the postal code. The two postal areas crossed by rue de Terrebonne have "
-    f"{p(v24.loc['H4A'].au_per_household, 2)} and {p(v24.loc['H4B'].au_per_household, 2)} automobiles per household, against a middle value of {p(isl.au_per_household.median(), 2)} for the island of Montréal and Laval.\n\n"
-    "The files count vehicles that are owned, including those of businesses. They do not say how far a vehicle is driven or where it is parked."
+    "Until 2022 the SAAQ published a yearly file with one line per vehicle registered in Québec. "
+    "Its files for 2023 and 2024, released under the access-to-information law, give only make, model, model year and place of registration. "
+    "This note joins the two sources.\n\n"
+    "Kind of vehicle and fuel are worked out from make, model and model year. "
+    "In July 2026 the SAAQ released its own counts for 2023 to 2025 by region, kind of vehicle and fuel. For Québec this note now uses them: "
+    f"{n(pqa.L[2025]).replace('{,}', ',')} electric vehicles at the end of 2025. Against them, the worked-out count of automobiles and light trucks was within {ab(au_max)} per cent, for Québec and the island of Montréal; "
+    f"that of Québec's electric vehicles was {ab(cd(QC, 'electric', ALLV, 2023), 0)} per cent low for 2023 and {ab(cd(QC, 'electric', ALLV, 2024), 0)} per cent for 2024. "
+    "For a municipality or postal area nothing is published: the counts stay worked out.\n\n"
+    f"The municipality of Montréal had {n(mau[2011]).replace('{,}', ',')} automobiles and light trucks in 2011, {n(mau[2021]).replace('{,}', ',')} in 2021 and fewer in 2022. "
+    f"The counts worked out for 2023 and 2024 are about {n(round(mau[2024], -3)).replace('{,}', ',')}, "
+    f"some {n(round(abs(sc.count_minus_trend[2024]), -3)).replace('{,}', ',')} below where the growth of 2011–2021 was heading.\n\n"
+    f"On the island of Montréal, a larger territory, the SAAQ's own counts go back to {I0}: {n(round(IA[I0], -3)).replace('{,}', ',')} vehicles then, "
+    f"{n(round(IA[IPEAK], -3)).replace('{,}', ',')} in {IPEAK}, {n(round(IA[I1], -3)).replace('{,}', ',')} in {I1}. "
+    f"Older official figures, from {LC.index.min()}, count other things and are not joined.\n\n"
+    f"Vehicles are kept longer: half of the automobiles registered at age three remained at {half[PER[0]]} years early on, "
+    f"{half[PER[2]]} at the end. They are heavier: {n(mam.mean_kg[2011]).replace('{,}', ',')} kilograms on average in Montréal in 2011, {n(mam.mean_kg[2022]).replace('{,}', ',')} in 2022.\n\n"
+    f"The two postal areas crossed by rue de Terrebonne have "
+    f"{p(v24.loc['H4A'].au_per_household, 2)} and {p(v24.loc['H4B'].au_per_household, 2)} automobiles per household; the middle value for the island and Laval is {p(isl.au_per_household.median(), 2)}.\n\n"
+    "The files count vehicles owned, businesses included, with no distance driven or place of parking."
 )
 WORDS = len(LAY.split())
 assert WORDS <= 300, WORDS
@@ -328,13 +499,70 @@ tex = lambda t: t.replace("%", r"\%").replace("\n\n", "\n\n")
 nfig = lambda name, stem, cap, w=1.0: (rf"\begin{{figure}}[H]\centering\includegraphics[width={w}\linewidth]{{{FIG / name / (stem + '_en.png')}}}"
                                         rf"\caption{{{cap}}}\end{{figure}}")
 DRAFT = "" if FINAL else r"\fancyhead[C]{\small\textcolor{red!70!black}{DRAFT for the author\textquoteright{}s review, " + TAG + "}}"
+hfig = lambda name, stem, cap, label, w=1.0: (rf"\begin{{figure}}[H]\centering\includegraphics[width={w}\linewidth]{{{FIG / name / (stem + '_en.png')}}}"
+                                              rf"\caption{{{cap}}}\label{{{label}}}\end{{figure}}")
+yy = lambda d_: rg(d_.year) if hasattr(d_, "year") else rg(d_.index)
+
+NOTE_HIST = (r"""\subsection{The island of Montréal, """ + rg(HI.index) + r"""}\label{sec:island}
+For the municipality of Montréal no published count of vehicles earlier than the open data of """ + str(Y_WB.max() + 1) + r""" was found. For the island of Montréal (the SAAQ's administrative region 06: the municipality of Montréal and the fifteen other municipalities of the island) the SAAQ's own publications give the vehicles authorized to circulate on December 31 back to """ + str(I0) + r""", and other official publications give counts of other kinds back to """ + str(Y_REGIE.min()) + r""". Figure~\ref{fig:island} sets them out, each drawn as what it is. The publications, the pages read, the way each was read and the tests are listed in \texttt{history/README.md}; the publications themselves are not reproduced in the repository. The series is in \texttt{history\_island\_series.csv}, with a source and a status for each year. The rule for joining a source was written before any source was read: a difference of 1~\% or less in every year shared with a series already accepted makes it the same series; more than 1~\% and at most 3~\%, a separate, labelled series; with no shared year, context only.
+
+""" + hfig("island-series", "island_series", "Vehicles registered on the island of Montréal (the SAAQ's region 06), " + rg(HI.index) + ", with the municipality of Montréal from " + str(Y_WB.max() + 1) + " for comparison. Hollow or dotted: an earlier edition or context. The municipality's automobiles and light trucks of 2023 and 2024 are inferred.", "fig:island") + r"""
+
+\begin{itemize}
+\item \emph{""" + rg(HI.index[HI.status == "anchor"]) + r"""}: the open data, counted for region 06.
+\item \emph{""" + rg(Y_PUB) + r"""}: the SAAQ's tables released under the Act (file 03.06.35334, section 1): published counts.
+\item \emph{""" + rg(Y_WB) + r"""}: the SAAQ's table of vehicles in circulation by type of use and type of vehicle for the agglomeration of Montréal, republished by the Ville de Montréal (Montréal en statistiques), which runs from """ + str(Y_WB.min()) + r""" to """ + str(max(HT["same_years"])) + r""". In each of the """ + str(len(HT["same_years"])) + r""" years """ + str(min(HT["same_years"])) + r""" to """ + str(max(HT["same_years"])) + r""" its total and its automobiles and light trucks of personal use equal the counts of the open data; its automobiles and light trucks of every use are """ + str(min(HT["autres"])) + r""" to """ + str(max(HT["autres"])) + r""" lower, the automobiles that the open data class under « autres ». It is the same series.
+\item \emph{""" + rg(Y_CHAIN) + r"""}: the SAAQ's report for 2003 (\emph{Bilan 2003}, Tableau 86). In the """ + str(len(HT["chain_years"])) + r""" years """ + str(HT["chain_years"][0]) + r""" to """ + str(HT["chain_years"][-1]) + r""" that it shares with the later table, its total is within """ + p(HT["chain_total_within"], 2) + r"""~\% and its automobiles and light trucks on the road network within """ + p(HT["chain_au_within"], 2) + r"""~\%. Its count for personal use alone is """ + p(HT["chain_personal"][0]) + r""" to """ + p(HT["chain_personal"][-1]) + r"""~\% lower, vehicles having been reclassified between editions: it is not joined, and the personal-use line begins in """ + str(P0) + r""". For """ + str(Y_CHAIN.min()) + r""" and """ + str(Y_CHAIN.max()) + r""" the automobiles and light trucks leave out those of restricted and off-network use (""" + n(OFFNET) + r""" in """ + str(P0) + r""").
+\item \emph{""" + rg(Y_FED) + r"""}: Statistics Canada's yearly report of registrations (catalogue 53-219), row « Communauté urbaine de Montréal »: automobiles, trucks and buses, without motorcycles, mopeds, tool vehicles or off-road vehicles. In """ + str(HT["federal_year"]) + r""", the one year both give, its total (""" + n(HT["federal_total"]) + r""") is """ + str(HT["federal_difference"]) + r""" vehicles from the sum of the same categories in the SAAQ's report (""" + n(HT["saaq_same_categories"]) + r"""). It is a third measure and is drawn as its own line.
+\item \emph{""" + rg(Y_REGIE) + r"""}: the report of the Régie de l'assurance automobile du Québec on the vehicle fleet (1990, Tableau 31). Its categories come from plate prefixes and it shares no year with a source that was tested. It is context: drawn dotted, joined to nothing.
+\item \emph{""" + str(Y_REGIE.max() + 1) + "--" + str(Y_FED.min() - 1) + r"""}: nothing was found.
+\end{itemize}
+
+\begin{center}\small\begin{tabular}{@{}lrrrrl@{}}\toprule
+ & All & Automobiles and light & of which & Automobiles, trucks & \\
+Year & vehicles & trucks, every use & personal use & and buses & Source \\\midrule
+""" + "\n".join(hrow(y) for y in BENCH) + r"""
+\bottomrule\end{tabular}\\[2pt]{\footnotesize Island of Montréal (the SAAQ's region 06), December 31. Italic: the Régie's total, context only. Empty: not given by the source.}\end{center}
+
+On the island, all vehicles go from """ + n(IA[I0]) + r""" in """ + str(I0) + r""" to """ + n(IA[2011]) + r""" in 2011, """ + n(IA[IPEAK]) + r""" in """ + str(IPEAK) + r""", the highest count of the series, and """ + n(IA[I1]) + r""" in """ + str(I1) + r""". Automobiles and light trucks of every use go from """ + n(IU[P0]) + r""" in """ + str(P0) + r""" to """ + n(IU[2011]) + r""" in 2011, """ + n(IU[IPEAK]) + r""" in """ + str(IPEAK) + r""" and """ + n(IU[I1]) + r""" in """ + str(I1) + r"""; those of personal use from """ + n(IP[P0]) + r""" in """ + str(P0) + r""" to """ + n(IP[2011]) + r""" in 2011, """ + n(IP[2022]) + r""" in 2022 and """ + n(IP[I1]) + r""" in """ + str(I1) + r""". The Régie's total, in its own categories, goes from """ + n(IA[Y_REGIE.min()]) + r""" in """ + str(Y_REGIE.min()) + r""" to """ + n(IA[Y_REGIE.max()]) + r""" in """ + str(Y_REGIE.max()) + r""", and Statistics Canada's automobiles, trucks and buses from """ + n(IF[Y_FED.min()]) + r""" in """ + str(Y_FED.min()) + r""" to """ + n(IF[Y_FED.max()]) + r""" in """ + str(Y_FED.max()) + r""".
+
+One movement of the recent years comes from a single town. In this repository's files the town of Mont-Royal has """ + n(MR[2020]) + r""" vehicles in 2020, """ + n(MR[2021]) + r""" in 2021, """ + n(MR[2022]) + r""" in 2022 and """ + n(MR[2023]) + r""" in 2023 (\texttt{vehicles\_by\_municipality.csv}): a fleet of new commercial vehicles registered in the town in 2021 and 2022 (its commercial automobiles and light trucks number """ + n(FN("town of Mont-Royal", "commercial automobiles and light trucks (class CAU)", 2020)) + r""" in 2020 and """ + n(FN("town of Mont-Royal", "commercial automobiles and light trucks (class CAU)", 2022)) + r""" in 2022). The island's rise of """ + n(IA[2021] - IA[2020]) + r""" vehicles in 2021 and its fall of """ + n(IA[2022] - IA[2023]) + r""" in 2023 are in part this fleet. The files carry no owner, so where those vehicles went is not established. One resemblance is noted, and no more is claimed for it: in the files released for 2023 and 2024, """ + n(FN(FN_B3J, "all vehicles", 2023)) + r""" and """ + n(FN(FN_B3J, "all vehicles", 2024)) + r""" vehicles carry no Québec region and the postal area B3J, which is in Halifax, Nova Scotia; in the 2023 file """ + n(FN(FN_B3J, "all vehicles, model year 2021", 2023)) + r""" of them are of model year 2021 and """ + n(FN(FN_B3J, "all vehicles, model year 2022", 2023)) + r""" of model year 2022, beside """ + n(FN("town of Mont-Royal", "commercial automobiles and light trucks, model year 2021", 2022)) + r""" and """ + n(FN("town of Mont-Royal", "commercial automobiles and light trucks, model year 2022", 2022)) + r""" for the town's commercial automobiles and light trucks in the 2022 file (\texttt{mont\_royal\_fleet\_note.csv}). The open data of 2022 carry no postal area, and a resemblance of profiles is not an identification. No adjustment is made to any series; the personal-use count is the one a fleet does not move.
+
+The two thin lines of Figure~\ref{fig:island} are the municipality of Montréal from """ + str(Y_WB.max() + 1) + r""", as in section~\ref{sec:montreal}: all vehicles, and automobiles and light trucks, whose counts of 2023 and 2024 are inferred. In 2022 the municipality has """ + n(HI.municipality_all_vehicles[2022]) + r""" of the island's """ + n(IA[2022]) + r""" vehicles. The island is not used for the municipality anywhere in this note, nor the municipality for the island.
+
+\subsection{Per 1{,}000 residents}\label{sec:per1000}
+Figures~\ref{fig:per1000} and~\ref{fig:per1000b} divide the island's counts by the yearly population estimates of the Institut de la statistique du Québec for the administrative region of Montréal: the vehicles of December 31 over the residents of July 1 of the same year. The first figure uses residents of all ages, which the table read gives from """ + str(H1.index.min()) + r"""; the second uses residents aged 14 and over, the denominator of the Institut's own rate of light personal-use vehicles in circulation, estimated by age from """ + str(H14.index.min()) + r""". The estimates are on the boundaries of 2025; those of 2022 to 2024 are marked revised and that of 2025 provisional. These rates are counts of registered vehicles over the yearly population estimate; they are not a measure of use.
+
+""" + hfig("per-1000-residents", "per_1000_residents_all_ages", "Vehicles registered per 1{,}000 residents of all ages, island of Montréal, " + rg(H1.index) + ". Diamonds: the municipality of Montréal at the years for which its population estimate was read.", "fig:per1000")
+    + hfig("per-1000-residents", "per_1000_residents_aged_14_and_over", "Vehicles registered per 1{,}000 residents aged 14 and over, island of Montréal, " + rg(H14.index) + ".", "fig:per1000b") + r"""
+
+Per 1{,}000 residents of all ages, all vehicles on the island go from """ + p(A1[I0]) + r""" in """ + str(I0) + r""" to """ + p(A1[2010]) + r""" in 2010, """ + p(A1[IPEAK]) + r""" in """ + str(IPEAK) + r""" and """ + p(A1[I1]) + r""" in """ + str(I1) + r"""; automobiles and light trucks of every use from """ + p(U1[I0]) + r""" to """ + p(U1[2010]) + r""", """ + p(U1[IPEAK]) + r""" and """ + p(U1[I1]) + r"""; those of personal use from """ + p(P1[P0]) + r""" in """ + str(P0) + r""" to """ + p(P1[PP1]) + r""" in """ + str(PP1) + r""" and """ + p(P1[I1]) + r""" in """ + str(I1) + r""". Per 1{,}000 residents aged 14 and over, all vehicles are """ + p(A14[I0]) + r""" in """ + str(I0) + r""", """ + p(A14[IPEAK]) + r""" in """ + str(IPEAK) + r""" and """ + p(A14[I1]) + r""" in """ + str(I1) + r"""; automobiles and light trucks of every use """ + p(U14[I0]) + r""", """ + p(U14[IPEAK]) + r""" and """ + p(U14[I1]) + r"""; those of personal use """ + p(P14[P0]) + r""" in """ + str(P0) + r""", """ + p(P14[PP14]) + r""" in """ + str(PP14) + r""" and """ + p(P14[I1]) + r""" in """ + str(I1) + r""".
+
+A rate moves with the population estimate as much as with the vehicles. The estimate of the island's residents falls by """ + n(RES[2020] - RES[2021]) + r""" in 2021 and rises by """ + n(RES[2024] - RES[2022]) + r""" between 2022 and 2024. The highest rate, in """ + str(IPEAK) + r""", and the fall to 2024 are in large part those movements, and the years 2021 and 2022 carry the fleet registered in Mont-Royal (section~\ref{sec:island}). The estimates of 2022 to 2024 can be revised again.
+
+For the municipality of Montréal the Institut's table of municipalities of 25{,}000 residents and over gives, among the years used here, an estimate for """ + ", ".join(str(y) for y in HMU.index[:2]) + r""" and """ + str(HMU.index[2]) + r""" to """ + str(HMU.index[-1]) + r""". The municipality's rates at those years are the diamonds of Figure~\ref{fig:per1000}: """ + ", ".join(p(x) for x in MA_[:-1]) + r""" and """ + p(MA_.iloc[-1]) + r""" vehicles per 1{,}000 residents, and """ + ", ".join(p(x) for x in MU_[:-3]) + r""" and """ + p(MU_.iloc[-3]) + r""" automobiles and light trucks to 2022, then """ + p(MU_.iloc[-2]) + r""" and """ + p(MU_.iloc[-1]) + r""" with the inferred counts of 2023 and 2024. They differ from the """ + p(pr.per_1000_residents[2016], 0) + r""" and """ + p(pr.per_1000_residents[2021], 0) + r""" of section~\ref{sec:montreal}, which divide the counts of 2016 and 2021 by the census populations (""" + n(pr.population_census[2016]) + r""" and """ + n(pr.population_census[2021]) + r""") where these divide them by the Institut's estimates (""" + n(HMU.residents_july_1[2016]) + r""" and """ + n(HMU.residents_july_1[2021]) + r""").
+
+\subsection{The long record, 1899--""" + str(I1) + r"""}\label{sec:long}
+Figure~\ref{fig:long} sets the island's series beside the earlier official counts found for the City of Montréal and for the island, back to the first years of the automobile. The segments count different things, for territories that changed. They are not joined, and no gap is filled: the figure is a record of what was published, not one series. The figures are in \texttt{history\_long\_record.csv}, each with what it counts, its source and how it was read.
+
+""" + hfig("long-record", "long_record", "Motor vehicles registered in Montréal, 1899--" + str(I1) + ": the official counts found, by kind of count. Nothing is joined.", "fig:long") + r"""
+
+Three dates are marked on the axis. \emph{November 1899}: the first automobile in Montréal, a steam car, by the account of the City's history museum (Encyclopédie du MEM), which gives the month and cites no source. The day, November 21, is given in the title under which Bibliothèque et Archives nationales du Québec catalogues an illustration printed in \emph{Album universel} of May 9, 1903 (p.~41): in print three and a half years after the event. No report of 1899 was read. \emph{May 1, 1904}: a by-law of the City of Montréal requires a licence of « Proprietors of automobiles or other similar vehicles » (Gazette municipale de Montréal, April 25, 1904); the pages read show a licence and a fee, not a register or a number. \emph{March 9, 1906}: Québec's act respecting motor vehicles (6 Éd.~VII, chap.~13) makes registration compulsory with the provincial treasurer, who is to « enregistrer ce véhicule-moteur dans un livre tenu à cette fin dans le département, et lui assigner un numéro distinct » (s.~3), and annuls municipal by-laws on registration or numbering (s.~31). The act of May 31, 1904 on automobiles (4 Éd.~VII, chap.~30) has no registration provision. \textbf{No date is established for the first registered vehicle in Montréal}: no register entry, certificate or official statement of a first registration was found in what was read.
+
+What each segment counts. \emph{The City of Montréal as it then was.} """ + yy(L_THESIS[L_THESIS.series == "city"]) + r""": motor vehicles registered, from a table of a doctoral thesis (D.~Veilleux, McGill University, 1998, Tableau 2.2, p.~120) that cites Québec's \emph{Annuaire statistique}; the yearbook was not reached, so this is a secondary source, drawn dotted. """ + yy(L_PROV) + r""": registrations as compiled by the province, from the yearly reports of the Dominion Bureau of Statistics (catalogue 53-201), whose headings vary. """ + yy(L_OFFICE) + r""": licences issued, by issuing office (catalogue 53-203). """ + yy(L_ADDR[L_ADDR.series == "city"]) + r""": vehicles by the owner's home address. \emph{The island.} """ + yy(L_THESIS[L_THESIS.series == "island"]) + r""": the same thesis table, for the cities, towns or counties of the island as the yearbook grouped them. """ + yy(L_COUNTY) + r""": the county rows of the federal reports (with Île Jésus in 1943--1946). """ + yy(L_ADDR[L_ADDR.series == "island"]) + r""": vehicles by the owner's home address. The City's first count in this record is """ + n(LC[LC.index.min()]) + r""" vehicles in """ + str(LC.index.min()) + r""" and its last """ + n(LC[LC.index.max()]) + r""" in """ + str(LC.index.max()) + r"""; the island's rows reach """ + n(LI.max()) + r""" in """ + str(LI.idxmax()) + r""". For """ + yy(LT) + r""" the federal reports print registration transactions, in which a vehicle sold within the province counts again, by issuing office from 1964 and without the registrations issued by mail from 1969. They are in the table and are not drawn, so that """ + str(L_ADDR.year.max() + 1) + "--" + str(LCIRC.index.min() - 1) + r""" has no count of vehicles. From """ + str(LCIRC.index.min()) + r""" the counts are of vehicles in circulation at the end of the year: the Régie's total (""" + rg(Y_REGIE) + r"""), Statistics Canada's automobiles, trucks and buses (""" + rg(Y_FED) + r""") and the SAAQ's count of all vehicles on the island (""" + str(I0) + "--" + str(I1) + r"""). The federal figures of """ + str(L_PROV.year.min()) + "--" + str(LT.index.max()) + r""" were read by eye on scanned pages. The City's territory grew by annexation over these years, and the island's rows are counties as printed.
+
+""" + hfig("long-record", "long_record_with_limits", "The City of Montréal as it then was (to " + str(LC.index.max()) + ") and the municipality of Montréal (" + str(Y_WB.max() + 1) + "--" + str(M_LAST) + "), with the two hypothetical limits of section~\\ref{sec:space}, computed for the municipality on today's streets. The island's series are not drawn. Nothing is joined.", "fig:longlimits") + r"""
+
+Figure~\ref{fig:longlimits} sets the counts found for the City of Montréal as it then was (to """ + str(LC.index.max()) + r""") and for the municipality of Montréal (""" + str(Y_WB.max() + 1) + "--" + str(M_LAST) + r""") against the two hypothetical limits of section~\ref{sec:space}, drawn as bands: room at the curb for """ + n(PARK[0]) + r""" to """ + n(PARK[1]) + r""" parked vehicles at 6 to 5~m each, and room in the travel lanes for """ + n(DRIVE[0]) + r""" to """ + n(DRIVE[1]) + r""" vehicles at 8 to 6~m each. The bands are computed for the streets of the municipality of Montréal as they are today. The island's series are therefore left out of this figure, which has no enlargement of the first years. The City of """ + str(LC.index.min()) + "--" + str(LC.index.max()) + r""" and the municipality of """ + str(Y_WB.max() + 1) + "--" + str(M_LAST) + r""" are not the same territory, and no count was found for either in the years between. Vehicles registered in the island's other towns, and beyond, are also driven and parked in the municipality, in numbers not measured here. The bands are hypothetical limits under stated assumptions, never measurements of parking or of congestion: vehicles kept off the street are in neither, the registered vehicles are never all on the road at once, and vehicles registered elsewhere are not counted.
+
+""")
 
 NOTE = r"""\documentclass[10.5pt,a4paper]{article}
 \usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage[scaled=0.95]{helvet}\renewcommand{\familydefault}{\sfdefault}
 \usepackage[a4paper,margin=2.2cm]{geometry}\usepackage{graphicx,booktabs,amsmath,caption,xcolor,enumitem,array,float,fancyhdr}\usepackage[hidelinks]{hyperref}
 \captionsetup{font=small,labelfont=bf}\setlength{\parskip}{0.5em}\setlength{\parindent}{0pt}\setlist{itemsep=2pt,topsep=3pt}
 \pagestyle{fancy}\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}""" + DRAFT + r"""
-\title{\textbf{Vehicle registrations in Québec, 2011--2024}\\[4pt]\large Joining the SAAQ's open data with the files released under the access Act}
+\title{\textbf{Vehicle registrations in Québec, 2011--2024}\\[4pt]\large Joining the SAAQ's open data with the files released under the access Act,\\ with the SAAQ's published tables for 2023--2025 and the historical record for Montréal}
 \author{Rick Hoge, PhD}\date{""" + now.strftime("%B %-d, %Y") + r""" \quad {\small """ + TAG + r"""}}
 \begin{document}\maketitle\thispagestyle{fancy}
 
@@ -345,7 +573,7 @@ NOTE = r"""\documentclass[10.5pt,a4paper]{article}
 \newpage
 
 \section*{Abstract}
-The Société de l'assurance automobile du Québec (SAAQ) published one record per registered vehicle for each year from 2011 to 2022, with the vehicle's class, type, make, model, model year, net mass, fuel and municipality. The files it released for 2023 and 2024 under the access Act carry seven columns: year, make, model, model year, municipality, region and the first three characters of the postal code (FSA). This note describes a pipeline that joins the two sources: the release's make and model strings are mapped by stated rules onto the codes of the open data (""" + p(lvl[(2023, "make and model")]) + r"""~\% of the 2023 vehicles and """ + p(lvl[(2024, "make and model")]) + r"""~\% of the 2024 vehicles resolved to make and model), and the vehicle type is inferred from make, model and model year as an expected count. Applied to each published year from the years before it, the inferred count of automobiles and light trucks in the municipality of Montréal differs from the published count by """ + p(aum.min(), 2) + r"""~\% to """ + p(aum.max(), 2) + r"""~\% (""" + str(len(aum)) + r""" tests); electric vehicles are under-counted by """ + p(abs(fr("L", 1)[1])) + r"""~\% to """ + p(abs(fr("L", 2)[0])) + r"""~\%, and the electric counts inferred for 2023--2024 are therefore likely low. Results: Montréal had """ + n(mau[2011]) + r""" automobiles and light trucks in 2011, """ + n(mau[2021]) + r""" in 2021, """ + n(mau[2022]) + r""" in 2022 (published), and """ + n(mau[2023]) + r""" and """ + n(mau[2024]) + r""" in 2023 and 2024 (inferred); half of the automobiles registered in Québec at age 3 remain at """ + str(half[PER[0]]) + r""" years in """ + PER[0].replace(" to ", "--") + r""" and at """ + str(half[PER[2]]) + r""" years in """ + PER[2].replace(" to ", "--") + r"""; the mean net mass of Montréal's automobiles rises from """ + n(mam.mean_kg[2011]) + r""" to """ + n(mam.mean_kg[2022]) + r"""~kg (2011--2022); in the FSAs H4A and H4B there are """ + p(v24.loc["H4A"].au_per_household, 2) + r""" and """ + p(v24.loc["H4B"].au_per_household, 2) + r""" automobiles and light trucks per household in 2024, against a median of """ + p(isl.au_per_household.median(), 2) + r""" for the """ + str(len(isl)) + r""" FSAs beginning with H. The files count vehicles owned, businesses included; they carry no distance driven and no place of parking.
+The Société de l'assurance automobile du Québec (SAAQ) published one record per registered vehicle for each year from 2011 to 2022, with the vehicle's class, type, make, model, model year, net mass, fuel and municipality. The files it released for 2023 and 2024 under the access Act carry seven columns: year, make, model, model year, municipality, region and the first three characters of the postal code (FSA). This note describes a pipeline that joins the two sources: the release's make and model strings are mapped by stated rules onto the codes of the open data (""" + p(lvl[(2023, "make and model")]) + r"""~\% of the 2023 vehicles and """ + p(lvl[(2024, "make and model")]) + r"""~\% of the 2024 vehicles resolved to make and model), and the vehicle type is inferred from make, model and model year as an expected count. Applied to each published year from the years before it, the inferred count of automobiles and light trucks in the municipality of Montréal differs from the published count by """ + p(aum.min(), 2) + r"""~\% to """ + p(aum.max(), 2) + r"""~\% (""" + str(len(aum)) + r""" tests); electric vehicles are under-counted by """ + p(abs(fr("L", 1)[1])) + r"""~\% to """ + p(abs(fr("L", 2)[0])) + r"""~\%. On July 20, 2026 the SAAQ released under the Act, to another requester (file 03.06.35334), its own tables of the vehicles in circulation on December 31 of 2023, 2024 and 2025 by administrative region, type of use, type of vehicle and fuel. For Québec this note uses those published counts. Set against them, the inferred count of automobiles and light trucks is """ + ab(cd(QC, AUG, AUG, 2023), 2) + r"""~\% and """ + ab(cd(QC, AUG, AUG, 2024), 2) + r"""~\% high for Québec (2023, 2024) and """ + ab(cd(ISL, AUG, AUG, 2023), 2) + r"""~\% and """ + ab(cd(ISL, AUG, AUG, 2024), 2) + r"""~\% high for the island of Montréal; the inferred count of electric vehicles in Québec is """ + ab(cd(QC, "electric", ALLV, 2023)) + r"""~\% low for 2023 and """ + ab(cd(QC, "electric", ALLV, 2024)) + r"""~\% low for 2024. No count by type or fuel is published for a municipality or a postal area after 2022: those figures remain inferred. Results: the municipality of Montréal had """ + n(mau[2011]) + r""" automobiles and light trucks in 2011, """ + n(mau[2021]) + r""" in 2021, """ + n(mau[2022]) + r""" in 2022 (published), and """ + n(mau[2023]) + r""" and """ + n(mau[2024]) + r""" in 2023 and 2024 (inferred); Québec had """ + n(evq.L[2022]) + r""" electric vehicles in 2022 and """ + n(pqa.L[2023]) + r""", """ + n(pqa.L[2024]) + r""" and """ + n(pqa.L[2025]) + r""" in 2023, 2024 and 2025 (published); half of the automobiles registered in Québec at age 3 remain at """ + str(half[PER[0]]) + r""" years in """ + PER[0].replace(" to ", "--") + r""" and at """ + str(half[PER[2]]) + r""" years in """ + PER[2].replace(" to ", "--") + r"""; the mean net mass of Montréal's automobiles rises from """ + n(mam.mean_kg[2011]) + r""" to """ + n(mam.mean_kg[2022]) + r"""~kg (2011--2022); in the FSAs H4A and H4B there are """ + p(v24.loc["H4A"].au_per_household, 2) + r""" and """ + p(v24.loc["H4B"].au_per_household, 2) + r""" automobiles and light trucks per household in 2024, against a median of """ + p(isl.au_per_household.median(), 2) + r""" for the """ + str(len(isl)) + r""" FSAs beginning with H. For the island of Montréal (the SAAQ's administrative region 06, a larger territory than the municipality) the note also sets out the counts published by the SAAQ back to """ + str(I0) + r""" (""" + n(IA[I0]) + r""" vehicles in """ + str(I0) + r""", """ + n(IA[IPEAK]) + r""" in """ + str(IPEAK) + r""" and """ + n(IA[I1]) + r""" in """ + str(I1) + r"""), the same per 1{,}000 residents, and the official counts of other kinds found back to """ + str(LC.index.min()) + r""", which are shown side by side and not joined. The files count vehicles owned, businesses included; they carry no distance driven and no place of parking.
 
 \tableofcontents
 
@@ -354,10 +582,17 @@ The Société de l'assurance automobile du Québec (SAAQ) published one record p
 Years & Source & Columns \\\midrule
 2011--2022 & SAAQ open data, « Véhicules en circulation » (Données Québec, CC BY 4.0), vehicles authorized to circulate on December 31; files as revised by the SAAQ on December 18, 2023 & class, type, make, model, model year, net mass, cylinders, displacement, axles, colour, fuel (from 2017), region, MRC, municipality code \\[4pt]
 2023--2024 & Files released by the SAAQ under the access Act, file 03.06.34729 (decision of September 17, 2025) & year, make, model, model year, municipality name, region, FSA \\[4pt]
+2023--2025 & Tables released by the SAAQ under the access Act to another requester, file 03.06.35334 (reply of July 20, 2026), posted by the SAAQ on its website & counts, not one row per vehicle: vehicles authorized to circulate on December 31, by administrative region of the owner's residence, type of use, type of vehicle and fuel; no municipality, no FSA, no make, model or model year \\[4pt]
 2011--2022 & SAAQ open data, « Permis de conduire » (CC BY 4.0), licence holders on June 1 & age band, sex, MRC, region, licence type and classes, experience \\\bottomrule
 \end{tabular}
 
-The vehicle files hold """ + n(ing.n_rows[2011]) + r""" rows for 2011, """ + n(ing.n_rows[2022]) + r""" for 2022, """ + n(ing.n_rows[2023]) + r""" for 2023 and """ + n(ing.n_rows[2024]) + r""" for 2024. The open-data portal holds no vehicle file after 2022; its note reads « Les données ont été révisées pour respecter les nouvelles dispositions de la loi 25 protégeant la vie privée des Québécois ». The request of August 26, 2025 asked for the columns of the 2022 file with the FSA added; the decision cites section 53 of the Act for the columns withheld. Asked by the author why the portal holds nothing after 2022, the SAAQ's open-data team replied on October 22, 2024: « L'équipe est actuellement à définir la nouvelle solution pour produire ces informations à la suite de notre migration de systèmes de 2023 »; on April 2, 2025: « Il y a encore certaines décisions qui doivent être prises sur les règles de nettoyage à appliquer aux données »; and on October 1, 2025: « les versions 2023 et 2024 ne sont pas encore disponibles sur notre site et nous n'avons pas d'échéance quant à leurs disponibilités ». A request for the licence files of 2023 and 2024 (file 03.06.34793) was refused on October 24, 2025 under section 15 of the Act; the note enclosed with the decision states that those data « sont en cours de validation et de correction (redressements) », that « un délai d'au moins trois mois est requis » and that « une publication sur le site web de Données Québec dans un nouveau format est prévue par la suite ». On November 10, 2026 the portal's vehicle and licence datasets still end in 2022. Other sources: Statistics Canada, 2021 Census profile by forward sortation area (catalogue 98-401-X2021013), by dissemination area (98-401-X2021006) and by census subdivision (98-401-X2021020); Institut de la statistique du Québec, geographic codes (July 31, 2025); postal-code points (Service Objects, March 2024) and FSA polygons (DMTI Spatial, CanMap Postal Code Suite v2024.3), both under licence.
+The vehicle files hold """ + n(ing.n_rows[2011]) + r""" rows for 2011, """ + n(ing.n_rows[2022]) + r""" for 2022, """ + n(ing.n_rows[2023]) + r""" for 2023 and """ + n(ing.n_rows[2024]) + r""" for 2024. The open-data portal holds no vehicle file after 2022; its note reads « Les données ont été révisées pour respecter les nouvelles dispositions de la loi 25 protégeant la vie privée des Québécois ». The request of August 26, 2025 asked for the columns of the 2022 file with the FSA added; the decision cites section 53 of the Act for the columns withheld. Asked by the author why the portal holds nothing after 2022, the SAAQ's open-data team replied on October 22, 2024: « L'équipe est actuellement à définir la nouvelle solution pour produire ces informations à la suite de notre migration de systèmes de 2023 »; on April 2, 2025: « Il y a encore certaines décisions qui doivent être prises sur les règles de nettoyage à appliquer aux données »; and on October 1, 2025: « les versions 2023 et 2024 ne sont pas encore disponibles sur notre site et nous n'avons pas d'échéance quant à leurs disponibilités ». A request for the licence files of 2023 and 2024 (file 03.06.34793) was refused on October 24, 2025 under section 15 of the Act; the note enclosed with the decision states that those data « sont en cours de validation et de correction (redressements) », that « un délai d'au moins trois mois est requis » and that « une publication sur le site web de Données Québec dans un nouveau format est prévue par la suite ». On November 10, 2026 the portal's vehicle and licence datasets still end in 2022.
+
+On July 20, 2026 the SAAQ released under the Act, to another requester (file 03.06.35334), one table for each of 2023, 2024 and 2025: the vehicles authorized to circulate on December 31 by administrative region of the owner's residence, type of use, type of vehicle and fuel. The reply was posted by the SAAQ on its website; it is reproduced unmodified in this repository, with the table read from it, in the folder \texttt{saaq-released-tables-03.06.35334/}. The tables count the same vehicles as the files used here: the total for Québec is """ + n(pqa["all"][2023]) + r""" for 2023, the number of rows of the released file; """ + n(pqa["all"][2024]) + r""" for 2024, """ + n(pqa["all"][2024] - ing.n_rows[2024]) + r""" more than the file; and """ + n(pqa["all"][2025]) + r""" for 2025, a year for which no file is held. The tables give regions, not municipalities or postal areas. In this note a count by type or by fuel for Québec for 2023, 2024 or 2025 is a published count from these tables, with two exceptions that are labelled: the comparison of section 3.2, and the retention of vehicles by model year in section~\ref{sec:age}, which the tables cannot give. A count by type or by fuel for 2023 or 2024 for a municipality or a postal area is inferred (section 2.3). « Automobiles and light trucks » in the tables are the rows « Automobile ou camion léger » of the four types of use; the few automobiles that the open data class under « autres » cannot be separated in the tables and are not in that count.
+
+The historical series of sections~\ref{sec:island} to~\ref{sec:long} were assembled from published sources read on the page, which are named here and are not reproduced in the repository: SAAQ, \emph{Bilan 2003 : accidents, parc automobile et permis de conduire} (Tableau 86); the SAAQ's table « Nombre de véhicules en circulation selon le lieu de résidence du propriétaire, agglomération de Montréal », 2000--2020, republished by the Ville de Montréal (Montréal en statistiques); Régie de l'assurance automobile du Québec, \emph{Statistiques du parc des véhicules routiers au Québec, 1970-1988} (1990, Tableau 31); Statistics Canada and the Dominion Bureau of Statistics, yearly reports of motor vehicle registrations (catalogues 53-201, 53-203 and 53-219); D.~Veilleux, PhD thesis, McGill University, 1998, Tableau 2.2, p.~120 (a secondary source); Institut de la statistique du Québec, population estimates of July 1 for the administrative regions (all ages from 1986; by age from 1996) and for the municipalities of 25{,}000 residents and over; Statutes of Québec, 4 Éd.~VII, chap.~30 (1904) and 6 Éd.~VII, chap.~13 (1906); Gazette municipale de Montréal, April 25, 1904; Ville de Montréal, Encyclopédie du MEM; and the record of Bibliothèque et Archives nationales du Québec for \emph{Album universel} of May 9, 1903. The folder \texttt{history/} of the repository gives, for each, the table and page, a link where one exists, how it was read (on the page; by eye on a scanned page; or through a secondary source) and the tests run before a source was joined to another.
+
+Other sources: Statistics Canada, 2021 Census profile by forward sortation area (catalogue 98-401-X2021013), by dissemination area (98-401-X2021006) and by census subdivision (98-401-X2021020); Institut de la statistique du Québec, geographic codes (July 31, 2025); postal-code points (Service Objects, March 2024) and FSA polygons (DMTI Spatial, CanMap Postal Code Suite v2024.3), both under licence.
 
 \section{Method}
 \subsection{One vocabulary of makes and models}
@@ -369,9 +604,10 @@ Two things were found in the course of this step. The open data hold rare varian
 The open data give a municipality code and the release a name with its region. The names are linked to the codes through the ISQ's geographic codes for """ + p(mm_s["matched"]) + r"""~\% of the 2024 vehicles; a name carried by two municipalities of the same region is left unlinked.
 
 \subsection{Type and fuel as expected counts}
-The open data of 2020--2022 give, for each make, model and model year, how many vehicles are of each type. A vehicle of 2023--2024 contributes to each type in those proportions. The key is the most specific one found: make, model and model year (""" + p(il[(2023, 1)]) + r"""~\% of the 2023 vehicles, """ + p(il[(2024, 1)]) + r"""~\% of 2024), then make and model on recent model years, make and model, make and model year, and make. Vehicles matching no key stay unassigned (""" + p(il[(2023, 6)]) + r"""~\% and """ + p(il[(2024, 6)]) + r"""~\%). The class (personal or commercial use) is not inferred: it describes the use made of a vehicle.
+The open data of 2020--2022 give, for each make, model and model year, how many vehicles are of each type. A vehicle of 2023--2024 contributes to each type in those proportions. The key is the most specific one found: make, model and model year (""" + p(il[(2023, 1)]) + r"""~\% of the 2023 vehicles, """ + p(il[(2024, 1)]) + r"""~\% of 2024), then make and model on recent model years, make and model, make and model year, and make. Vehicles matching no key stay unassigned (""" + p(il[(2023, 6)]) + r"""~\% and """ + p(il[(2024, 6)]) + r"""~\%). The class (personal or commercial use) is not inferred: it describes the use made of a vehicle. The SAAQ's tables of 2023--2025 give the type of use for Québec and for each region, not for a municipality.
 
-\section{The method tested on published years}
+\section{The method tested}
+\subsection{On the published years to 2022}
 Each published year is reduced to the seven columns of the release, inferred from the three years ending one or two years earlier, and compared with the published type and fuel.
 
 """ + nfig("holdout-error", "holdout_error", "Inferred against published counts of automobiles and light trucks, by year.") + r"""
@@ -388,10 +624,21 @@ Electric, Québec, two years ahead & """ + p(fr("L", 2)[0]) + r"""~\% to """ + p
 Plug-in hybrid, Québec, one year ahead & """ + p(fr("W", 1)[0]) + r"""~\% to $+$""" + p(fr("W", 1)[1]) + r"""~\% \\\bottomrule
 \end{tabular}\end{center}
 
-Type is recovered to a fraction of one per cent. Electric vehicles are under-counted because the newest model years are absent from the reference, so the electric counts inferred for 2023--2024 (section 4.4) are likely low. The test uses the open data's own codes: it does not measure the effect of the release's unedited codes, which is the subject of the vocabulary step. A second check is the comparison with the 2025 SAAQAnalyzer application: of """ + str(len(rc)) + r""" legend values recomputed here, """ + str(int((rc.difference == 0).sum())) + r""" are identical, and the other differs by """ + str(int(abs(rc.difference).max())) + r""" vehicles with an invalid model year.
+Type is recovered to a fraction of one per cent. Electric vehicles are under-counted because the newest model years are absent from the reference. The test uses the open data's own codes: it does not measure the effect of the release's unedited codes, which is the subject of the vocabulary step. A second check is the comparison with the 2025 SAAQAnalyzer application: of """ + str(len(rc)) + r""" legend values recomputed here, """ + str(int((rc.difference == 0).sum())) + r""" are identical, and the other differs by """ + str(int(abs(rc.difference).max())) + r""" vehicles with an invalid model year.
+
+\subsection{The inference against the SAAQ's published counts}
+The SAAQ's tables for 2023 and 2024 (section 1) give, for Québec and for each administrative region, the counts that the inference was built to estimate. Table~\ref{tab:cmp} sets the published count beside the inferred one, with the same vehicles on both sides. For the island of Montréal (the SAAQ's region 06) the inferred figure is the sum of the municipalities whose code begins with 66.
+
+\begin{table}[!tb]\centering\small\begin{tabular}{@{}lrrrrrr@{}}""" + CMPHEAD + r"\multicolumn{7}{@{}l}{\textbf{Québec}} \\" + "\n" + "\n".join(cmprow(DECKLAB[r[0]], *r[1:]) for r in CMPROWS[:9]) + "\n" + r"\midrule\multicolumn{7}{@{}l}{\textbf{Island of Montréal (the SAAQ's region 06)}} \\" + "\n" + "\n".join(cmprow(DECKLAB[r[0]], *r[1:]) for r in CMPROWS[9:]) + r"""
+\bottomrule\end{tabular}
+\caption{The SAAQ's published counts of 2023 and 2024 beside the counts inferred from make, model and model year. \%: inferred count against published count. Published: SAAQ, tables released under the access Act to another requester, file 03.06.35334. The whole table is in \texttt{inference\_vs\_published.csv}.}\label{tab:cmp}\end{table}
+
+The inferred count of automobiles and light trucks is within """ + ab(au_max) + r"""~\% of the published count, for Québec and for the island of Montréal, in both years. The inferred count of electric vehicles in Québec is """ + ab(cd(QC, "electric", ALLV, 2023)) + r"""~\% low for 2023, one year after the last year of the reference, and """ + ab(cd(QC, "electric", ALLV, 2024)) + r"""~\% low for 2024, two years after it; the tests of section 3.1 gave """ + p(abs(fr("L", 1)[1]), 0) + r""" to """ + p(abs(fr("L", 1)[0]), 0) + r"""~\% low one year ahead and """ + p(abs(fr("L", 2)[1]), 0) + r""" to """ + p(abs(fr("L", 2)[0]), 0) + r"""~\% low two years ahead. Plug-in hybrids are """ + ab(cd(QC, "plug-in hybrid", ALLV, 2023), 0) + r"""~\% and """ + ab(cd(QC, "plug-in hybrid", ALLV, 2024), 0) + r"""~\% low and hybrids """ + ab(cd(QC, "hybrid", ALLV, 2023), 0) + r"""~\% and """ + ab(cd(QC, "hybrid", ALLV, 2024), 0) + r"""~\% low. Among automobiles and light trucks, the inferred count of gasoline vehicles is """ + ab(cd(QC, "gasoline", AUG, 2023)) + r"""~\% high for 2023 and """ + ab(cd(QC, "gasoline", AUG, 2024)) + r"""~\% high for 2024; for 2024 that excess (""" + n(cmpt.loc[(QC, "gasoline", AUG, 2024), "inferred_minus_published"]) + r""" vehicles) is close to the sum of the shortfalls of the electric, plug-in hybrid, hybrid and diesel counts (""" + n(-sum(cmpt.loc[(QC, f_, AUG, 2024), "inferred_minus_published"] for f_ in ("electric", "plug-in hybrid", "hybrid", "diesel"))) + r"""). On the island of Montréal the inferred count of electric vehicles is """ + ab(cd(ISL, "electric", ALLV, 2023)) + r"""~\% and """ + ab(cd(ISL, "electric", ALLV, 2024)) + r"""~\% low.
+
+\emph{Revision of December 6, 2026.} This comparison was made after the SAAQ's published counts were seen, and nothing in the inference was changed. Until this revision the note gave inferred figures for Québec for 2023 and 2024. They are replaced by the published counts, and 2025 is added: electric vehicles in Québec, 2023, """ + n(cmpt.loc[(QC, "electric", ALLV, 2023), "inferred"]) + r""" inferred, """ + n(pqa.L[2023]) + r""" published; 2024, """ + n(cmpt.loc[(QC, "electric", ALLV, 2024), "inferred"]) + r""" inferred, """ + n(pqa.L[2024]) + r""" published; gasoline automobiles and light trucks in Québec, 2024, """ + n(cmpt.loc[(QC, "gasoline", AUG, 2024), "inferred"]) + r""" inferred, """ + n(pqu.E[2024]) + r""" published; automobiles and light trucks in Québec, 2024, """ + n(cmpt.loc[(QC, AUG, AUG, 2024), "inferred"]) + r""" inferred, """ + n(pqu["all"][2024]) + r""" published. The figures for the municipality of Montréal, the other municipalities and the postal areas for 2023 and 2024 are unchanged and remain inferred, because nothing is published for them: the differences in Table~\ref{tab:cmp} are the measured error of the same method for Québec and for the island, not for a municipality.
 
 \section{Results}
-\subsection{Montréal, 2011--2024}
+\subsection{Montréal, 2011--2024}\label{sec:montreal}
 The counts are shown in Figure~1.
 \begin{center}\begin{tabular}{@{}lrrrrr@{}}\toprule
 Municipality of Montréal & 2011 & 2021 & 2022 & 2023 & 2024 \\\midrule
@@ -399,17 +646,17 @@ All vehicles (released) & """ + " & ".join(n(allv[y]) for y in (2011, 2021, 2022
 Automobiles and light trucks & """ + " & ".join(n(mau[y]) for y in (2011, 2021, 2022)) + r""" & \textit{""" + n(mau[2023]) + r"""} & \textit{""" + n(mau[2024]) + r"""} \\\bottomrule
 \end{tabular}\\[2pt]{\footnotesize Italic: inferred.}\end{center}
 
-From 2011 to 2021 the municipality gained """ + n(mau[2021] - mau[2011]) + r""" automobiles and light trucks ($+$""" + p(100 * (mau[2021] / mau[2011] - 1)) + r"""~\%). The published count of 2022 is """ + n(mau[2021] - mau[2022]) + r""" lower than that of 2021, and the count of all vehicles falls by """ + n(allv[2021] - allv[2022]) + r""" the same year; the reason is not established here. The inferred counts of 2023 and 2024 stand """ + n(mau[2023] - mau[2021]) + r""" and """ + n(mau[2024] - mau[2021]) + r""" above 2021. Per 1{,}000 residents, there were """ + p(pr.per_1000_residents[2016], 0) + r""" automobiles and light trucks at the 2016 Census and """ + p(pr.per_1000_residents[2021], 0) + r""" at the 2021 Census.
+From 2011 to 2021 the municipality gained """ + n(mau[2021] - mau[2011]) + r""" automobiles and light trucks ($+$""" + p(100 * (mau[2021] / mau[2011] - 1)) + r"""~\%). The published count of 2022 is """ + n(mau[2021] - mau[2022]) + r""" lower than that of 2021, and the count of all vehicles falls by """ + n(allv[2021] - allv[2022]) + r""" the same year; the reason is not established here. The inferred counts of 2023 and 2024 stand """ + n(mau[2023] - mau[2021]) + r""" and """ + n(mau[2024] - mau[2021]) + r""" above 2021. Nothing is published for the municipality after 2022; on the island of Montréal (the SAAQ's region 06, which is the municipality of Montréal and the fifteen other municipalities of the island) the published count of automobiles and light trucks, """ + n(piu["all"][2023]) + r""" in 2023 and """ + n(piu["all"][2024]) + r""" in 2024, is within """ + ab(au_max) + r"""~\% of the count the same inference gives for the island (""" + n(cmpt.loc[(ISL, AUG, AUG, 2023), "inferred"]) + r""" and """ + n(cmpt.loc[(ISL, AUG, AUG, 2024), "inferred"]) + r"""). Per 1{,}000 residents of the municipality, there were """ + p(pr.per_1000_residents[2016], 0) + r""" automobiles and light trucks at the 2016 Census and """ + p(pr.per_1000_residents[2021], 0) + r""" at the 2021 Census.
 
 """ + nfig("trend-scenario", "trend_scenario", "The straight line through the counts of 2011--2021, carried to 2035, and the later counts.", 0.9) + r"""
 
-Growth since 2021 has been slower than in the previous decade, in Montréal and in most of the large cities of Québec (Figure~\ref{fig:growth}). The number of automobiles and light trucks grew by """ + p(gc.pct_per_year_2011_2016["Montréal"], 2) + r"""~\% a year in Montréal from 2011 to 2016, """ + p(gc.pct_per_year_2016_2021["Montréal"], 2) + r"""~\% from 2016 to 2021 and """ + p(gc.pct_per_year_2021_2024["Montréal"], 2) + r"""~\% from 2021 to 2024; in Laval the three rates are """ + ", ".join(p(gc[c]["Laval"], 2) for c in gc.columns[:3]) + r"""~\%, in Longueuil """ + ", ".join(p(gc[c]["Longueuil"], 2) for c in gc.columns[:3]) + r"""~\%, in Gatineau """ + ", ".join(p(gc[c]["Gatineau"], 2) for c in gc.columns[:3]) + r"""~\%, in the city of Québec """ + ", ".join(p(gc[c]["Québec (city)"], 2) for c in gc.columns[:3]) + r"""~\%, and in the rest of Québec """ + ", ".join(p(gc[c]["Rest of Québec"], 2) for c in gc.columns[:3]) + r"""~\%. The last period ends with inferred counts and spans the change from one source to the other. The cause of the slower growth is not established here: it appears at the same time in several cities and in the province as a whole.
+Growth since 2021 has been slower than in the previous decade, in Montréal and in most of the large cities of Québec (Figure~\ref{fig:growth}). The number of automobiles and light trucks grew by """ + p(gc.pct_per_year_2011_2016["Montréal"], 2) + r"""~\% a year in Montréal from 2011 to 2016, """ + p(gc.pct_per_year_2016_2021["Montréal"], 2) + r"""~\% from 2016 to 2021 and """ + p(gc.pct_per_year_2021_2024["Montréal"], 2) + r"""~\% from 2021 to 2024; in Laval the three rates are """ + ", ".join(p(gc[c]["Laval"], 2) for c in gc.columns[:3]) + r"""~\%, in Longueuil """ + ", ".join(p(gc[c]["Longueuil"], 2) for c in gc.columns[:3]) + r"""~\%, in Gatineau """ + ", ".join(p(gc[c]["Gatineau"], 2) for c in gc.columns[:3]) + r"""~\%, in the city of Québec """ + ", ".join(p(gc[c]["Québec (city)"], 2) for c in gc.columns[:3]) + r"""~\%, and in the rest of Québec """ + ", ".join(p(gc[c]["Rest of Québec"], 2) for c in gc.columns[:3]) + r"""~\%. For the five cities the last period ends with inferred counts; the rate for the rest of Québec uses the published count of the province less those five inferred counts. For Québec as a whole the counts are published throughout, and the three rates are """ + ", ".join(p(gc[c]["All of Québec"], 2) for c in gc.columns[:3]) + r"""~\%: there were """ + n(gc.vehicles_2021["All of Québec"]) + r""" automobiles and light trucks in 2021 and """ + n(pqu["all"][2024]) + r""" in 2024. The published counts of 2023 and 2025 are """ + n(pqu["all"][2023]) + r""" and """ + n(pqu["all"][2025]) + r""". The last period spans the change from one source to the other. The cause of the slower growth is not established here: it appears at the same time in several cities and in the province as a whole.
 
 \begin{figure}[H]\centering\includegraphics[width=0.9\linewidth]{""" + str(FIG / "growth-by-city" / "growth_by_city_en.png") + r"""}\caption{Yearly growth in automobiles and light trucks, by period.}\label{fig:growth}\end{figure}
 
 A straight line through the published counts of 2011--2021 adds """ + n(per_year) + r""" vehicles a year. It is not a forecast. The published count of 2022 is """ + n(abs(sc.count_minus_trend[2022])) + r""" below it, and the inferred count of 2024 is """ + n(abs(sc.count_minus_trend[2024])) + r""" below it.
 
-\subsection{Age, and how long vehicles stay registered}
+""" + NOTE_HIST + r"""\subsection{Age, and how long vehicles stay registered}\label{sec:age}
 """ + nfig("age-bands", "age_bands", "Vehicles registered in the municipality of Montréal by age. Nothing is inferred.", 0.9) + nfig("cohort-survival", "cohort_survival", "Share of the automobiles and light trucks registered at age 3 that remain at each later age, Québec.", 0.9) + r"""
 
 Age needs only the model year, which both sources carry. In Montréal the mean age of automobiles and light trucks goes from """ + p(vam.mean_age[2011]) + r""" years in 2011 to """ + p(vam.mean_age[2022]) + r""" in 2022 and """ + p(vam.mean_age[2024]) + r""" in 2024 (the last inferred as to type), and the share aged 10 years or more from """ + p(vam.pct_10_years_or_more[2011], 0) + r"""~\% to """ + p(vam.pct_10_years_or_more[2024], 0) + r"""~\%. Following each model year from one yearly file to the next for Québec as a whole, half of the automobiles and light trucks registered at age 3 remain at """ + ", ".join(f"{half[c]} years in {c.replace(' to ', '--')}" for c in PER) + r"""; at 15 years, """ + ", ".join(f"{p(csq[c][15], 0)}~\\%" for c in PER) + r""" remain. The last period includes the two inferred years, and a vehicle that leaves Québec counts as a departure.
@@ -419,16 +666,18 @@ Age needs only the model year, which both sources carry. In Montréal the mean a
 
 The mean net mass of Montréal's automobiles and light trucks goes from """ + n(mam.mean_kg[2011]) + r"""~kg in 2011 to """ + n(mam.mean_kg[2022]) + r"""~kg in 2022, and the share at 2{,}000~kg or more from """ + p(mam.pct_2000kg_or_more[2011]) + r"""~\% to """ + p(mam.pct_2000kg_or_more[2022]) + r"""~\%. The sum of net mass to the fourth power, the quantity behind the « Road Wear Index » of the 2025 application, is """ + p(mam.fourth_power_total_index[2022], 2) + r""" times its 2011 value in 2022, and its mean per vehicle """ + p(mam.fourth_power_mean_index[2022], 2) + r""" times. Taken over automobiles, trucks, buses and tool vehicles together, that sum follows the heavy vehicles: automobiles are """ + p(mt22.pct_of_vehicles["AU"], 0) + r"""~\% of those vehicles and """ + p(mt22.pct_of_fourth_power["AU"]) + r"""~\% of the sum in 2022. Its one-year drop in 2012 corresponds to the number of buses registered in Montréal: """ + n(bus[2011]) + r""" in the 2011 file, """ + n(bus[2012]) + r""" in 2012, """ + n(bus[2013]) + r""" in 2013. The quantity uses the net mass and no distance driven: it describes the registered fleet, not the wear of a street. The 2023--2024 files carry no mass.
 
-\subsection{Fuel, 2011--2024}
-The fuel column exists in the published files from 2017 to 2022. Before 2017 it is inferred from make, model and model year using the files of 2017--2019, and for 2023--2024 using those of 2020--2022; the inferred stretches are drawn dashed. Tested on published years for Québec, the forward inference differs from the published count by """ + p(fr("L", 2)[0], 0) + r"""~\% to """ + p(fr("L", 1)[1], 0) + r"""~\% for electric vehicles and is within 0.5~\% for gasoline; the backward inference, tested up to three years back, differs by """ + br("L") + r""" for electric, """ + br("W") + r""" for plug-in hybrid and """ + br("H") + r""" for hybrid. The years 2011--2016 lie up to six years before the files used, beyond what that test covers.
+\subsection{Fuel, 2011--2025}
+The fuel column exists in the open data from 2017 to 2022. For Québec the counts of 2023, 2024 and 2025 are the published ones of the SAAQ's tables (section 1). Before 2017 the fuel is inferred from make, model and model year using the files of 2017--2019. For the municipality of Montréal, for which nothing is published after 2022, it is inferred for 2023--2024 using the files of 2020--2022. The inferred stretches are drawn dashed. The backward inference, tested on published years for Québec up to three years back, differs from the published count by """ + br("L") + r""" for electric, """ + br("W") + r""" for plug-in hybrid and """ + br("H") + r""" for hybrid; the years 2011--2016 lie up to six years before the files used, beyond what that test covers. The forward inference, set against the published counts for Québec (section 3.2), is """ + ab(cd(QC, "electric", ALLV, 2023)) + r"""~\% low for electric vehicles in 2023 and """ + ab(cd(QC, "electric", ALLV, 2024)) + r"""~\% low in 2024.
 
-""" + nfig("electric", "electric", "Electric, plug-in hybrid and hybrid vehicles registered, all vehicle types.", 0.95) + r"""
+""" + nfig("electric", "electric", "Electric, plug-in hybrid and hybrid vehicles registered, all vehicle types. Québec: published counts from 2017 to 2025. Municipality of Montréal: published from 2017 to 2022, inferred for 2023 and 2024.", 0.95) + r"""
 
-In Québec, electric vehicles go from """ + n(evq.L[2017]) + r""" in 2017 to """ + n(evq.L[2022]) + r""" in 2022 (published), and """ + n(evq.L[2023]) + r""" and """ + n(evq.L[2024]) + r""" in 2023 and 2024 (inferred, likely low); plug-in hybrids from """ + n(evq.W[2017]) + r""" to """ + n(evq.W[2022]) + r""", and hybrids from """ + n(evq.H[2017]) + r""" to """ + n(evq.H[2022]) + r""". In the municipality of Montréal, electric vehicles go from """ + n(evm.L[2017]) + r""" to """ + n(evm.L[2022]) + r""" (published) and """ + n(evm.L[2024]) + r""" in 2024 (inferred). The inferred count for 2011 is """ + n(evq.L[2011]) + r""" electric vehicles in Québec.
+In Québec, electric vehicles go from """ + n(evq.L[2017]) + r""" in 2017 to """ + n(evq.L[2022]) + r""" in 2022, """ + n(evq.L[2023]) + r""" in 2023, """ + n(evq.L[2024]) + r""" in 2024 and """ + n(evq.L[2025]) + r""" in 2025; plug-in hybrids from """ + n(evq.W[2017]) + r""" in 2017 to """ + n(evq.W[2022]) + r""" in 2022 and """ + n(evq.W[2025]) + r""" in 2025; and hybrids from """ + n(evq.H[2017]) + r""" to """ + n(evq.H[2022]) + r""" and """ + n(evq.H[2025]) + r""". All of these are published counts. The inferred count for 2011 is """ + n(evq.L[2011]) + r""" electric vehicles in Québec. In the municipality of Montréal, electric vehicles go from """ + n(evm.L[2017]) + r""" in 2017 to """ + n(evm.L[2022]) + r""" in 2022 (published) and """ + n(evm.L[2024]) + r""" in 2024 (inferred). No published count exists for the municipality in 2024; summed over the island of Montréal, the same inference is """ + ab(cd(ISL, "electric", ALLV, 2024)) + r"""~\% below the published count of electric vehicles for the island in 2024 (""" + n(cmpt.loc[(ISL, "electric", ALLV, 2024), "inferred"]) + r""" inferred, """ + n(pia.L[2024]) + r""" published).
 
-""" + nfig("automobile-fuel", "automobile_fuel_quebec", "Automobiles and light trucks by fuel, Québec: counts, and change since 2017.", 0.95) + nfig("automobile-fuel", "automobile_fuel_montreal", "The same for the municipality of Montréal.", 0.95) + r"""
+""" + nfig("automobile-fuel", "automobile_fuel_quebec", "Automobiles and light trucks by fuel, Québec: counts, and change since 2017. Published counts from 2017 to 2025.", 0.95) + nfig("automobile-fuel", "automobile_fuel_montreal", "The same for the municipality of Montréal, to 2024. The counts of 2023 and 2024 are inferred.", 0.95) + r"""
 
-Among automobiles and light trucks alone, gasoline remains by far the largest group: """ + n(afq.E[2022]) + r""" in Québec in 2022 against """ + n(afq.L[2022]) + r""" electric. Between 2017 and 2022 (published), the number running on gasoline changed by """ + sg(afq.E[2022] - afq.E[2017]) + r""" in Québec and by """ + sg(afm.E[2022] - afm.E[2017]) + r""" in Montréal, while electric automobiles changed by """ + sg(afq.L[2022] - afq.L[2017]) + r""" and """ + sg(afm.L[2022] - afm.L[2017]) + r""", plug-in hybrids by """ + sg(afq.W[2022] - afq.W[2017]) + r""" and """ + sg(afm.W[2022] - afm.W[2017]) + r""", and hybrids by """ + sg(afq.H[2022] - afq.H[2017]) + r""" and """ + sg(afm.H[2022] - afm.H[2017]) + r""". With the inferred counts of 2024, the change since 2017 is """ + sg(afq.E[2024] - afq.E[2017]) + r""" for gasoline and """ + sg(afq.L[2024] - afq.L[2017]) + r""" for electric in Québec, and """ + sg(afm.E[2024] - afm.E[2017]) + r""" and """ + sg(afm.L[2024] - afm.L[2017]) + r""" in Montréal. For 2023--2024 both the type and the fuel of a vehicle are inferred, and the step between 2022 and 2023 joins two sources.
+Among automobiles and light trucks alone, gasoline remains the largest group: """ + n(afq.E[2025]) + r""" in Québec in 2025 against """ + n(afq.L[2025]) + r""" electric (published). Between 2017 and 2022 (published), the number running on gasoline changed by """ + sg(afq.E[2022] - afq.E[2017]) + r""" in Québec and by """ + sg(afm.E[2022] - afm.E[2017]) + r""" in Montréal, while electric automobiles changed by """ + sg(afq.L[2022] - afq.L[2017]) + r""" and """ + sg(afm.L[2022] - afm.L[2017]) + r""", plug-in hybrids by """ + sg(afq.W[2022] - afq.W[2017]) + r""" and """ + sg(afm.W[2022] - afm.W[2017]) + r""", and hybrids by """ + sg(afq.H[2022] - afq.H[2017]) + r""" and """ + sg(afm.H[2022] - afm.H[2017]) + r""". In Québec the published counts of gasoline automobiles and light trucks are """ + n(afq.E[2022]) + r""" in 2022, """ + n(afq.E[2023]) + r""" in 2023, """ + n(afq.E[2024]) + r""" in 2024 and """ + n(afq.E[2025]) + r""" in 2025: a change of """ + sg(afq.E[2024] - afq.E[2022]) + r""" from 2022 to 2024 and of """ + sg(afq.E[2025] - afq.E[2017]) + r""" from 2017 to 2025, while electric automobiles and light trucks changed by """ + sg(afq.L[2025] - afq.L[2017]) + r""" from 2017 to 2025. For Québec the step between 2022 and 2023 joins the open data and the SAAQ's tables.
+
+For the municipality of Montréal the counts by fuel of 2023 and 2024 are inferred, type and fuel together. With the inferred counts of 2024, the change since 2017 is """ + sg(afm.E[2024] - afm.E[2017]) + r""" for gasoline and """ + sg(afm.L[2024] - afm.L[2017]) + r""" for electric. These two figures rest on the inference. Measured for Québec against the published counts, the same inference overstates gasoline automobiles and light trucks, by """ + ab(cd(QC, "gasoline", AUG, 2023)) + r"""~\% in 2023 and """ + ab(cd(QC, "gasoline", AUG, 2024)) + r"""~\% in 2024, and understates electric ones, by """ + ab(cd(QC, "electric", AUG, 2023)) + r"""~\% and """ + ab(cd(QC, "electric", AUG, 2024)) + r"""~\%. An error of the same direction in the municipal figures would mean a larger fall in gasoline vehicles and a larger rise in electric vehicles than the inferred ones; its size for the municipality cannot be measured.
 
 \subsection{By FSA, 2024}
 """ + nfig("fsa-maps", "fsa_map_households", "Automobiles and light trucks per household by FSA.") + nfig("fsa-households", "fsa_households", "The same against the share of commuters who drive (2021 Census).", 0.85) + r"""
@@ -447,7 +696,7 @@ Rue de Terrebonne's bike lane lies in H4B west of avenue Royal and in H4A east o
 
 The licence files give the MRC, not the municipality, so the comparison is made for the island of Montréal (the City and the fifteen other municipalities). On the island there are """ + p(vli.automobiles_per_100_car_licence_holders[2011]) + r""" automobiles and light trucks per 100 holders of a passenger-vehicle licence in 2011 and """ + p(vli.automobiles_per_100_car_licence_holders[2022]) + r""" in 2022; in Québec, """ + p(vlq.automobiles_per_100_car_licence_holders[2011]) + r""" and """ + p(vlq.automobiles_per_100_car_licence_holders[2022]) + r""". Holders aged 65 and over on the island go from """ + n(lag.o[2011]) + r""" to """ + n(lag.o[2022]) + r""", and holders aged 16 to 24 from """ + n(lag.y[2011]) + r""" to """ + n(lag.y[2022]) + r""". These are counts, not rates: no population by age is used. Probationary licences carry no class in the files and are counted as passenger-vehicle licences.
 
-\subsection{Vehicles and the space they occupy}
+\subsection{Vehicles and the space they occupy}\label{sec:space}
 \begin{center}\begin{tabular}{@{}p{8.4cm}rrr@{}}\toprule
  & Vehicles & \multicolumn{2}{r}{Curb, if all on the street} \\
  & & at 5.0 m each & at 6.0 m each \\\midrule
@@ -462,7 +711,15 @@ Two hypothetical bounds can be computed for the municipality. \textbf{Parking.} 
 
 \section{Limits}
 \begin{itemize}
-\item Type and fuel for 2023--2024 are inferred, and fuel before 2017. The class is not. The inferred electric counts run low.
+\item For Québec, the counts by type and fuel of 2023, 2024 and 2025 are the SAAQ's published ones (tables released under the Act to another requester, file 03.06.35334). For the municipality of Montréal, the other municipalities and the postal areas, type and fuel for 2023--2024 are inferred, because nothing is published for them. Fuel before 2017 is inferred everywhere. The class is not inferred.
+\item The measured error of the inference, against the published counts of 2023 and 2024: automobiles and light trucks within """ + ab(au_max) + r"""~\% (Québec and the island of Montréal); electric vehicles in Québec """ + ab(cd(QC, "electric", ALLV, 2023)) + r"""~\% low one year ahead and """ + ab(cd(QC, "electric", ALLV, 2024)) + r"""~\% low two years ahead; gasoline automobiles and light trucks in Québec """ + ab(cd(QC, "gasoline", AUG, 2023)) + r"""~\% and """ + ab(cd(QC, "gasoline", AUG, 2024)) + r"""~\% high. These are measured for the province and the island. The error of a municipal or postal-area figure cannot be measured.
+\item The SAAQ's tables give administrative regions. The island of Montréal (region 06) is not the municipality of Montréal, and no figure of one is used for the other.
+\item The published count of automobiles and light trucks leaves out the few automobiles that the open data class under « autres »; the step from 2022 to 2023 in a series for Québec joins the open data and the tables.
+\item The historical series (sections~\ref{sec:island} to~\ref{sec:long}) were assembled from published tables read on the page. The island's series is tested back to """ + str(P0) + r""" and joined by a chain for """ + rg(Y_CHAIN) + r"""; the federal series of """ + rg(Y_FED) + r""" rests on one shared year; the Régie's years """ + rg(Y_REGIE) + r""" are context only. Nothing was found for """ + str(Y_REGIE.max() + 1) + "--" + str(Y_FED.min() - 1) + r"""; the municipality of Montréal has no published series before """ + str(Y_WB.max() + 1) + r"""; """ + str(L_ADDR.year.max() + 1) + "--" + str(LCIRC.index.min() - 1) + r""" has no count of vehicles.
+\item The long record sets side by side counts of different kinds for territories that changed: it is not one series. Its figures of """ + str(L_PROV.year.min()) + "--" + str(LT.index.max()) + r""" were read by eye on scanned pages, and those of """ + str(L_THESIS.year.min()) + "--" + str(L_THESIS.year.max()) + r""" come from a secondary source. No date is established for the first registered vehicle in Montréal.
+\item A rate per 1{,}000 residents moves with the population estimate as much as with the vehicles; the estimates of 2022 to 2024 are revised ones and that of 2025 is provisional. It is not a measure of use.
+\item The island's counts of 2021 and 2022 include a commercial fleet registered in the town of Mont-Royal.
+\item The two hypothetical limits are computed for the streets of the municipality of Montréal as they are today; the figure that carries them over the long record draws the City and the municipality only, which are not the same territory. Vehicles registered in the island's other towns, and beyond, are also driven and parked in the municipality, in numbers not measured here. The limits are never measurements of parking or of congestion.
 \item Mass and licences stop at 2022. By FSA there are two years, so no local trend.
 \item Registrations count vehicles owned on December 31, businesses included. They carry no trips, no distance and no place of parking.
 \item The open-data files are those revised by the SAAQ on December 18, 2023; what that revision changed is not documented on the portal.
@@ -470,7 +727,7 @@ Two hypothetical bounds can be computed for the municipality. \textbf{Parking.} 
 \end{itemize}
 
 \section*{Reproducing this note}
-Code, tables and figures: \url{https://github.com/OpenMobilityData/Quebec-vehicle-registrations}. Every number in this note is read from a table in \texttt{derived/tables/} when the note is built (\texttt{scripts/build\_docs.py}). The raw files are not in the repository; their sizes and SHA-256 are in \texttt{raw\_manifest.csv}.
+Code, tables and figures: \url{https://github.com/OpenMobilityData/Quebec-vehicle-registrations}. Every number in this note is read from a table in \texttt{derived/tables/} when the note is built (\texttt{scripts/build\_docs.py}). The raw files are not in the repository; their sizes and SHA-256 are in \texttt{raw\_manifest.csv}. The historical series are read from the tables \texttt{history\_*}; the publications they come from are listed in \texttt{history/README.md}.
 \end{document}
 """
 
@@ -478,7 +735,7 @@ DOCS.mkdir(exist_ok=True)
 for name, src, passes in (("vehicle_registrations_deck_en", DECK, 2), ("vehicle_registrations_note_en", NOTE, 3)):
     (DOCS / (name + ".tex")).write_text(src, encoding="utf-8")
     for _ in range(passes):
-        r = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", name + ".tex"], cwd=DOCS, capture_output=True, text=True)
+        r = subprocess.run(["pdflatex", "-interaction=nonstopmode", "-halt-on-error", name + ".tex"], cwd=DOCS, capture_output=True, text=True, errors="replace")   # pdflatex prints accented letters of its warnings in the font's encoding
         if r.returncode:
             print(r.stdout[-2500:]); raise SystemExit(f"pdflatex failed on {name}")
     for ext in (".aux", ".log", ".nav", ".snm", ".toc", ".out"):

@@ -1,0 +1,1807 @@
+year,scope,vehicle_group,vtype,use,fuel,fuel_name,vehicles,basis
+2023,Island of Montréal (region 06),all vehicles,,all uses,E,gasoline,877985,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,D,diesel,52030,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,H,hybrid,25883,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,W,plug-in hybrid,12719,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,L,electric,28316,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,M,methanol,1,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,N,natural gas,112,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,P,propane,1012,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,,other,95,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,,not propelled,6,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,,not stated,480,published
+2023,Island of Montréal (region 06),all vehicles,,all uses,all,all fuels,998639,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),E,gasoline,758508,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),D,diesel,6320,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),H,hybrid,19224,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),W,plug-in hybrid,10101,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),L,electric,20980,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),C,hydrogen,0,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),M,methanol,1,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),N,natural gas,69,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),P,propane,92,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),,ethanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),,other,56,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),,not propelled,1,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),,not stated,388,published
+2023,Island of Montréal (region 06),all vehicles,,personal (promenade),all,all fuels,815740,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",E,gasoline,104016,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",D,diesel,38170,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",H,hybrid,6656,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",W,plug-in hybrid,2617,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",L,electric,7087,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",N,natural gas,37,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",P,propane,721,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,other,11,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,not propelled,2,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,not stated,90,published
+2023,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",all,all fuels,159407,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,E,gasoline,733,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,D,diesel,5,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,L,electric,34,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,P,propane,1,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),all vehicles,,restricted circulation,all,all fuels,773,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,E,gasoline,14728,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,D,diesel,7535,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,H,hybrid,3,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,W,plug-in hybrid,1,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,L,electric,215,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,N,natural gas,6,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,P,propane,198,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,,other,28,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,,not propelled,3,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,,not stated,2,published
+2023,Island of Montréal (region 06),all vehicles,,off the road network,all,all fuels,22719,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,E,gasoline,830671,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,D,diesel,10629,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,H,hybrid,25362,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,W,plug-in hybrid,12718,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,L,electric,27291,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,M,methanol,1,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,N,natural gas,74,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,P,propane,395,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,other,60,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,not propelled,3,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,not stated,464,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,all,all fuels,907668,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),E,gasoline,734680,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),D,diesel,6145,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),H,hybrid,19222,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),W,plug-in hybrid,10100,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),L,electric,20742,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),C,hydrogen,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),M,methanol,1,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),N,natural gas,69,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),P,propane,90,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,ethanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,other,52,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,not propelled,1,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,not stated,383,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),all,all fuels,791485,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",E,gasoline,95175,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",D,diesel,4466,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",H,hybrid,6139,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",W,plug-in hybrid,2617,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",L,electric,6513,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",N,natural gas,5,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",P,propane,304,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,other,8,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,not stated,81,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",all,all fuels,115308,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,E,gasoline,204,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,D,diesel,3,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,L,electric,34,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,P,propane,1,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,all,all fuels,242,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,E,gasoline,612,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,D,diesel,15,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,H,hybrid,1,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,W,plug-in hybrid,1,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,L,electric,2,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,P,propane,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,other,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,not propelled,2,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,all,all fuels,633,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,E,gasoline,18616,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,D,diesel,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,L,electric,37,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,P,propane,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,,other,1,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,,not stated,5,published
+2023,Island of Montréal (region 06),motorcycles,MC,all uses,all,all fuels,18659,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),E,gasoline,17817,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),D,diesel,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),H,hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),L,electric,34,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),M,methanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),N,natural gas,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),P,propane,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,ethanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,other,1,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,not propelled,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,not stated,5,published
+2023,Island of Montréal (region 06),motorcycles,MC,personal (promenade),all,all fuels,17857,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",E,gasoline,359,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",D,diesel,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",L,electric,3,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",P,propane,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,other,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,not stated,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",all,all fuels,362,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,E,gasoline,440,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,D,diesel,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,L,electric,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,P,propane,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),motorcycles,MC,restricted circulation,all,all fuels,440,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,E,gasoline,5575,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,D,diesel,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,H,hybrid,2,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,W,plug-in hybrid,1,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,L,electric,213,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,P,propane,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,,other,3,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,,not stated,0,published
+2023,Island of Montréal (region 06),mopeds,CY,all uses,all,all fuels,5794,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),E,gasoline,5407,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),D,diesel,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),H,hybrid,2,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),W,plug-in hybrid,1,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),L,electric,204,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),C,hydrogen,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),M,methanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),N,natural gas,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),P,propane,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),,ethanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),,other,3,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),,not propelled,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),,not stated,0,published
+2023,Island of Montréal (region 06),mopeds,CY,personal (promenade),all,all fuels,5617,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",E,gasoline,93,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",D,diesel,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",L,electric,9,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",P,propane,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,other,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,not stated,0,published
+2023,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",all,all fuels,102,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,E,gasoline,70,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,D,diesel,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,L,electric,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,P,propane,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),mopeds,CY,restricted circulation,all,all fuels,70,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,E,gasoline,5,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,D,diesel,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,H,hybrid,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,L,electric,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,P,propane,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,,other,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,,not propelled,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),mopeds,CY,off the road network,all,all fuels,5,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,E,gasoline,660,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,D,diesel,198,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,L,electric,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,P,propane,4,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,,other,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,,not stated,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,all uses,all,all fuels,862,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),E,gasoline,604,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),D,diesel,175,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),H,hybrid,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),L,electric,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),M,methanol,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),N,natural gas,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),P,propane,2,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,ethanol,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,other,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,not propelled,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,not stated,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,personal (promenade),all,all fuels,781,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",E,gasoline,56,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",D,diesel,23,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",L,electric,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",P,propane,2,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,other,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,not stated,0,published
+2023,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",all,all fuels,81,published
+2023,Island of Montréal (region 06),buses,,all uses,E,gasoline,444,published
+2023,Island of Montréal (region 06),buses,,all uses,D,diesel,1670,published
+2023,Island of Montréal (region 06),buses,,all uses,H,hybrid,517,published
+2023,Island of Montréal (region 06),buses,,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),buses,,all uses,L,electric,74,published
+2023,Island of Montréal (region 06),buses,,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),buses,,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),buses,,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),buses,,all uses,P,propane,2,published
+2023,Island of Montréal (region 06),buses,,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),buses,,all uses,,other,0,published
+2023,Island of Montréal (region 06),buses,,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),buses,,all uses,,not stated,1,published
+2023,Island of Montréal (region 06),buses,,all uses,all,all fuels,2708,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",E,gasoline,424,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",D,diesel,1662,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",H,hybrid,517,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",L,electric,74,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",P,propane,2,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,other,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,not stated,1,published
+2023,Island of Montréal (region 06),buses,,"institutional, professional or commercial",all,all fuels,2680,published
+2023,Island of Montréal (region 06),buses,,off the road network,E,gasoline,20,published
+2023,Island of Montréal (region 06),buses,,off the road network,D,diesel,8,published
+2023,Island of Montréal (region 06),buses,,off the road network,H,hybrid,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,L,electric,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,P,propane,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,,other,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,,not propelled,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),buses,,off the road network,all,all fuels,28,published
+2023,Island of Montréal (region 06),school buses,,all uses,E,gasoline,300,published
+2023,Island of Montréal (region 06),school buses,,all uses,D,diesel,856,published
+2023,Island of Montréal (region 06),school buses,,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,L,electric,269,published
+2023,Island of Montréal (region 06),school buses,,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,P,propane,33,published
+2023,Island of Montréal (region 06),school buses,,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,,other,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,,not stated,0,published
+2023,Island of Montréal (region 06),school buses,,all uses,all,all fuels,1458,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",E,gasoline,300,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",D,diesel,856,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",L,electric,269,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",P,propane,33,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,other,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,not stated,0,published
+2023,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",all,all fuels,1458,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,E,gasoline,7016,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,D,diesel,24656,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,L,electric,176,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,N,natural gas,32,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,P,propane,284,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,,other,2,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,,not stated,8,published
+2023,Island of Montréal (region 06),trucks and road tractors,,all uses,all,all fuels,32174,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",E,gasoline,6927,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",D,diesel,24306,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",L,electric,176,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",N,natural gas,32,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",P,propane,284,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,other,2,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,not stated,8,published
+2023,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",all,all fuels,31735,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,E,gasoline,8,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,D,diesel,1,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,L,electric,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,P,propane,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,all,all fuels,9,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,E,gasoline,81,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,D,diesel,349,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,H,hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,L,electric,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,P,propane,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,,other,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,,not propelled,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),trucks and road tractors,,off the road network,all,all fuels,430,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,E,gasoline,1218,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,D,diesel,13546,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,L,electric,175,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,N,natural gas,6,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,P,propane,292,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,,other,25,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,,not propelled,3,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,,not stated,2,published
+2023,Island of Montréal (region 06),tool vehicles,,all uses,all,all fuels,15267,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",E,gasoline,444,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",D,diesel,6521,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",L,electric,43,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",P,propane,96,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,other,1,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,not propelled,2,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,not stated,0,published
+2023,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",all,all fuels,7107,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,E,gasoline,774,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,D,diesel,7025,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,H,hybrid,0,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,L,electric,132,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,N,natural gas,6,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,P,propane,196,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,,other,24,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,,not propelled,1,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,,not stated,2,published
+2023,Island of Montréal (region 06),tool vehicles,,off the road network,all,all fuels,8160,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,E,gasoline,3788,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,D,diesel,3,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,L,electric,16,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,P,propane,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,,other,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,,not stated,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,all uses,all,all fuels,3807,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,E,gasoline,10,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,D,diesel,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,L,electric,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,P,propane,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,all,all fuels,10,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,E,gasoline,3778,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,D,diesel,3,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,H,hybrid,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,L,electric,16,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,P,propane,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,,other,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,,not propelled,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),snowmobiles,MN,off the road network,all,all fuels,3797,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,E,gasoline,9151,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,D,diesel,17,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,H,hybrid,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,L,electric,45,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,P,propane,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,other,4,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,not stated,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,all,all fuels,9217,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,E,gasoline,9151,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,D,diesel,17,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,H,hybrid,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,L,electric,45,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,P,propane,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,other,4,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,not propelled,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,all,all fuels,9217,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,E,gasoline,546,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,D,diesel,455,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,H,hybrid,2,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,L,electric,20,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,C,hydrogen,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,M,methanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,N,natural gas,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,P,propane,2,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,,ethanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,,other,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,,not propelled,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,,not stated,0,published
+2023,Island of Montréal (region 06),other vehicles,,all uses,all,all fuels,1025,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",E,gasoline,238,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",D,diesel,336,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",L,electric,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",P,propane,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,other,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,not propelled,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,not stated,0,published
+2023,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",all,all fuels,574,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,E,gasoline,1,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,D,diesel,1,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,H,hybrid,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,L,electric,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,C,hydrogen,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,M,methanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,N,natural gas,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,P,propane,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,,ethanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,,other,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,,not propelled,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,,not stated,0,published
+2023,Island of Montréal (region 06),other vehicles,,restricted circulation,all,all fuels,2,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,E,gasoline,307,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,D,diesel,118,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,H,hybrid,2,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,W,plug-in hybrid,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,L,electric,20,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,C,hydrogen,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,M,methanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,N,natural gas,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,P,propane,2,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,,ethanol,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,,other,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,,not propelled,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,,not stated,0,published
+2023,Island of Montréal (region 06),other vehicles,,off the road network,all,all fuels,449,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,E,gasoline,853660,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,D,diesel,50668,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,H,hybrid,31303,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,W,plug-in hybrid,17017,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,L,electric,41885,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,C,hydrogen,1,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,N,natural gas,124,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,P,propane,1042,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,,other,64,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,,not propelled,9,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,,not stated,4,published
+2024,Island of Montréal (region 06),all vehicles,,all uses,all,all fuels,995777,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),E,gasoline,738106,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),D,diesel,5846,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),H,hybrid,23142,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),W,plug-in hybrid,13575,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),L,electric,32103,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),C,hydrogen,1,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),M,methanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),N,natural gas,72,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),P,propane,100,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),,ethanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),,other,36,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),,not propelled,2,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),,not stated,2,published
+2024,Island of Montréal (region 06),all vehicles,,personal (promenade),all,all fuels,812985,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",E,gasoline,100483,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",D,diesel,37406,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",H,hybrid,8158,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",W,plug-in hybrid,3441,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",L,electric,9507,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",N,natural gas,45,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",P,propane,754,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,other,5,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,not propelled,4,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,not stated,1,published
+2024,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",all,all fuels,159804,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,E,gasoline,707,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,D,diesel,4,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,L,electric,41,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,P,propane,1,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),all vehicles,,restricted circulation,all,all fuels,753,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,E,gasoline,14364,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,D,diesel,7412,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,H,hybrid,3,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,W,plug-in hybrid,1,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,L,electric,234,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,N,natural gas,7,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,P,propane,187,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,,other,23,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,,not propelled,3,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,,not stated,1,published
+2024,Island of Montréal (region 06),all vehicles,,off the road network,all,all fuels,22235,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,E,gasoline,806981,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,D,diesel,10140,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,H,hybrid,30781,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,W,plug-in hybrid,17014,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,L,electric,40360,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,C,hydrogen,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,N,natural gas,75,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,P,propane,461,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,other,36,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,not propelled,3,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,not stated,2,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,all,all fuels,905854,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),E,gasoline,715026,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),D,diesel,5671,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),H,hybrid,23140,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),W,plug-in hybrid,13572,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),L,electric,31742,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),C,hydrogen,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),M,methanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),N,natural gas,71,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),P,propane,97,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,ethanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,other,33,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,not propelled,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,not stated,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),all,all fuels,789355,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",E,gasoline,91305,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",D,diesel,4451,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",H,hybrid,7640,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",W,plug-in hybrid,3441,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",L,electric,8578,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",N,natural gas,4,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",P,propane,363,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,other,3,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,not stated,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",all,all fuels,115786,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,E,gasoline,185,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,D,diesel,3,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,L,electric,38,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,P,propane,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,all,all fuels,227,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,E,gasoline,465,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,D,diesel,15,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,H,hybrid,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,W,plug-in hybrid,1,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,L,electric,2,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,N,natural gas,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,P,propane,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,other,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,not propelled,2,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,all,all fuels,486,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,E,gasoline,18123,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,D,diesel,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,H,hybrid,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,W,plug-in hybrid,2,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,L,electric,41,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,N,natural gas,1,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,P,propane,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,,other,2,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,,not propelled,1,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,,not stated,1,published
+2024,Island of Montréal (region 06),motorcycles,MC,all uses,all,all fuels,18171,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),E,gasoline,17328,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),D,diesel,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),H,hybrid,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),W,plug-in hybrid,2,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),L,electric,38,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),M,methanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),N,natural gas,1,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),P,propane,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,ethanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,other,2,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,not propelled,1,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,not stated,1,published
+2024,Island of Montréal (region 06),motorcycles,MC,personal (promenade),all,all fuels,17373,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",E,gasoline,363,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",D,diesel,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",H,hybrid,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",L,electric,3,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",N,natural gas,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",P,propane,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,other,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",all,all fuels,366,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,E,gasoline,432,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,D,diesel,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,L,electric,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,P,propane,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),motorcycles,MC,restricted circulation,all,all fuels,432,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,E,gasoline,5336,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,D,diesel,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,H,hybrid,2,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,W,plug-in hybrid,1,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,L,electric,339,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,N,natural gas,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,P,propane,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,,other,1,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),mopeds,CY,all uses,all,all fuels,5679,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),E,gasoline,5177,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),D,diesel,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),H,hybrid,2,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),W,plug-in hybrid,1,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),L,electric,323,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),C,hydrogen,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),M,methanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),N,natural gas,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),P,propane,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),,ethanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),,other,1,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),,not propelled,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),,not stated,0,published
+2024,Island of Montréal (region 06),mopeds,CY,personal (promenade),all,all fuels,5504,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",E,gasoline,80,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",D,diesel,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",H,hybrid,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",L,electric,11,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",N,natural gas,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",P,propane,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,other,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",all,all fuels,91,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,E,gasoline,73,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,D,diesel,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,L,electric,3,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,P,propane,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),mopeds,CY,restricted circulation,all,all fuels,76,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,E,gasoline,6,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,D,diesel,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,H,hybrid,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,L,electric,2,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,N,natural gas,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,P,propane,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,,other,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,,not propelled,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),mopeds,CY,off the road network,all,all fuels,8,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,E,gasoline,629,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,D,diesel,197,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,H,hybrid,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,L,electric,1,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,N,natural gas,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,P,propane,4,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,,other,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,all uses,all,all fuels,831,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),E,gasoline,575,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),D,diesel,175,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),H,hybrid,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),L,electric,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),M,methanol,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),N,natural gas,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),P,propane,3,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,ethanol,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,other,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,not propelled,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,not stated,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,personal (promenade),all,all fuels,753,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",E,gasoline,54,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",D,diesel,22,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",H,hybrid,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",L,electric,1,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",N,natural gas,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",P,propane,1,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,other,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",all,all fuels,78,published
+2024,Island of Montréal (region 06),buses,,all uses,E,gasoline,428,published
+2024,Island of Montréal (region 06),buses,,all uses,D,diesel,1555,published
+2024,Island of Montréal (region 06),buses,,all uses,H,hybrid,517,published
+2024,Island of Montréal (region 06),buses,,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),buses,,all uses,L,electric,44,published
+2024,Island of Montréal (region 06),buses,,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),buses,,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),buses,,all uses,N,natural gas,0,published
+2024,Island of Montréal (region 06),buses,,all uses,P,propane,2,published
+2024,Island of Montréal (region 06),buses,,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),buses,,all uses,,other,0,published
+2024,Island of Montréal (region 06),buses,,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),buses,,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),buses,,all uses,all,all fuels,2546,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",E,gasoline,411,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",D,diesel,1548,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",H,hybrid,517,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",L,electric,44,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",N,natural gas,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",P,propane,2,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,other,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),buses,,"institutional, professional or commercial",all,all fuels,2522,published
+2024,Island of Montréal (region 06),buses,,off the road network,E,gasoline,17,published
+2024,Island of Montréal (region 06),buses,,off the road network,D,diesel,7,published
+2024,Island of Montréal (region 06),buses,,off the road network,H,hybrid,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,L,electric,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,N,natural gas,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,P,propane,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,,other,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,,not propelled,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),buses,,off the road network,all,all fuels,24,published
+2024,Island of Montréal (region 06),school buses,,all uses,E,gasoline,317,published
+2024,Island of Montréal (region 06),school buses,,all uses,D,diesel,850,published
+2024,Island of Montréal (region 06),school buses,,all uses,H,hybrid,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,L,electric,353,published
+2024,Island of Montréal (region 06),school buses,,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,N,natural gas,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,P,propane,33,published
+2024,Island of Montréal (region 06),school buses,,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,,other,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),school buses,,all uses,all,all fuels,1553,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",E,gasoline,317,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",D,diesel,850,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",H,hybrid,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",L,electric,353,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",N,natural gas,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",P,propane,33,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,other,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",all,all fuels,1553,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,E,gasoline,7348,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,D,diesel,23895,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,H,hybrid,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,L,electric,468,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,N,natural gas,40,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,P,propane,251,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,,other,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,,not propelled,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,all uses,all,all fuels,32005,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",E,gasoline,7269,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",D,diesel,23636,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",H,hybrid,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",L,electric,467,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",N,natural gas,40,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",P,propane,251,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,other,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,not propelled,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",all,all fuels,31666,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,E,gasoline,7,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,D,diesel,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,L,electric,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,P,propane,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,all,all fuels,7,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,E,gasoline,72,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,D,diesel,259,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,H,hybrid,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,L,electric,1,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,N,natural gas,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,P,propane,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,,other,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,,not propelled,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),trucks and road tractors,,off the road network,all,all fuels,332,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,E,gasoline,1157,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,D,diesel,13599,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,H,hybrid,0,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,L,electric,181,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,N,natural gas,6,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,P,propane,289,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,,other,22,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,,not propelled,4,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,,not stated,1,published
+2024,Island of Montréal (region 06),tool vehicles,,all uses,all,all fuels,15259,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",E,gasoline,438,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",D,diesel,6603,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",L,electric,49,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",N,natural gas,1,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",P,propane,104,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,other,1,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,not propelled,3,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",all,all fuels,7199,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,E,gasoline,719,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,D,diesel,6996,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,H,hybrid,0,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,L,electric,132,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,N,natural gas,5,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,P,propane,185,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,,other,21,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,,not propelled,1,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,,not stated,1,published
+2024,Island of Montréal (region 06),tool vehicles,,off the road network,all,all fuels,8060,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,E,gasoline,3795,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,D,diesel,3,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,H,hybrid,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,L,electric,18,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,N,natural gas,1,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,P,propane,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,,other,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,all uses,all,all fuels,3817,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,E,gasoline,8,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,D,diesel,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,L,electric,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,P,propane,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,all,all fuels,8,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,E,gasoline,3787,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,D,diesel,3,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,H,hybrid,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,L,electric,18,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,N,natural gas,1,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,P,propane,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,,other,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,,not propelled,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),snowmobiles,MN,off the road network,all,all fuels,3809,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,E,gasoline,8991,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,D,diesel,23,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,H,hybrid,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,L,electric,57,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,N,natural gas,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,P,propane,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,other,2,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,all,all fuels,9073,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,E,gasoline,8991,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,D,diesel,23,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,H,hybrid,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,L,electric,57,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,N,natural gas,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,P,propane,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,other,2,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,not propelled,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,all,all fuels,9073,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,E,gasoline,555,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,D,diesel,406,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,H,hybrid,2,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,L,electric,23,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,C,hydrogen,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,M,methanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,N,natural gas,1,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,P,propane,2,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,,ethanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,,other,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,,not propelled,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,,not stated,0,published
+2024,Island of Montréal (region 06),other vehicles,,all uses,all,all fuels,989,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",E,gasoline,246,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",D,diesel,296,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",L,electric,1,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",N,natural gas,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",P,propane,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,other,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,not propelled,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,not stated,0,published
+2024,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",all,all fuels,543,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,E,gasoline,2,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,D,diesel,1,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,H,hybrid,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,L,electric,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,C,hydrogen,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,M,methanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,N,natural gas,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,P,propane,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,,ethanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,,other,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,,not propelled,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,,not stated,0,published
+2024,Island of Montréal (region 06),other vehicles,,restricted circulation,all,all fuels,3,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,E,gasoline,307,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,D,diesel,109,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,H,hybrid,2,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,W,plug-in hybrid,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,L,electric,22,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,C,hydrogen,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,M,methanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,N,natural gas,1,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,P,propane,2,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,,ethanol,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,,other,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,,not propelled,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,,not stated,0,published
+2024,Island of Montréal (region 06),other vehicles,,off the road network,all,all fuels,443,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,E,gasoline,836236,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,D,diesel,50063,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,H,hybrid,40650,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,W,plug-in hybrid,20221,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,L,electric,47314,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,N,natural gas,136,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,P,propane,1025,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,,other,38,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,,not propelled,9,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),all vehicles,,all uses,all,all fuels,995692,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),E,gasoline,725814,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),D,diesel,5553,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),H,hybrid,30427,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),W,plug-in hybrid,16113,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),L,electric,36408,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),C,hydrogen,0,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),M,methanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),N,natural gas,62,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),P,propane,97,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),,ethanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),,other,28,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),,not propelled,1,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),,not stated,0,published
+2025,Island of Montréal (region 06),all vehicles,,personal (promenade),all,all fuels,814503,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",E,gasoline,95749,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",D,diesel,37320,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",H,hybrid,10218,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",W,plug-in hybrid,4106,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",L,electric,10629,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",N,natural gas,66,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",P,propane,742,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,other,4,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,not propelled,4,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),all vehicles,,"institutional, professional or commercial",all,all fuels,158838,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,E,gasoline,711,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,D,diesel,4,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,L,electric,46,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,P,propane,2,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),all vehicles,,restricted circulation,all,all fuels,763,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,E,gasoline,13962,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,D,diesel,7186,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,H,hybrid,5,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,W,plug-in hybrid,2,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,L,electric,231,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,N,natural gas,8,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,P,propane,184,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,,other,6,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,,not propelled,4,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),all vehicles,,off the road network,all,all fuels,21588,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,E,gasoline,790612,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,D,diesel,9881,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,H,hybrid,40116,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,W,plug-in hybrid,20219,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,L,electric,45370,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,N,natural gas,65,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,P,propane,517,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,other,27,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,not propelled,3,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,all uses,all,all fuels,906810,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),E,gasoline,703475,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),D,diesel,5381,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),H,hybrid,30423,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),W,plug-in hybrid,16112,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),L,electric,36025,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),C,hydrogen,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),M,methanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),N,natural gas,61,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),P,propane,97,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,ethanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,other,25,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,not propelled,1,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),,not stated,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,personal (promenade),all,all fuels,791600,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",E,gasoline,86500,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",D,diesel,4481,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",H,hybrid,9691,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",W,plug-in hybrid,4106,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",L,electric,9300,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",N,natural gas,4,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",P,propane,418,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,other,2,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,"institutional, professional or commercial",all,all fuels,114502,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,E,gasoline,197,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,D,diesel,4,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,L,electric,43,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,P,propane,2,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,restricted circulation,all,all fuels,246,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,E,gasoline,440,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,D,diesel,15,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,H,hybrid,2,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,W,plug-in hybrid,1,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,L,electric,2,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,N,natural gas,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,P,propane,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,other,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,not propelled,2,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),automobiles and light trucks,AU,off the road network,all,all fuels,462,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,E,gasoline,17566,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,D,diesel,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,H,hybrid,1,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,L,electric,55,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,N,natural gas,1,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,P,propane,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,,other,2,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,all uses,all,all fuels,17625,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),E,gasoline,16844,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),D,diesel,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),H,hybrid,1,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),L,electric,50,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),M,methanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),N,natural gas,1,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),P,propane,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,ethanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,other,2,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,not propelled,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),,not stated,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,personal (promenade),all,all fuels,16898,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",E,gasoline,305,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",D,diesel,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",H,hybrid,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",L,electric,5,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",N,natural gas,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",P,propane,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,"institutional, professional or commercial",all,all fuels,310,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,E,gasoline,417,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,D,diesel,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,L,electric,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,P,propane,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),motorcycles,MC,restricted circulation,all,all fuels,417,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,E,gasoline,5141,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,D,diesel,1,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,H,hybrid,3,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,W,plug-in hybrid,1,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,L,electric,350,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,N,natural gas,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,P,propane,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,,other,1,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),mopeds,CY,all uses,all,all fuels,5497,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),E,gasoline,4980,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),D,diesel,1,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),H,hybrid,3,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),W,plug-in hybrid,1,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),L,electric,333,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),C,hydrogen,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),M,methanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),N,natural gas,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),P,propane,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),,ethanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),,other,1,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),,not propelled,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),,not stated,0,published
+2025,Island of Montréal (region 06),mopeds,CY,personal (promenade),all,all fuels,5319,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",E,gasoline,77,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",D,diesel,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",H,hybrid,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",L,electric,13,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",N,natural gas,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",P,propane,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),mopeds,CY,"institutional, professional or commercial",all,all fuels,90,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,E,gasoline,78,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,D,diesel,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,L,electric,3,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,P,propane,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),mopeds,CY,restricted circulation,all,all fuels,81,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,E,gasoline,6,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,D,diesel,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,H,hybrid,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,L,electric,1,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,N,natural gas,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,P,propane,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,,other,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,,not propelled,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),mopeds,CY,off the road network,all,all fuels,7,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,E,gasoline,560,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,D,diesel,203,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,H,hybrid,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,L,electric,1,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,N,natural gas,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,P,propane,1,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,,other,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,all uses,all,all fuels,765,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),E,gasoline,515,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),D,diesel,171,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),H,hybrid,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),L,electric,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),M,methanol,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),N,natural gas,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),P,propane,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,ethanol,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,other,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,not propelled,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),,not stated,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,personal (promenade),all,all fuels,686,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",E,gasoline,45,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",D,diesel,32,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",H,hybrid,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",L,electric,1,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",N,natural gas,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",P,propane,1,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),motorhomes,HM,"institutional, professional or commercial",all,all fuels,79,published
+2025,Island of Montréal (region 06),buses,,all uses,E,gasoline,405,published
+2025,Island of Montréal (region 06),buses,,all uses,D,diesel,1498,published
+2025,Island of Montréal (region 06),buses,,all uses,H,hybrid,526,published
+2025,Island of Montréal (region 06),buses,,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),buses,,all uses,L,electric,42,published
+2025,Island of Montréal (region 06),buses,,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),buses,,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),buses,,all uses,N,natural gas,0,published
+2025,Island of Montréal (region 06),buses,,all uses,P,propane,6,published
+2025,Island of Montréal (region 06),buses,,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),buses,,all uses,,other,0,published
+2025,Island of Montréal (region 06),buses,,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),buses,,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),buses,,all uses,all,all fuels,2477,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",E,gasoline,390,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",D,diesel,1491,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",H,hybrid,526,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",L,electric,42,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",N,natural gas,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",P,propane,6,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),buses,,"institutional, professional or commercial",all,all fuels,2455,published
+2025,Island of Montréal (region 06),buses,,off the road network,E,gasoline,15,published
+2025,Island of Montréal (region 06),buses,,off the road network,D,diesel,7,published
+2025,Island of Montréal (region 06),buses,,off the road network,H,hybrid,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,L,electric,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,N,natural gas,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,P,propane,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,,other,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,,not propelled,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),buses,,off the road network,all,all fuels,22,published
+2025,Island of Montréal (region 06),school buses,,all uses,E,gasoline,354,published
+2025,Island of Montréal (region 06),school buses,,all uses,D,diesel,931,published
+2025,Island of Montréal (region 06),school buses,,all uses,H,hybrid,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,L,electric,360,published
+2025,Island of Montréal (region 06),school buses,,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,N,natural gas,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,P,propane,37,published
+2025,Island of Montréal (region 06),school buses,,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,,other,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),school buses,,all uses,all,all fuels,1682,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",E,gasoline,354,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",D,diesel,931,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",H,hybrid,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",L,electric,360,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",N,natural gas,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",P,propane,37,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),school buses,,"institutional, professional or commercial",all,all fuels,1682,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,E,gasoline,7484,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,D,diesel,23930,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,H,hybrid,1,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,L,electric,870,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,N,natural gas,61,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,P,propane,182,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,,other,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,,not propelled,3,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,all uses,all,all fuels,32531,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",E,gasoline,7421,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",D,diesel,23691,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",H,hybrid,1,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",L,electric,870,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",N,natural gas,61,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",P,propane,182,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,not propelled,3,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,"institutional, professional or commercial",all,all fuels,32229,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,E,gasoline,8,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,D,diesel,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,L,electric,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,P,propane,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,restricted circulation,all,all fuels,8,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,E,gasoline,55,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,D,diesel,239,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,H,hybrid,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,L,electric,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,N,natural gas,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,P,propane,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,,other,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,,not propelled,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),trucks and road tractors,,off the road network,all,all fuels,294,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,E,gasoline,1070,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,D,diesel,13162,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,H,hybrid,1,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,L,electric,169,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,N,natural gas,5,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,P,propane,280,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,,other,6,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,,not propelled,2,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),tool vehicles,,all uses,all,all fuels,14695,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",E,gasoline,391,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",D,diesel,6406,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",L,electric,36,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",N,natural gas,1,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",P,propane,98,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,other,2,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,not propelled,1,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),tool vehicles,,"institutional, professional or commercial",all,all fuels,6935,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,E,gasoline,679,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,D,diesel,6756,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,H,hybrid,1,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,L,electric,133,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,N,natural gas,4,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,P,propane,182,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,,other,4,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,,not propelled,1,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),tool vehicles,,off the road network,all,all fuels,7760,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,E,gasoline,3610,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,D,diesel,5,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,H,hybrid,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,L,electric,15,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,N,natural gas,2,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,P,propane,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,,other,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,all uses,all,all fuels,3632,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,E,gasoline,8,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,D,diesel,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,L,electric,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,P,propane,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,restricted circulation,all,all fuels,8,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,E,gasoline,3602,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,D,diesel,5,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,H,hybrid,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,L,electric,15,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,N,natural gas,2,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,P,propane,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,,other,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,,not propelled,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),snowmobiles,MN,off the road network,all,all fuels,3624,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,E,gasoline,8850,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,D,diesel,28,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,H,hybrid,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,W,plug-in hybrid,1,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,L,electric,57,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,N,natural gas,1,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,P,propane,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,other,2,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,not propelled,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,all uses,all,all fuels,8939,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,E,gasoline,8850,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,D,diesel,28,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,H,hybrid,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,W,plug-in hybrid,1,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,L,electric,57,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,N,natural gas,1,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,P,propane,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,other,2,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,not propelled,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),all-terrain vehicles,VT,off the road network,all,all fuels,8939,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,E,gasoline,584,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,D,diesel,424,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,H,hybrid,2,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,L,electric,25,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,C,hydrogen,0,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,M,methanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,N,natural gas,1,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,P,propane,2,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,,ethanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,,other,0,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,,not propelled,1,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,,not stated,0,published
+2025,Island of Montréal (region 06),other vehicles,,all uses,all,all fuels,1039,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",E,gasoline,266,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",D,diesel,288,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",L,electric,2,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",N,natural gas,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",P,propane,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,other,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,not propelled,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",,not stated,0,published
+2025,Island of Montréal (region 06),other vehicles,,"institutional, professional or commercial",all,all fuels,556,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,E,gasoline,3,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,D,diesel,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,H,hybrid,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,L,electric,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,C,hydrogen,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,M,methanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,N,natural gas,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,P,propane,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,,ethanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,,other,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,,not propelled,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,,not stated,0,published
+2025,Island of Montréal (region 06),other vehicles,,restricted circulation,all,all fuels,3,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,E,gasoline,315,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,D,diesel,136,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,H,hybrid,2,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,W,plug-in hybrid,0,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,L,electric,23,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,C,hydrogen,0,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,M,methanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,N,natural gas,1,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,P,propane,2,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,,ethanol,0,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,,other,0,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,,not propelled,1,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,,not stated,0,published
+2025,Island of Montréal (region 06),other vehicles,,off the road network,all,all fuels,480,published

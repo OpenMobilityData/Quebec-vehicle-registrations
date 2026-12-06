@@ -1,0 +1,22 @@
+Tests (SCOPE.md, section 5), computed 2026-12-06 15:15
+Test 2, the City's workbook (SAAQ table) against the open data, island, 2011-2020:
+  2011: total +0; type AU minus rows 6+14+21+28+38 +47 (the automobiles classed « autres »); promenade AU +0
+  2012: total +0; type AU minus rows 6+14+21+28+38 +33 (the automobiles classed « autres »); promenade AU +0
+  2013: total +0; type AU minus rows 6+14+21+28+38 +35 (the automobiles classed « autres »); promenade AU +0
+  2014: total +0; type AU minus rows 6+14+21+28+38 +34 (the automobiles classed « autres »); promenade AU +0
+  2015: total +0; type AU minus rows 6+14+21+28+38 +31 (the automobiles classed « autres »); promenade AU +0
+  2016: total +0; type AU minus rows 6+14+21+28+38 +46 (the automobiles classed « autres »); promenade AU +0
+  2017: total +0; type AU minus rows 6+14+21+28+38 +41 (the automobiles classed « autres »); promenade AU +0
+  2018: total +0; type AU minus rows 6+14+21+28+38 +38 (the automobiles classed « autres »); promenade AU +0
+  2019: total +0; type AU minus rows 6+14+21+28+38 +33 (the automobiles classed « autres »); promenade AU +0
+  2020: total +0; type AU minus rows 6+14+21+28+38 +27 (the automobiles classed « autres »); promenade AU +0
+Test 3, the 2003 edition against the workbook, 2000-2003 (chain for 1998-1999):
+  2000: total 797816 vs 797757 (+0.007 %); AU every use on the road (promenade + institutional + taxi) 738984 vs 738811 (+0.023 %); promenade AU alone 616719 vs 628780 (-1.92 %)
+  2001: total 808585 vs 808517 (+0.008 %); AU every use on the road (promenade + institutional + taxi) 747756 vs 747564 (+0.026 %); promenade AU alone 626791 vs 639911 (-2.05 %)
+  2002: total 821145 vs 821082 (+0.008 %); AU every use on the road (promenade + institutional + taxi) 758177 vs 757988 (+0.025 %); promenade AU alone 634326 vs 648353 (-2.16 %)
+  2003: total 843579 vs 843514 (+0.008 %); AU every use on the road (promenade + institutional + taxi) 777557 vs 777340 (+0.028 %); promenade AU alone 648371 vs 663274 (-2.25 %)
+Test 3, Statistics Canada 53-219 against the SAAQ's 2003 edition, 1998 (chain for 1992-1997):
+  total 733903 vs promenade + institutional automobiles and light trucks + taxis + buses + school buses + trucks and road tractors 733915 (-12, -0.0016 %); passenger automobiles 600715 vs promenade automobiles and light trucks + taxis 600722 (-7); trucks and buses 133188 vs the rest 133193 (-5)
+The SAAQ's published tables for 2023-2025 (reply 03.06.35334) against our files, island:
+  2023: all vehicles published 998639 vs rows of the released file 998639 (+0); automobiles and light trucks of every use published 907668 vs inferred 910299 (+0.29 %)
+  2024: all vehicles published 995777 vs rows of the released file 995776 (+1); automobiles and light trucks of every use published 905854 vs inferred 907743 (+0.21 %)

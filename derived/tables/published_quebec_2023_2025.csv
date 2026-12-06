@@ -1,0 +1,1807 @@
+year,scope,vehicle_group,vtype,use,fuel,fuel_name,vehicles,basis
+2023,Québec,all vehicles,,all uses,E,gasoline,6193938,published
+2023,Québec,all vehicles,,all uses,D,diesel,599098,published
+2023,Québec,all vehicles,,all uses,H,hybrid,120022,published
+2023,Québec,all vehicles,,all uses,W,plug-in hybrid,82626,published
+2023,Québec,all vehicles,,all uses,L,electric,162487,published
+2023,Québec,all vehicles,,all uses,C,hydrogen,65,published
+2023,Québec,all vehicles,,all uses,M,methanol,1,published
+2023,Québec,all vehicles,,all uses,N,natural gas,1032,published
+2023,Québec,all vehicles,,all uses,P,propane,7867,published
+2023,Québec,all vehicles,,all uses,,ethanol,0,published
+2023,Québec,all vehicles,,all uses,,other,546,published
+2023,Québec,all vehicles,,all uses,,not propelled,52,published
+2023,Québec,all vehicles,,all uses,,not stated,2255,published
+2023,Québec,all vehicles,,all uses,all,all fuels,7169989,published
+2023,Québec,all vehicles,,personal (promenade),E,gasoline,4954881,published
+2023,Québec,all vehicles,,personal (promenade),D,diesel,78344,published
+2023,Québec,all vehicles,,personal (promenade),H,hybrid,97321,published
+2023,Québec,all vehicles,,personal (promenade),W,plug-in hybrid,72835,published
+2023,Québec,all vehicles,,personal (promenade),L,electric,139611,published
+2023,Québec,all vehicles,,personal (promenade),C,hydrogen,55,published
+2023,Québec,all vehicles,,personal (promenade),M,methanol,1,published
+2023,Québec,all vehicles,,personal (promenade),N,natural gas,455,published
+2023,Québec,all vehicles,,personal (promenade),P,propane,1032,published
+2023,Québec,all vehicles,,personal (promenade),,ethanol,0,published
+2023,Québec,all vehicles,,personal (promenade),,other,320,published
+2023,Québec,all vehicles,,personal (promenade),,not propelled,8,published
+2023,Québec,all vehicles,,personal (promenade),,not stated,1828,published
+2023,Québec,all vehicles,,personal (promenade),all,all fuels,5346691,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",E,gasoline,485428,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",D,diesel,258834,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",H,hybrid,22687,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",W,plug-in hybrid,9784,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",L,electric,21683,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",C,hydrogen,10,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",N,natural gas,540,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",P,propane,5036,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",,other,74,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",,not propelled,11,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",,not stated,312,published
+2023,Québec,all vehicles,,"institutional, professional or commercial",all,all fuels,804399,published
+2023,Québec,all vehicles,,restricted circulation,E,gasoline,5368,published
+2023,Québec,all vehicles,,restricted circulation,D,diesel,73,published
+2023,Québec,all vehicles,,restricted circulation,H,hybrid,0,published
+2023,Québec,all vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,all vehicles,,restricted circulation,L,electric,88,published
+2023,Québec,all vehicles,,restricted circulation,C,hydrogen,0,published
+2023,Québec,all vehicles,,restricted circulation,M,methanol,0,published
+2023,Québec,all vehicles,,restricted circulation,N,natural gas,0,published
+2023,Québec,all vehicles,,restricted circulation,P,propane,3,published
+2023,Québec,all vehicles,,restricted circulation,,ethanol,0,published
+2023,Québec,all vehicles,,restricted circulation,,other,1,published
+2023,Québec,all vehicles,,restricted circulation,,not propelled,0,published
+2023,Québec,all vehicles,,restricted circulation,,not stated,2,published
+2023,Québec,all vehicles,,restricted circulation,all,all fuels,5535,published
+2023,Québec,all vehicles,,off the road network,E,gasoline,748261,published
+2023,Québec,all vehicles,,off the road network,D,diesel,261847,published
+2023,Québec,all vehicles,,off the road network,H,hybrid,14,published
+2023,Québec,all vehicles,,off the road network,W,plug-in hybrid,7,published
+2023,Québec,all vehicles,,off the road network,L,electric,1105,published
+2023,Québec,all vehicles,,off the road network,C,hydrogen,0,published
+2023,Québec,all vehicles,,off the road network,M,methanol,0,published
+2023,Québec,all vehicles,,off the road network,N,natural gas,37,published
+2023,Québec,all vehicles,,off the road network,P,propane,1796,published
+2023,Québec,all vehicles,,off the road network,,ethanol,0,published
+2023,Québec,all vehicles,,off the road network,,other,151,published
+2023,Québec,all vehicles,,off the road network,,not propelled,33,published
+2023,Québec,all vehicles,,off the road network,,not stated,113,published
+2023,Québec,all vehicles,,off the road network,all,all fuels,1013364,published
+2023,Québec,automobiles and light trucks,AU,all uses,E,gasoline,5137624,published
+2023,Québec,automobiles and light trucks,AU,all uses,D,diesel,105856,published
+2023,Québec,automobiles and light trucks,AU,all uses,H,hybrid,119003,published
+2023,Québec,automobiles and light trucks,AU,all uses,W,plug-in hybrid,82601,published
+2023,Québec,automobiles and light trucks,AU,all uses,L,electric,158577,published
+2023,Québec,automobiles and light trucks,AU,all uses,C,hydrogen,65,published
+2023,Québec,automobiles and light trucks,AU,all uses,M,methanol,1,published
+2023,Québec,automobiles and light trucks,AU,all uses,N,natural gas,520,published
+2023,Québec,automobiles and light trucks,AU,all uses,P,propane,3467,published
+2023,Québec,automobiles and light trucks,AU,all uses,,ethanol,0,published
+2023,Québec,automobiles and light trucks,AU,all uses,,other,336,published
+2023,Québec,automobiles and light trucks,AU,all uses,,not propelled,13,published
+2023,Québec,automobiles and light trucks,AU,all uses,,not stated,1981,published
+2023,Québec,automobiles and light trucks,AU,all uses,all,all fuels,5610044,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),E,gasoline,4683263,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),D,diesel,74711,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),H,hybrid,97319,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),W,plug-in hybrid,72820,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),L,electric,138726,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),C,hydrogen,55,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),M,methanol,1,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),N,natural gas,455,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),P,propane,1015,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),,ethanol,0,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),,other,309,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),,not propelled,8,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),,not stated,1769,published
+2023,Québec,automobiles and light trucks,AU,personal (promenade),all,all fuels,5070451,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",E,gasoline,447998,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",D,diesel,30915,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",H,hybrid,21682,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",W,plug-in hybrid,9780,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",L,electric,19758,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",C,hydrogen,10,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",N,natural gas,64,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",P,propane,2446,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,other,26,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,not propelled,0,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,not stated,211,published
+2023,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",all,all fuels,532890,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,E,gasoline,1740,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,D,diesel,35,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,H,hybrid,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,L,electric,86,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,C,hydrogen,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,M,methanol,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,N,natural gas,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,P,propane,3,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,,ethanol,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,,other,1,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,,not propelled,0,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,,not stated,1,published
+2023,Québec,automobiles and light trucks,AU,restricted circulation,all,all fuels,1866,published
+2023,Québec,automobiles and light trucks,AU,off the road network,E,gasoline,4623,published
+2023,Québec,automobiles and light trucks,AU,off the road network,D,diesel,195,published
+2023,Québec,automobiles and light trucks,AU,off the road network,H,hybrid,2,published
+2023,Québec,automobiles and light trucks,AU,off the road network,W,plug-in hybrid,1,published
+2023,Québec,automobiles and light trucks,AU,off the road network,L,electric,7,published
+2023,Québec,automobiles and light trucks,AU,off the road network,C,hydrogen,0,published
+2023,Québec,automobiles and light trucks,AU,off the road network,M,methanol,0,published
+2023,Québec,automobiles and light trucks,AU,off the road network,N,natural gas,1,published
+2023,Québec,automobiles and light trucks,AU,off the road network,P,propane,3,published
+2023,Québec,automobiles and light trucks,AU,off the road network,,ethanol,0,published
+2023,Québec,automobiles and light trucks,AU,off the road network,,other,0,published
+2023,Québec,automobiles and light trucks,AU,off the road network,,not propelled,5,published
+2023,Québec,automobiles and light trucks,AU,off the road network,,not stated,0,published
+2023,Québec,automobiles and light trucks,AU,off the road network,all,all fuels,4837,published
+2023,Québec,motorcycles,MC,all uses,E,gasoline,231176,published
+2023,Québec,motorcycles,MC,all uses,D,diesel,1,published
+2023,Québec,motorcycles,MC,all uses,H,hybrid,0,published
+2023,Québec,motorcycles,MC,all uses,W,plug-in hybrid,5,published
+2023,Québec,motorcycles,MC,all uses,L,electric,245,published
+2023,Québec,motorcycles,MC,all uses,C,hydrogen,0,published
+2023,Québec,motorcycles,MC,all uses,M,methanol,0,published
+2023,Québec,motorcycles,MC,all uses,N,natural gas,0,published
+2023,Québec,motorcycles,MC,all uses,P,propane,0,published
+2023,Québec,motorcycles,MC,all uses,,ethanol,0,published
+2023,Québec,motorcycles,MC,all uses,,other,6,published
+2023,Québec,motorcycles,MC,all uses,,not propelled,0,published
+2023,Québec,motorcycles,MC,all uses,,not stated,49,published
+2023,Québec,motorcycles,MC,all uses,all,all fuels,231482,published
+2023,Québec,motorcycles,MC,personal (promenade),E,gasoline,225482,published
+2023,Québec,motorcycles,MC,personal (promenade),D,diesel,1,published
+2023,Québec,motorcycles,MC,personal (promenade),H,hybrid,0,published
+2023,Québec,motorcycles,MC,personal (promenade),W,plug-in hybrid,4,published
+2023,Québec,motorcycles,MC,personal (promenade),L,electric,211,published
+2023,Québec,motorcycles,MC,personal (promenade),C,hydrogen,0,published
+2023,Québec,motorcycles,MC,personal (promenade),M,methanol,0,published
+2023,Québec,motorcycles,MC,personal (promenade),N,natural gas,0,published
+2023,Québec,motorcycles,MC,personal (promenade),P,propane,0,published
+2023,Québec,motorcycles,MC,personal (promenade),,ethanol,0,published
+2023,Québec,motorcycles,MC,personal (promenade),,other,6,published
+2023,Québec,motorcycles,MC,personal (promenade),,not propelled,0,published
+2023,Québec,motorcycles,MC,personal (promenade),,not stated,48,published
+2023,Québec,motorcycles,MC,personal (promenade),all,all fuels,225752,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",E,gasoline,2799,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",D,diesel,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",H,hybrid,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",L,electric,34,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",N,natural gas,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",P,propane,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",,other,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",,not propelled,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",,not stated,0,published
+2023,Québec,motorcycles,MC,"institutional, professional or commercial",all,all fuels,2834,published
+2023,Québec,motorcycles,MC,restricted circulation,E,gasoline,2895,published
+2023,Québec,motorcycles,MC,restricted circulation,D,diesel,0,published
+2023,Québec,motorcycles,MC,restricted circulation,H,hybrid,0,published
+2023,Québec,motorcycles,MC,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,motorcycles,MC,restricted circulation,L,electric,0,published
+2023,Québec,motorcycles,MC,restricted circulation,C,hydrogen,0,published
+2023,Québec,motorcycles,MC,restricted circulation,M,methanol,0,published
+2023,Québec,motorcycles,MC,restricted circulation,N,natural gas,0,published
+2023,Québec,motorcycles,MC,restricted circulation,P,propane,0,published
+2023,Québec,motorcycles,MC,restricted circulation,,ethanol,0,published
+2023,Québec,motorcycles,MC,restricted circulation,,other,0,published
+2023,Québec,motorcycles,MC,restricted circulation,,not propelled,0,published
+2023,Québec,motorcycles,MC,restricted circulation,,not stated,1,published
+2023,Québec,motorcycles,MC,restricted circulation,all,all fuels,2896,published
+2023,Québec,mopeds,CY,all uses,E,gasoline,37676,published
+2023,Québec,mopeds,CY,all uses,D,diesel,5,published
+2023,Québec,mopeds,CY,all uses,H,hybrid,2,published
+2023,Québec,mopeds,CY,all uses,W,plug-in hybrid,9,published
+2023,Québec,mopeds,CY,all uses,L,electric,712,published
+2023,Québec,mopeds,CY,all uses,C,hydrogen,0,published
+2023,Québec,mopeds,CY,all uses,M,methanol,0,published
+2023,Québec,mopeds,CY,all uses,N,natural gas,0,published
+2023,Québec,mopeds,CY,all uses,P,propane,0,published
+2023,Québec,mopeds,CY,all uses,,ethanol,0,published
+2023,Québec,mopeds,CY,all uses,,other,5,published
+2023,Québec,mopeds,CY,all uses,,not propelled,0,published
+2023,Québec,mopeds,CY,all uses,,not stated,6,published
+2023,Québec,mopeds,CY,all uses,all,all fuels,38415,published
+2023,Québec,mopeds,CY,personal (promenade),E,gasoline,36726,published
+2023,Québec,mopeds,CY,personal (promenade),D,diesel,5,published
+2023,Québec,mopeds,CY,personal (promenade),H,hybrid,2,published
+2023,Québec,mopeds,CY,personal (promenade),W,plug-in hybrid,9,published
+2023,Québec,mopeds,CY,personal (promenade),L,electric,673,published
+2023,Québec,mopeds,CY,personal (promenade),C,hydrogen,0,published
+2023,Québec,mopeds,CY,personal (promenade),M,methanol,0,published
+2023,Québec,mopeds,CY,personal (promenade),N,natural gas,0,published
+2023,Québec,mopeds,CY,personal (promenade),P,propane,0,published
+2023,Québec,mopeds,CY,personal (promenade),,ethanol,0,published
+2023,Québec,mopeds,CY,personal (promenade),,other,5,published
+2023,Québec,mopeds,CY,personal (promenade),,not propelled,0,published
+2023,Québec,mopeds,CY,personal (promenade),,not stated,6,published
+2023,Québec,mopeds,CY,personal (promenade),all,all fuels,37426,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",E,gasoline,413,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",D,diesel,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",H,hybrid,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",L,electric,37,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",N,natural gas,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",P,propane,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",,other,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",,not propelled,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",,not stated,0,published
+2023,Québec,mopeds,CY,"institutional, professional or commercial",all,all fuels,450,published
+2023,Québec,mopeds,CY,restricted circulation,E,gasoline,444,published
+2023,Québec,mopeds,CY,restricted circulation,D,diesel,0,published
+2023,Québec,mopeds,CY,restricted circulation,H,hybrid,0,published
+2023,Québec,mopeds,CY,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,mopeds,CY,restricted circulation,L,electric,2,published
+2023,Québec,mopeds,CY,restricted circulation,C,hydrogen,0,published
+2023,Québec,mopeds,CY,restricted circulation,M,methanol,0,published
+2023,Québec,mopeds,CY,restricted circulation,N,natural gas,0,published
+2023,Québec,mopeds,CY,restricted circulation,P,propane,0,published
+2023,Québec,mopeds,CY,restricted circulation,,ethanol,0,published
+2023,Québec,mopeds,CY,restricted circulation,,other,0,published
+2023,Québec,mopeds,CY,restricted circulation,,not propelled,0,published
+2023,Québec,mopeds,CY,restricted circulation,,not stated,0,published
+2023,Québec,mopeds,CY,restricted circulation,all,all fuels,446,published
+2023,Québec,mopeds,CY,off the road network,E,gasoline,93,published
+2023,Québec,mopeds,CY,off the road network,D,diesel,0,published
+2023,Québec,mopeds,CY,off the road network,H,hybrid,0,published
+2023,Québec,mopeds,CY,off the road network,W,plug-in hybrid,0,published
+2023,Québec,mopeds,CY,off the road network,L,electric,0,published
+2023,Québec,mopeds,CY,off the road network,C,hydrogen,0,published
+2023,Québec,mopeds,CY,off the road network,M,methanol,0,published
+2023,Québec,mopeds,CY,off the road network,N,natural gas,0,published
+2023,Québec,mopeds,CY,off the road network,P,propane,0,published
+2023,Québec,mopeds,CY,off the road network,,ethanol,0,published
+2023,Québec,mopeds,CY,off the road network,,other,0,published
+2023,Québec,mopeds,CY,off the road network,,not propelled,0,published
+2023,Québec,mopeds,CY,off the road network,,not stated,0,published
+2023,Québec,mopeds,CY,off the road network,all,all fuels,93,published
+2023,Québec,motorhomes,HM,all uses,E,gasoline,9944,published
+2023,Québec,motorhomes,HM,all uses,D,diesel,3968,published
+2023,Québec,motorhomes,HM,all uses,H,hybrid,0,published
+2023,Québec,motorhomes,HM,all uses,W,plug-in hybrid,2,published
+2023,Québec,motorhomes,HM,all uses,L,electric,1,published
+2023,Québec,motorhomes,HM,all uses,C,hydrogen,0,published
+2023,Québec,motorhomes,HM,all uses,M,methanol,0,published
+2023,Québec,motorhomes,HM,all uses,N,natural gas,0,published
+2023,Québec,motorhomes,HM,all uses,P,propane,21,published
+2023,Québec,motorhomes,HM,all uses,,ethanol,0,published
+2023,Québec,motorhomes,HM,all uses,,other,2,published
+2023,Québec,motorhomes,HM,all uses,,not propelled,1,published
+2023,Québec,motorhomes,HM,all uses,,not stated,5,published
+2023,Québec,motorhomes,HM,all uses,all,all fuels,13944,published
+2023,Québec,motorhomes,HM,personal (promenade),E,gasoline,9410,published
+2023,Québec,motorhomes,HM,personal (promenade),D,diesel,3627,published
+2023,Québec,motorhomes,HM,personal (promenade),H,hybrid,0,published
+2023,Québec,motorhomes,HM,personal (promenade),W,plug-in hybrid,2,published
+2023,Québec,motorhomes,HM,personal (promenade),L,electric,1,published
+2023,Québec,motorhomes,HM,personal (promenade),C,hydrogen,0,published
+2023,Québec,motorhomes,HM,personal (promenade),M,methanol,0,published
+2023,Québec,motorhomes,HM,personal (promenade),N,natural gas,0,published
+2023,Québec,motorhomes,HM,personal (promenade),P,propane,17,published
+2023,Québec,motorhomes,HM,personal (promenade),,ethanol,0,published
+2023,Québec,motorhomes,HM,personal (promenade),,other,0,published
+2023,Québec,motorhomes,HM,personal (promenade),,not propelled,0,published
+2023,Québec,motorhomes,HM,personal (promenade),,not stated,5,published
+2023,Québec,motorhomes,HM,personal (promenade),all,all fuels,13062,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",E,gasoline,534,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",D,diesel,341,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",H,hybrid,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",L,electric,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",N,natural gas,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",P,propane,4,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",,other,2,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",,not propelled,1,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",,not stated,0,published
+2023,Québec,motorhomes,HM,"institutional, professional or commercial",all,all fuels,882,published
+2023,Québec,buses,,all uses,E,gasoline,2394,published
+2023,Québec,buses,,all uses,D,diesel,5656,published
+2023,Québec,buses,,all uses,H,hybrid,990,published
+2023,Québec,buses,,all uses,W,plug-in hybrid,0,published
+2023,Québec,buses,,all uses,L,electric,115,published
+2023,Québec,buses,,all uses,C,hydrogen,0,published
+2023,Québec,buses,,all uses,M,methanol,0,published
+2023,Québec,buses,,all uses,N,natural gas,0,published
+2023,Québec,buses,,all uses,P,propane,226,published
+2023,Québec,buses,,all uses,,ethanol,0,published
+2023,Québec,buses,,all uses,,other,0,published
+2023,Québec,buses,,all uses,,not propelled,0,published
+2023,Québec,buses,,all uses,,not stated,7,published
+2023,Québec,buses,,all uses,all,all fuels,9388,published
+2023,Québec,buses,,"institutional, professional or commercial",E,gasoline,2348,published
+2023,Québec,buses,,"institutional, professional or commercial",D,diesel,5526,published
+2023,Québec,buses,,"institutional, professional or commercial",H,hybrid,990,published
+2023,Québec,buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Québec,buses,,"institutional, professional or commercial",L,electric,115,published
+2023,Québec,buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,buses,,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,buses,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Québec,buses,,"institutional, professional or commercial",P,propane,224,published
+2023,Québec,buses,,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,buses,,"institutional, professional or commercial",,other,0,published
+2023,Québec,buses,,"institutional, professional or commercial",,not propelled,0,published
+2023,Québec,buses,,"institutional, professional or commercial",,not stated,7,published
+2023,Québec,buses,,"institutional, professional or commercial",all,all fuels,9210,published
+2023,Québec,buses,,off the road network,E,gasoline,46,published
+2023,Québec,buses,,off the road network,D,diesel,130,published
+2023,Québec,buses,,off the road network,H,hybrid,0,published
+2023,Québec,buses,,off the road network,W,plug-in hybrid,0,published
+2023,Québec,buses,,off the road network,L,electric,0,published
+2023,Québec,buses,,off the road network,C,hydrogen,0,published
+2023,Québec,buses,,off the road network,M,methanol,0,published
+2023,Québec,buses,,off the road network,N,natural gas,0,published
+2023,Québec,buses,,off the road network,P,propane,2,published
+2023,Québec,buses,,off the road network,,ethanol,0,published
+2023,Québec,buses,,off the road network,,other,0,published
+2023,Québec,buses,,off the road network,,not propelled,0,published
+2023,Québec,buses,,off the road network,,not stated,0,published
+2023,Québec,buses,,off the road network,all,all fuels,178,published
+2023,Québec,school buses,,all uses,E,gasoline,1639,published
+2023,Québec,school buses,,all uses,D,diesel,7745,published
+2023,Québec,school buses,,all uses,H,hybrid,0,published
+2023,Québec,school buses,,all uses,W,plug-in hybrid,0,published
+2023,Québec,school buses,,all uses,L,electric,1157,published
+2023,Québec,school buses,,all uses,C,hydrogen,0,published
+2023,Québec,school buses,,all uses,M,methanol,0,published
+2023,Québec,school buses,,all uses,N,natural gas,0,published
+2023,Québec,school buses,,all uses,P,propane,932,published
+2023,Québec,school buses,,all uses,,ethanol,0,published
+2023,Québec,school buses,,all uses,,other,0,published
+2023,Québec,school buses,,all uses,,not propelled,0,published
+2023,Québec,school buses,,all uses,,not stated,0,published
+2023,Québec,school buses,,all uses,all,all fuels,11473,published
+2023,Québec,school buses,,"institutional, professional or commercial",E,gasoline,1639,published
+2023,Québec,school buses,,"institutional, professional or commercial",D,diesel,7745,published
+2023,Québec,school buses,,"institutional, professional or commercial",H,hybrid,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",L,electric,1157,published
+2023,Québec,school buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",P,propane,932,published
+2023,Québec,school buses,,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",,other,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",,not propelled,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",,not stated,0,published
+2023,Québec,school buses,,"institutional, professional or commercial",all,all fuels,11473,published
+2023,Québec,trucks and road tractors,,all uses,E,gasoline,26311,published
+2023,Québec,trucks and road tractors,,all uses,D,diesel,156138,published
+2023,Québec,trucks and road tractors,,all uses,H,hybrid,15,published
+2023,Québec,trucks and road tractors,,all uses,W,plug-in hybrid,0,published
+2023,Québec,trucks and road tractors,,all uses,L,electric,493,published
+2023,Québec,trucks and road tractors,,all uses,C,hydrogen,0,published
+2023,Québec,trucks and road tractors,,all uses,M,methanol,0,published
+2023,Québec,trucks and road tractors,,all uses,N,natural gas,474,published
+2023,Québec,trucks and road tractors,,all uses,P,propane,939,published
+2023,Québec,trucks and road tractors,,all uses,,ethanol,0,published
+2023,Québec,trucks and road tractors,,all uses,,other,36,published
+2023,Québec,trucks and road tractors,,all uses,,not propelled,3,published
+2023,Québec,trucks and road tractors,,all uses,,not stated,75,published
+2023,Québec,trucks and road tractors,,all uses,all,all fuels,184484,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",E,gasoline,25590,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",D,diesel,151790,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",H,hybrid,14,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",L,electric,485,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",N,natural gas,473,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",P,propane,938,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",,other,34,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",,not propelled,3,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",,not stated,74,published
+2023,Québec,trucks and road tractors,,"institutional, professional or commercial",all,all fuels,179401,published
+2023,Québec,trucks and road tractors,,restricted circulation,E,gasoline,41,published
+2023,Québec,trucks and road tractors,,restricted circulation,D,diesel,17,published
+2023,Québec,trucks and road tractors,,restricted circulation,H,hybrid,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,L,electric,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,C,hydrogen,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,M,methanol,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,N,natural gas,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,P,propane,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,,ethanol,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,,other,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,,not propelled,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,,not stated,0,published
+2023,Québec,trucks and road tractors,,restricted circulation,all,all fuels,58,published
+2023,Québec,trucks and road tractors,,off the road network,E,gasoline,680,published
+2023,Québec,trucks and road tractors,,off the road network,D,diesel,4331,published
+2023,Québec,trucks and road tractors,,off the road network,H,hybrid,1,published
+2023,Québec,trucks and road tractors,,off the road network,W,plug-in hybrid,0,published
+2023,Québec,trucks and road tractors,,off the road network,L,electric,8,published
+2023,Québec,trucks and road tractors,,off the road network,C,hydrogen,0,published
+2023,Québec,trucks and road tractors,,off the road network,M,methanol,0,published
+2023,Québec,trucks and road tractors,,off the road network,N,natural gas,1,published
+2023,Québec,trucks and road tractors,,off the road network,P,propane,1,published
+2023,Québec,trucks and road tractors,,off the road network,,ethanol,0,published
+2023,Québec,trucks and road tractors,,off the road network,,other,2,published
+2023,Québec,trucks and road tractors,,off the road network,,not propelled,0,published
+2023,Québec,trucks and road tractors,,off the road network,,not stated,1,published
+2023,Québec,trucks and road tractors,,off the road network,all,all fuels,5025,published
+2023,Québec,tool vehicles,,all uses,E,gasoline,38667,published
+2023,Québec,tool vehicles,,all uses,D,diesel,314101,published
+2023,Québec,tool vehicles,,all uses,H,hybrid,5,published
+2023,Québec,tool vehicles,,all uses,W,plug-in hybrid,3,published
+2023,Québec,tool vehicles,,all uses,L,electric,520,published
+2023,Québec,tool vehicles,,all uses,C,hydrogen,0,published
+2023,Québec,tool vehicles,,all uses,M,methanol,0,published
+2023,Québec,tool vehicles,,all uses,N,natural gas,28,published
+2023,Québec,tool vehicles,,all uses,P,propane,2159,published
+2023,Québec,tool vehicles,,all uses,,ethanol,0,published
+2023,Québec,tool vehicles,,all uses,,other,112,published
+2023,Québec,tool vehicles,,all uses,,not propelled,33,published
+2023,Québec,tool vehicles,,all uses,,not stated,110,published
+2023,Québec,tool vehicles,,all uses,all,all fuels,355738,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",E,gasoline,3092,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",D,diesel,60357,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",H,hybrid,1,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",W,plug-in hybrid,2,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",L,electric,96,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",N,natural gas,3,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",P,propane,389,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",,other,12,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",,not propelled,7,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",,not stated,19,published
+2023,Québec,tool vehicles,,"institutional, professional or commercial",all,all fuels,63978,published
+2023,Québec,tool vehicles,,off the road network,E,gasoline,35575,published
+2023,Québec,tool vehicles,,off the road network,D,diesel,253744,published
+2023,Québec,tool vehicles,,off the road network,H,hybrid,4,published
+2023,Québec,tool vehicles,,off the road network,W,plug-in hybrid,1,published
+2023,Québec,tool vehicles,,off the road network,L,electric,424,published
+2023,Québec,tool vehicles,,off the road network,C,hydrogen,0,published
+2023,Québec,tool vehicles,,off the road network,M,methanol,0,published
+2023,Québec,tool vehicles,,off the road network,N,natural gas,25,published
+2023,Québec,tool vehicles,,off the road network,P,propane,1770,published
+2023,Québec,tool vehicles,,off the road network,,ethanol,0,published
+2023,Québec,tool vehicles,,off the road network,,other,100,published
+2023,Québec,tool vehicles,,off the road network,,not propelled,26,published
+2023,Québec,tool vehicles,,off the road network,,not stated,91,published
+2023,Québec,tool vehicles,,off the road network,all,all fuels,291760,published
+2023,Québec,snowmobiles,MN,all uses,E,gasoline,238014,published
+2023,Québec,snowmobiles,MN,all uses,D,diesel,126,published
+2023,Québec,snowmobiles,MN,all uses,H,hybrid,0,published
+2023,Québec,snowmobiles,MN,all uses,W,plug-in hybrid,1,published
+2023,Québec,snowmobiles,MN,all uses,L,electric,110,published
+2023,Québec,snowmobiles,MN,all uses,C,hydrogen,0,published
+2023,Québec,snowmobiles,MN,all uses,M,methanol,0,published
+2023,Québec,snowmobiles,MN,all uses,N,natural gas,6,published
+2023,Québec,snowmobiles,MN,all uses,P,propane,1,published
+2023,Québec,snowmobiles,MN,all uses,,ethanol,0,published
+2023,Québec,snowmobiles,MN,all uses,,other,2,published
+2023,Québec,snowmobiles,MN,all uses,,not propelled,1,published
+2023,Québec,snowmobiles,MN,all uses,,not stated,6,published
+2023,Québec,snowmobiles,MN,all uses,all,all fuels,238267,published
+2023,Québec,snowmobiles,MN,restricted circulation,E,gasoline,223,published
+2023,Québec,snowmobiles,MN,restricted circulation,D,diesel,10,published
+2023,Québec,snowmobiles,MN,restricted circulation,H,hybrid,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,L,electric,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,C,hydrogen,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,M,methanol,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,N,natural gas,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,P,propane,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,,ethanol,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,,other,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,,not propelled,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,,not stated,0,published
+2023,Québec,snowmobiles,MN,restricted circulation,all,all fuels,233,published
+2023,Québec,snowmobiles,MN,off the road network,E,gasoline,237791,published
+2023,Québec,snowmobiles,MN,off the road network,D,diesel,116,published
+2023,Québec,snowmobiles,MN,off the road network,H,hybrid,0,published
+2023,Québec,snowmobiles,MN,off the road network,W,plug-in hybrid,1,published
+2023,Québec,snowmobiles,MN,off the road network,L,electric,110,published
+2023,Québec,snowmobiles,MN,off the road network,C,hydrogen,0,published
+2023,Québec,snowmobiles,MN,off the road network,M,methanol,0,published
+2023,Québec,snowmobiles,MN,off the road network,N,natural gas,6,published
+2023,Québec,snowmobiles,MN,off the road network,P,propane,1,published
+2023,Québec,snowmobiles,MN,off the road network,,ethanol,0,published
+2023,Québec,snowmobiles,MN,off the road network,,other,2,published
+2023,Québec,snowmobiles,MN,off the road network,,not propelled,1,published
+2023,Québec,snowmobiles,MN,off the road network,,not stated,6,published
+2023,Québec,snowmobiles,MN,off the road network,all,all fuels,238034,published
+2023,Québec,all-terrain vehicles,VT,all uses,E,gasoline,456985,published
+2023,Québec,all-terrain vehicles,VT,all uses,D,diesel,556,published
+2023,Québec,all-terrain vehicles,VT,all uses,H,hybrid,1,published
+2023,Québec,all-terrain vehicles,VT,all uses,W,plug-in hybrid,4,published
+2023,Québec,all-terrain vehicles,VT,all uses,L,electric,340,published
+2023,Québec,all-terrain vehicles,VT,all uses,C,hydrogen,0,published
+2023,Québec,all-terrain vehicles,VT,all uses,M,methanol,0,published
+2023,Québec,all-terrain vehicles,VT,all uses,N,natural gas,4,published
+2023,Québec,all-terrain vehicles,VT,all uses,P,propane,0,published
+2023,Québec,all-terrain vehicles,VT,all uses,,ethanol,0,published
+2023,Québec,all-terrain vehicles,VT,all uses,,other,40,published
+2023,Québec,all-terrain vehicles,VT,all uses,,not propelled,1,published
+2023,Québec,all-terrain vehicles,VT,all uses,,not stated,7,published
+2023,Québec,all-terrain vehicles,VT,all uses,all,all fuels,457938,published
+2023,Québec,all-terrain vehicles,VT,off the road network,E,gasoline,456985,published
+2023,Québec,all-terrain vehicles,VT,off the road network,D,diesel,556,published
+2023,Québec,all-terrain vehicles,VT,off the road network,H,hybrid,1,published
+2023,Québec,all-terrain vehicles,VT,off the road network,W,plug-in hybrid,4,published
+2023,Québec,all-terrain vehicles,VT,off the road network,L,electric,340,published
+2023,Québec,all-terrain vehicles,VT,off the road network,C,hydrogen,0,published
+2023,Québec,all-terrain vehicles,VT,off the road network,M,methanol,0,published
+2023,Québec,all-terrain vehicles,VT,off the road network,N,natural gas,4,published
+2023,Québec,all-terrain vehicles,VT,off the road network,P,propane,0,published
+2023,Québec,all-terrain vehicles,VT,off the road network,,ethanol,0,published
+2023,Québec,all-terrain vehicles,VT,off the road network,,other,40,published
+2023,Québec,all-terrain vehicles,VT,off the road network,,not propelled,1,published
+2023,Québec,all-terrain vehicles,VT,off the road network,,not stated,7,published
+2023,Québec,all-terrain vehicles,VT,off the road network,all,all fuels,457938,published
+2023,Québec,other vehicles,,all uses,E,gasoline,13508,published
+2023,Québec,other vehicles,,all uses,D,diesel,4946,published
+2023,Québec,other vehicles,,all uses,H,hybrid,6,published
+2023,Québec,other vehicles,,all uses,W,plug-in hybrid,1,published
+2023,Québec,other vehicles,,all uses,L,electric,217,published
+2023,Québec,other vehicles,,all uses,C,hydrogen,0,published
+2023,Québec,other vehicles,,all uses,M,methanol,0,published
+2023,Québec,other vehicles,,all uses,N,natural gas,0,published
+2023,Québec,other vehicles,,all uses,P,propane,122,published
+2023,Québec,other vehicles,,all uses,,ethanol,0,published
+2023,Québec,other vehicles,,all uses,,other,7,published
+2023,Québec,other vehicles,,all uses,,not propelled,0,published
+2023,Québec,other vehicles,,all uses,,not stated,9,published
+2023,Québec,other vehicles,,all uses,all,all fuels,18816,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",E,gasoline,1015,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",D,diesel,2160,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",L,electric,1,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",N,natural gas,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",P,propane,103,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",,other,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",,not propelled,0,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",,not stated,1,published
+2023,Québec,other vehicles,,"institutional, professional or commercial",all,all fuels,3281,published
+2023,Québec,other vehicles,,restricted circulation,E,gasoline,25,published
+2023,Québec,other vehicles,,restricted circulation,D,diesel,11,published
+2023,Québec,other vehicles,,restricted circulation,H,hybrid,0,published
+2023,Québec,other vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2023,Québec,other vehicles,,restricted circulation,L,electric,0,published
+2023,Québec,other vehicles,,restricted circulation,C,hydrogen,0,published
+2023,Québec,other vehicles,,restricted circulation,M,methanol,0,published
+2023,Québec,other vehicles,,restricted circulation,N,natural gas,0,published
+2023,Québec,other vehicles,,restricted circulation,P,propane,0,published
+2023,Québec,other vehicles,,restricted circulation,,ethanol,0,published
+2023,Québec,other vehicles,,restricted circulation,,other,0,published
+2023,Québec,other vehicles,,restricted circulation,,not propelled,0,published
+2023,Québec,other vehicles,,restricted circulation,,not stated,0,published
+2023,Québec,other vehicles,,restricted circulation,all,all fuels,36,published
+2023,Québec,other vehicles,,off the road network,E,gasoline,12468,published
+2023,Québec,other vehicles,,off the road network,D,diesel,2775,published
+2023,Québec,other vehicles,,off the road network,H,hybrid,6,published
+2023,Québec,other vehicles,,off the road network,W,plug-in hybrid,0,published
+2023,Québec,other vehicles,,off the road network,L,electric,216,published
+2023,Québec,other vehicles,,off the road network,C,hydrogen,0,published
+2023,Québec,other vehicles,,off the road network,M,methanol,0,published
+2023,Québec,other vehicles,,off the road network,N,natural gas,0,published
+2023,Québec,other vehicles,,off the road network,P,propane,19,published
+2023,Québec,other vehicles,,off the road network,,ethanol,0,published
+2023,Québec,other vehicles,,off the road network,,other,7,published
+2023,Québec,other vehicles,,off the road network,,not propelled,0,published
+2023,Québec,other vehicles,,off the road network,,not stated,8,published
+2023,Québec,other vehicles,,off the road network,all,all fuels,15499,published
+2024,Québec,all vehicles,,all uses,E,gasoline,6053233,published
+2024,Québec,all vehicles,,all uses,D,diesel,604488,published
+2024,Québec,all vehicles,,all uses,H,hybrid,145402,published
+2024,Québec,all vehicles,,all uses,W,plug-in hybrid,109943,published
+2024,Québec,all vehicles,,all uses,L,electric,266528,published
+2024,Québec,all vehicles,,all uses,C,hydrogen,59,published
+2024,Québec,all vehicles,,all uses,M,methanol,0,published
+2024,Québec,all vehicles,,all uses,N,natural gas,1069,published
+2024,Québec,all vehicles,,all uses,P,propane,8344,published
+2024,Québec,all vehicles,,all uses,,ethanol,0,published
+2024,Québec,all vehicles,,all uses,,other,364,published
+2024,Québec,all vehicles,,all uses,,not propelled,53,published
+2024,Québec,all vehicles,,all uses,,not stated,112,published
+2024,Québec,all vehicles,,all uses,all,all fuels,7189595,published
+2024,Québec,all vehicles,,personal (promenade),E,gasoline,4832304,published
+2024,Québec,all vehicles,,personal (promenade),D,diesel,77966,published
+2024,Québec,all vehicles,,personal (promenade),H,hybrid,118551,published
+2024,Québec,all vehicles,,personal (promenade),W,plug-in hybrid,97464,published
+2024,Québec,all vehicles,,personal (promenade),L,electric,231635,published
+2024,Québec,all vehicles,,personal (promenade),C,hydrogen,51,published
+2024,Québec,all vehicles,,personal (promenade),M,methanol,0,published
+2024,Québec,all vehicles,,personal (promenade),N,natural gas,437,published
+2024,Québec,all vehicles,,personal (promenade),P,propane,1119,published
+2024,Québec,all vehicles,,personal (promenade),,ethanol,0,published
+2024,Québec,all vehicles,,personal (promenade),,other,188,published
+2024,Québec,all vehicles,,personal (promenade),,not propelled,7,published
+2024,Québec,all vehicles,,personal (promenade),,not stated,6,published
+2024,Québec,all vehicles,,personal (promenade),all,all fuels,5359728,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",E,gasoline,472689,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",D,diesel,259684,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",H,hybrid,26833,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",W,plug-in hybrid,12470,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",L,electric,33451,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",C,hydrogen,7,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",N,natural gas,590,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",P,propane,5372,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",,other,44,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",,not propelled,11,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",,not stated,11,published
+2024,Québec,all vehicles,,"institutional, professional or commercial",all,all fuels,811162,published
+2024,Québec,all vehicles,,restricted circulation,E,gasoline,5364,published
+2024,Québec,all vehicles,,restricted circulation,D,diesel,70,published
+2024,Québec,all vehicles,,restricted circulation,H,hybrid,0,published
+2024,Québec,all vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,all vehicles,,restricted circulation,L,electric,104,published
+2024,Québec,all vehicles,,restricted circulation,C,hydrogen,0,published
+2024,Québec,all vehicles,,restricted circulation,M,methanol,0,published
+2024,Québec,all vehicles,,restricted circulation,N,natural gas,0,published
+2024,Québec,all vehicles,,restricted circulation,P,propane,3,published
+2024,Québec,all vehicles,,restricted circulation,,ethanol,0,published
+2024,Québec,all vehicles,,restricted circulation,,other,1,published
+2024,Québec,all vehicles,,restricted circulation,,not propelled,0,published
+2024,Québec,all vehicles,,restricted circulation,,not stated,0,published
+2024,Québec,all vehicles,,restricted circulation,all,all fuels,5542,published
+2024,Québec,all vehicles,,off the road network,E,gasoline,742876,published
+2024,Québec,all vehicles,,off the road network,D,diesel,266768,published
+2024,Québec,all vehicles,,off the road network,H,hybrid,18,published
+2024,Québec,all vehicles,,off the road network,W,plug-in hybrid,9,published
+2024,Québec,all vehicles,,off the road network,L,electric,1338,published
+2024,Québec,all vehicles,,off the road network,C,hydrogen,1,published
+2024,Québec,all vehicles,,off the road network,M,methanol,0,published
+2024,Québec,all vehicles,,off the road network,N,natural gas,42,published
+2024,Québec,all vehicles,,off the road network,P,propane,1850,published
+2024,Québec,all vehicles,,off the road network,,ethanol,0,published
+2024,Québec,all vehicles,,off the road network,,other,131,published
+2024,Québec,all vehicles,,off the road network,,not propelled,35,published
+2024,Québec,all vehicles,,off the road network,,not stated,95,published
+2024,Québec,all vehicles,,off the road network,all,all fuels,1013163,published
+2024,Québec,automobiles and light trucks,AU,all uses,E,gasoline,5003940,published
+2024,Québec,automobiles and light trucks,AU,all uses,D,diesel,106212,published
+2024,Québec,automobiles and light trucks,AU,all uses,H,hybrid,144306,published
+2024,Québec,automobiles and light trucks,AU,all uses,W,plug-in hybrid,109919,published
+2024,Québec,automobiles and light trucks,AU,all uses,L,electric,260163,published
+2024,Québec,automobiles and light trucks,AU,all uses,C,hydrogen,58,published
+2024,Québec,automobiles and light trucks,AU,all uses,M,methanol,0,published
+2024,Québec,automobiles and light trucks,AU,all uses,N,natural gas,494,published
+2024,Québec,automobiles and light trucks,AU,all uses,P,propane,3787,published
+2024,Québec,automobiles and light trucks,AU,all uses,,ethanol,0,published
+2024,Québec,automobiles and light trucks,AU,all uses,,other,170,published
+2024,Québec,automobiles and light trucks,AU,all uses,,not propelled,11,published
+2024,Québec,automobiles and light trucks,AU,all uses,,not stated,5,published
+2024,Québec,automobiles and light trucks,AU,all uses,all,all fuels,5629065,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),E,gasoline,4563219,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),D,diesel,74344,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),H,hybrid,118546,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),W,plug-in hybrid,97454,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),L,electric,230289,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),C,hydrogen,51,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),M,methanol,0,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),N,natural gas,433,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),P,propane,1097,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),,ethanol,0,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),,other,160,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),,not propelled,6,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),,not stated,4,published
+2024,Québec,automobiles and light trucks,AU,personal (promenade),all,all fuels,5085603,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",E,gasoline,434554,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",D,diesel,31642,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",H,hybrid,25757,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",W,plug-in hybrid,12463,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",L,electric,29768,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",C,hydrogen,7,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",N,natural gas,60,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",P,propane,2683,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,other,9,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,not propelled,0,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,not stated,1,published
+2024,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",all,all fuels,536944,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,E,gasoline,1729,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,D,diesel,37,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,H,hybrid,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,L,electric,99,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,C,hydrogen,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,M,methanol,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,N,natural gas,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,P,propane,3,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,,ethanol,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,,other,1,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,,not propelled,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,,not stated,0,published
+2024,Québec,automobiles and light trucks,AU,restricted circulation,all,all fuels,1869,published
+2024,Québec,automobiles and light trucks,AU,off the road network,E,gasoline,4438,published
+2024,Québec,automobiles and light trucks,AU,off the road network,D,diesel,189,published
+2024,Québec,automobiles and light trucks,AU,off the road network,H,hybrid,3,published
+2024,Québec,automobiles and light trucks,AU,off the road network,W,plug-in hybrid,2,published
+2024,Québec,automobiles and light trucks,AU,off the road network,L,electric,7,published
+2024,Québec,automobiles and light trucks,AU,off the road network,C,hydrogen,0,published
+2024,Québec,automobiles and light trucks,AU,off the road network,M,methanol,0,published
+2024,Québec,automobiles and light trucks,AU,off the road network,N,natural gas,1,published
+2024,Québec,automobiles and light trucks,AU,off the road network,P,propane,4,published
+2024,Québec,automobiles and light trucks,AU,off the road network,,ethanol,0,published
+2024,Québec,automobiles and light trucks,AU,off the road network,,other,0,published
+2024,Québec,automobiles and light trucks,AU,off the road network,,not propelled,5,published
+2024,Québec,automobiles and light trucks,AU,off the road network,,not stated,0,published
+2024,Québec,automobiles and light trucks,AU,off the road network,all,all fuels,4649,published
+2024,Québec,motorcycles,MC,all uses,E,gasoline,230087,published
+2024,Québec,motorcycles,MC,all uses,D,diesel,2,published
+2024,Québec,motorcycles,MC,all uses,H,hybrid,2,published
+2024,Québec,motorcycles,MC,all uses,W,plug-in hybrid,5,published
+2024,Québec,motorcycles,MC,all uses,L,electric,294,published
+2024,Québec,motorcycles,MC,all uses,C,hydrogen,0,published
+2024,Québec,motorcycles,MC,all uses,M,methanol,0,published
+2024,Québec,motorcycles,MC,all uses,N,natural gas,1,published
+2024,Québec,motorcycles,MC,all uses,P,propane,0,published
+2024,Québec,motorcycles,MC,all uses,,ethanol,0,published
+2024,Québec,motorcycles,MC,all uses,,other,19,published
+2024,Québec,motorcycles,MC,all uses,,not propelled,1,published
+2024,Québec,motorcycles,MC,all uses,,not stated,2,published
+2024,Québec,motorcycles,MC,all uses,all,all fuels,230413,published
+2024,Québec,motorcycles,MC,personal (promenade),E,gasoline,224469,published
+2024,Québec,motorcycles,MC,personal (promenade),D,diesel,2,published
+2024,Québec,motorcycles,MC,personal (promenade),H,hybrid,2,published
+2024,Québec,motorcycles,MC,personal (promenade),W,plug-in hybrid,4,published
+2024,Québec,motorcycles,MC,personal (promenade),L,electric,248,published
+2024,Québec,motorcycles,MC,personal (promenade),C,hydrogen,0,published
+2024,Québec,motorcycles,MC,personal (promenade),M,methanol,0,published
+2024,Québec,motorcycles,MC,personal (promenade),N,natural gas,1,published
+2024,Québec,motorcycles,MC,personal (promenade),P,propane,0,published
+2024,Québec,motorcycles,MC,personal (promenade),,ethanol,0,published
+2024,Québec,motorcycles,MC,personal (promenade),,other,19,published
+2024,Québec,motorcycles,MC,personal (promenade),,not propelled,1,published
+2024,Québec,motorcycles,MC,personal (promenade),,not stated,2,published
+2024,Québec,motorcycles,MC,personal (promenade),all,all fuels,224748,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",E,gasoline,2705,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",D,diesel,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",H,hybrid,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",L,electric,46,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",N,natural gas,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",P,propane,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",,other,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",,not propelled,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,motorcycles,MC,"institutional, professional or commercial",all,all fuels,2752,published
+2024,Québec,motorcycles,MC,restricted circulation,E,gasoline,2913,published
+2024,Québec,motorcycles,MC,restricted circulation,D,diesel,0,published
+2024,Québec,motorcycles,MC,restricted circulation,H,hybrid,0,published
+2024,Québec,motorcycles,MC,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,motorcycles,MC,restricted circulation,L,electric,0,published
+2024,Québec,motorcycles,MC,restricted circulation,C,hydrogen,0,published
+2024,Québec,motorcycles,MC,restricted circulation,M,methanol,0,published
+2024,Québec,motorcycles,MC,restricted circulation,N,natural gas,0,published
+2024,Québec,motorcycles,MC,restricted circulation,P,propane,0,published
+2024,Québec,motorcycles,MC,restricted circulation,,ethanol,0,published
+2024,Québec,motorcycles,MC,restricted circulation,,other,0,published
+2024,Québec,motorcycles,MC,restricted circulation,,not propelled,0,published
+2024,Québec,motorcycles,MC,restricted circulation,,not stated,0,published
+2024,Québec,motorcycles,MC,restricted circulation,all,all fuels,2913,published
+2024,Québec,mopeds,CY,all uses,E,gasoline,36467,published
+2024,Québec,mopeds,CY,all uses,D,diesel,5,published
+2024,Québec,mopeds,CY,all uses,H,hybrid,4,published
+2024,Québec,mopeds,CY,all uses,W,plug-in hybrid,5,published
+2024,Québec,mopeds,CY,all uses,L,electric,1140,published
+2024,Québec,mopeds,CY,all uses,C,hydrogen,0,published
+2024,Québec,mopeds,CY,all uses,M,methanol,0,published
+2024,Québec,mopeds,CY,all uses,N,natural gas,2,published
+2024,Québec,mopeds,CY,all uses,P,propane,0,published
+2024,Québec,mopeds,CY,all uses,,ethanol,0,published
+2024,Québec,mopeds,CY,all uses,,other,9,published
+2024,Québec,mopeds,CY,all uses,,not propelled,0,published
+2024,Québec,mopeds,CY,all uses,,not stated,0,published
+2024,Québec,mopeds,CY,all uses,all,all fuels,37632,published
+2024,Québec,mopeds,CY,personal (promenade),E,gasoline,35513,published
+2024,Québec,mopeds,CY,personal (promenade),D,diesel,5,published
+2024,Québec,mopeds,CY,personal (promenade),H,hybrid,3,published
+2024,Québec,mopeds,CY,personal (promenade),W,plug-in hybrid,5,published
+2024,Québec,mopeds,CY,personal (promenade),L,electric,1097,published
+2024,Québec,mopeds,CY,personal (promenade),C,hydrogen,0,published
+2024,Québec,mopeds,CY,personal (promenade),M,methanol,0,published
+2024,Québec,mopeds,CY,personal (promenade),N,natural gas,2,published
+2024,Québec,mopeds,CY,personal (promenade),P,propane,0,published
+2024,Québec,mopeds,CY,personal (promenade),,ethanol,0,published
+2024,Québec,mopeds,CY,personal (promenade),,other,9,published
+2024,Québec,mopeds,CY,personal (promenade),,not propelled,0,published
+2024,Québec,mopeds,CY,personal (promenade),,not stated,0,published
+2024,Québec,mopeds,CY,personal (promenade),all,all fuels,36634,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",E,gasoline,408,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",D,diesel,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",H,hybrid,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",L,electric,34,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",N,natural gas,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",P,propane,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",,other,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",,not propelled,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,mopeds,CY,"institutional, professional or commercial",all,all fuels,442,published
+2024,Québec,mopeds,CY,restricted circulation,E,gasoline,437,published
+2024,Québec,mopeds,CY,restricted circulation,D,diesel,0,published
+2024,Québec,mopeds,CY,restricted circulation,H,hybrid,0,published
+2024,Québec,mopeds,CY,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,mopeds,CY,restricted circulation,L,electric,5,published
+2024,Québec,mopeds,CY,restricted circulation,C,hydrogen,0,published
+2024,Québec,mopeds,CY,restricted circulation,M,methanol,0,published
+2024,Québec,mopeds,CY,restricted circulation,N,natural gas,0,published
+2024,Québec,mopeds,CY,restricted circulation,P,propane,0,published
+2024,Québec,mopeds,CY,restricted circulation,,ethanol,0,published
+2024,Québec,mopeds,CY,restricted circulation,,other,0,published
+2024,Québec,mopeds,CY,restricted circulation,,not propelled,0,published
+2024,Québec,mopeds,CY,restricted circulation,,not stated,0,published
+2024,Québec,mopeds,CY,restricted circulation,all,all fuels,442,published
+2024,Québec,mopeds,CY,off the road network,E,gasoline,109,published
+2024,Québec,mopeds,CY,off the road network,D,diesel,0,published
+2024,Québec,mopeds,CY,off the road network,H,hybrid,1,published
+2024,Québec,mopeds,CY,off the road network,W,plug-in hybrid,0,published
+2024,Québec,mopeds,CY,off the road network,L,electric,4,published
+2024,Québec,mopeds,CY,off the road network,C,hydrogen,0,published
+2024,Québec,mopeds,CY,off the road network,M,methanol,0,published
+2024,Québec,mopeds,CY,off the road network,N,natural gas,0,published
+2024,Québec,mopeds,CY,off the road network,P,propane,0,published
+2024,Québec,mopeds,CY,off the road network,,ethanol,0,published
+2024,Québec,mopeds,CY,off the road network,,other,0,published
+2024,Québec,mopeds,CY,off the road network,,not propelled,0,published
+2024,Québec,mopeds,CY,off the road network,,not stated,0,published
+2024,Québec,mopeds,CY,off the road network,all,all fuels,114,published
+2024,Québec,motorhomes,HM,all uses,E,gasoline,9704,published
+2024,Québec,motorhomes,HM,all uses,D,diesel,4011,published
+2024,Québec,motorhomes,HM,all uses,H,hybrid,0,published
+2024,Québec,motorhomes,HM,all uses,W,plug-in hybrid,1,published
+2024,Québec,motorhomes,HM,all uses,L,electric,2,published
+2024,Québec,motorhomes,HM,all uses,C,hydrogen,0,published
+2024,Québec,motorhomes,HM,all uses,M,methanol,0,published
+2024,Québec,motorhomes,HM,all uses,N,natural gas,1,published
+2024,Québec,motorhomes,HM,all uses,P,propane,25,published
+2024,Québec,motorhomes,HM,all uses,,ethanol,0,published
+2024,Québec,motorhomes,HM,all uses,,other,0,published
+2024,Québec,motorhomes,HM,all uses,,not propelled,1,published
+2024,Québec,motorhomes,HM,all uses,,not stated,0,published
+2024,Québec,motorhomes,HM,all uses,all,all fuels,13745,published
+2024,Québec,motorhomes,HM,personal (promenade),E,gasoline,9103,published
+2024,Québec,motorhomes,HM,personal (promenade),D,diesel,3615,published
+2024,Québec,motorhomes,HM,personal (promenade),H,hybrid,0,published
+2024,Québec,motorhomes,HM,personal (promenade),W,plug-in hybrid,1,published
+2024,Québec,motorhomes,HM,personal (promenade),L,electric,1,published
+2024,Québec,motorhomes,HM,personal (promenade),C,hydrogen,0,published
+2024,Québec,motorhomes,HM,personal (promenade),M,methanol,0,published
+2024,Québec,motorhomes,HM,personal (promenade),N,natural gas,1,published
+2024,Québec,motorhomes,HM,personal (promenade),P,propane,22,published
+2024,Québec,motorhomes,HM,personal (promenade),,ethanol,0,published
+2024,Québec,motorhomes,HM,personal (promenade),,other,0,published
+2024,Québec,motorhomes,HM,personal (promenade),,not propelled,0,published
+2024,Québec,motorhomes,HM,personal (promenade),,not stated,0,published
+2024,Québec,motorhomes,HM,personal (promenade),all,all fuels,12743,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",E,gasoline,601,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",D,diesel,396,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",H,hybrid,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",L,electric,1,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",N,natural gas,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",P,propane,3,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",,other,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",,not propelled,1,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,motorhomes,HM,"institutional, professional or commercial",all,all fuels,1002,published
+2024,Québec,buses,,all uses,E,gasoline,2424,published
+2024,Québec,buses,,all uses,D,diesel,5453,published
+2024,Québec,buses,,all uses,H,hybrid,1060,published
+2024,Québec,buses,,all uses,W,plug-in hybrid,0,published
+2024,Québec,buses,,all uses,L,electric,103,published
+2024,Québec,buses,,all uses,C,hydrogen,0,published
+2024,Québec,buses,,all uses,M,methanol,0,published
+2024,Québec,buses,,all uses,N,natural gas,5,published
+2024,Québec,buses,,all uses,P,propane,273,published
+2024,Québec,buses,,all uses,,ethanol,0,published
+2024,Québec,buses,,all uses,,other,1,published
+2024,Québec,buses,,all uses,,not propelled,0,published
+2024,Québec,buses,,all uses,,not stated,0,published
+2024,Québec,buses,,all uses,all,all fuels,9319,published
+2024,Québec,buses,,"institutional, professional or commercial",E,gasoline,2381,published
+2024,Québec,buses,,"institutional, professional or commercial",D,diesel,5328,published
+2024,Québec,buses,,"institutional, professional or commercial",H,hybrid,1060,published
+2024,Québec,buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2024,Québec,buses,,"institutional, professional or commercial",L,electric,103,published
+2024,Québec,buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,buses,,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,buses,,"institutional, professional or commercial",N,natural gas,5,published
+2024,Québec,buses,,"institutional, professional or commercial",P,propane,271,published
+2024,Québec,buses,,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,buses,,"institutional, professional or commercial",,other,1,published
+2024,Québec,buses,,"institutional, professional or commercial",,not propelled,0,published
+2024,Québec,buses,,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,buses,,"institutional, professional or commercial",all,all fuels,9149,published
+2024,Québec,buses,,off the road network,E,gasoline,43,published
+2024,Québec,buses,,off the road network,D,diesel,125,published
+2024,Québec,buses,,off the road network,H,hybrid,0,published
+2024,Québec,buses,,off the road network,W,plug-in hybrid,0,published
+2024,Québec,buses,,off the road network,L,electric,0,published
+2024,Québec,buses,,off the road network,C,hydrogen,0,published
+2024,Québec,buses,,off the road network,M,methanol,0,published
+2024,Québec,buses,,off the road network,N,natural gas,0,published
+2024,Québec,buses,,off the road network,P,propane,2,published
+2024,Québec,buses,,off the road network,,ethanol,0,published
+2024,Québec,buses,,off the road network,,other,0,published
+2024,Québec,buses,,off the road network,,not propelled,0,published
+2024,Québec,buses,,off the road network,,not stated,0,published
+2024,Québec,buses,,off the road network,all,all fuels,170,published
+2024,Québec,school buses,,all uses,E,gasoline,1636,published
+2024,Québec,school buses,,all uses,D,diesel,7196,published
+2024,Québec,school buses,,all uses,H,hybrid,0,published
+2024,Québec,school buses,,all uses,W,plug-in hybrid,2,published
+2024,Québec,school buses,,all uses,L,electric,1640,published
+2024,Québec,school buses,,all uses,C,hydrogen,0,published
+2024,Québec,school buses,,all uses,M,methanol,0,published
+2024,Québec,school buses,,all uses,N,natural gas,0,published
+2024,Québec,school buses,,all uses,P,propane,937,published
+2024,Québec,school buses,,all uses,,ethanol,0,published
+2024,Québec,school buses,,all uses,,other,0,published
+2024,Québec,school buses,,all uses,,not propelled,0,published
+2024,Québec,school buses,,all uses,,not stated,0,published
+2024,Québec,school buses,,all uses,all,all fuels,11411,published
+2024,Québec,school buses,,"institutional, professional or commercial",E,gasoline,1636,published
+2024,Québec,school buses,,"institutional, professional or commercial",D,diesel,7196,published
+2024,Québec,school buses,,"institutional, professional or commercial",H,hybrid,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",W,plug-in hybrid,2,published
+2024,Québec,school buses,,"institutional, professional or commercial",L,electric,1640,published
+2024,Québec,school buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",N,natural gas,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",P,propane,937,published
+2024,Québec,school buses,,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",,other,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",,not propelled,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,school buses,,"institutional, professional or commercial",all,all fuels,11411,published
+2024,Québec,trucks and road tractors,,all uses,E,gasoline,26977,published
+2024,Québec,trucks and road tractors,,all uses,D,diesel,155609,published
+2024,Québec,trucks and road tractors,,all uses,H,hybrid,17,published
+2024,Québec,trucks and road tractors,,all uses,W,plug-in hybrid,1,published
+2024,Québec,trucks and road tractors,,all uses,L,electric,1740,published
+2024,Québec,trucks and road tractors,,all uses,C,hydrogen,0,published
+2024,Québec,trucks and road tractors,,all uses,M,methanol,0,published
+2024,Québec,trucks and road tractors,,all uses,N,natural gas,519,published
+2024,Québec,trucks and road tractors,,all uses,P,propane,957,published
+2024,Québec,trucks and road tractors,,all uses,,ethanol,0,published
+2024,Québec,trucks and road tractors,,all uses,,other,24,published
+2024,Québec,trucks and road tractors,,all uses,,not propelled,4,published
+2024,Québec,trucks and road tractors,,all uses,,not stated,0,published
+2024,Québec,trucks and road tractors,,all uses,all,all fuels,185848,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",E,gasoline,26319,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",D,diesel,151331,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",H,hybrid,16,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",L,electric,1728,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",N,natural gas,518,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",P,propane,955,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",,other,23,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",,not propelled,4,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,trucks and road tractors,,"institutional, professional or commercial",all,all fuels,180895,published
+2024,Québec,trucks and road tractors,,restricted circulation,E,gasoline,38,published
+2024,Québec,trucks and road tractors,,restricted circulation,D,diesel,13,published
+2024,Québec,trucks and road tractors,,restricted circulation,H,hybrid,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,L,electric,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,C,hydrogen,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,M,methanol,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,N,natural gas,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,P,propane,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,,ethanol,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,,other,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,,not propelled,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,,not stated,0,published
+2024,Québec,trucks and road tractors,,restricted circulation,all,all fuels,51,published
+2024,Québec,trucks and road tractors,,off the road network,E,gasoline,620,published
+2024,Québec,trucks and road tractors,,off the road network,D,diesel,4265,published
+2024,Québec,trucks and road tractors,,off the road network,H,hybrid,1,published
+2024,Québec,trucks and road tractors,,off the road network,W,plug-in hybrid,0,published
+2024,Québec,trucks and road tractors,,off the road network,L,electric,12,published
+2024,Québec,trucks and road tractors,,off the road network,C,hydrogen,0,published
+2024,Québec,trucks and road tractors,,off the road network,M,methanol,0,published
+2024,Québec,trucks and road tractors,,off the road network,N,natural gas,1,published
+2024,Québec,trucks and road tractors,,off the road network,P,propane,2,published
+2024,Québec,trucks and road tractors,,off the road network,,ethanol,0,published
+2024,Québec,trucks and road tractors,,off the road network,,other,1,published
+2024,Québec,trucks and road tractors,,off the road network,,not propelled,0,published
+2024,Québec,trucks and road tractors,,off the road network,,not stated,0,published
+2024,Québec,trucks and road tractors,,off the road network,all,all fuels,4902,published
+2024,Québec,tool vehicles,,all uses,E,gasoline,37931,published
+2024,Québec,tool vehicles,,all uses,D,diesel,320324,published
+2024,Québec,tool vehicles,,all uses,H,hybrid,6,published
+2024,Québec,tool vehicles,,all uses,W,plug-in hybrid,4,published
+2024,Québec,tool vehicles,,all uses,L,electric,617,published
+2024,Québec,tool vehicles,,all uses,C,hydrogen,1,published
+2024,Québec,tool vehicles,,all uses,M,methanol,0,published
+2024,Québec,tool vehicles,,all uses,N,natural gas,33,published
+2024,Québec,tool vehicles,,all uses,P,propane,2221,published
+2024,Québec,tool vehicles,,all uses,,ethanol,0,published
+2024,Québec,tool vehicles,,all uses,,other,100,published
+2024,Québec,tool vehicles,,all uses,,not propelled,31,published
+2024,Québec,tool vehicles,,all uses,,not stated,90,published
+2024,Québec,tool vehicles,,all uses,all,all fuels,361358,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",E,gasoline,3027,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",D,diesel,61714,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",W,plug-in hybrid,2,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",L,electric,126,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",N,natural gas,6,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",P,propane,397,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",,other,11,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",,not propelled,6,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",,not stated,10,published
+2024,Québec,tool vehicles,,"institutional, professional or commercial",all,all fuels,65299,published
+2024,Québec,tool vehicles,,off the road network,E,gasoline,34904,published
+2024,Québec,tool vehicles,,off the road network,D,diesel,258610,published
+2024,Québec,tool vehicles,,off the road network,H,hybrid,6,published
+2024,Québec,tool vehicles,,off the road network,W,plug-in hybrid,2,published
+2024,Québec,tool vehicles,,off the road network,L,electric,491,published
+2024,Québec,tool vehicles,,off the road network,C,hydrogen,1,published
+2024,Québec,tool vehicles,,off the road network,M,methanol,0,published
+2024,Québec,tool vehicles,,off the road network,N,natural gas,27,published
+2024,Québec,tool vehicles,,off the road network,P,propane,1824,published
+2024,Québec,tool vehicles,,off the road network,,ethanol,0,published
+2024,Québec,tool vehicles,,off the road network,,other,89,published
+2024,Québec,tool vehicles,,off the road network,,not propelled,25,published
+2024,Québec,tool vehicles,,off the road network,,not stated,80,published
+2024,Québec,tool vehicles,,off the road network,all,all fuels,296059,published
+2024,Québec,snowmobiles,MN,all uses,E,gasoline,230875,published
+2024,Québec,snowmobiles,MN,all uses,D,diesel,127,published
+2024,Québec,snowmobiles,MN,all uses,H,hybrid,0,published
+2024,Québec,snowmobiles,MN,all uses,W,plug-in hybrid,1,published
+2024,Québec,snowmobiles,MN,all uses,L,electric,116,published
+2024,Québec,snowmobiles,MN,all uses,C,hydrogen,0,published
+2024,Québec,snowmobiles,MN,all uses,M,methanol,0,published
+2024,Québec,snowmobiles,MN,all uses,N,natural gas,7,published
+2024,Québec,snowmobiles,MN,all uses,P,propane,1,published
+2024,Québec,snowmobiles,MN,all uses,,ethanol,0,published
+2024,Québec,snowmobiles,MN,all uses,,other,2,published
+2024,Québec,snowmobiles,MN,all uses,,not propelled,1,published
+2024,Québec,snowmobiles,MN,all uses,,not stated,4,published
+2024,Québec,snowmobiles,MN,all uses,all,all fuels,231134,published
+2024,Québec,snowmobiles,MN,restricted circulation,E,gasoline,223,published
+2024,Québec,snowmobiles,MN,restricted circulation,D,diesel,9,published
+2024,Québec,snowmobiles,MN,restricted circulation,H,hybrid,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,L,electric,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,C,hydrogen,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,M,methanol,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,N,natural gas,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,P,propane,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,,ethanol,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,,other,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,,not propelled,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,,not stated,0,published
+2024,Québec,snowmobiles,MN,restricted circulation,all,all fuels,232,published
+2024,Québec,snowmobiles,MN,off the road network,E,gasoline,230652,published
+2024,Québec,snowmobiles,MN,off the road network,D,diesel,118,published
+2024,Québec,snowmobiles,MN,off the road network,H,hybrid,0,published
+2024,Québec,snowmobiles,MN,off the road network,W,plug-in hybrid,1,published
+2024,Québec,snowmobiles,MN,off the road network,L,electric,116,published
+2024,Québec,snowmobiles,MN,off the road network,C,hydrogen,0,published
+2024,Québec,snowmobiles,MN,off the road network,M,methanol,0,published
+2024,Québec,snowmobiles,MN,off the road network,N,natural gas,7,published
+2024,Québec,snowmobiles,MN,off the road network,P,propane,1,published
+2024,Québec,snowmobiles,MN,off the road network,,ethanol,0,published
+2024,Québec,snowmobiles,MN,off the road network,,other,2,published
+2024,Québec,snowmobiles,MN,off the road network,,not propelled,1,published
+2024,Québec,snowmobiles,MN,off the road network,,not stated,4,published
+2024,Québec,snowmobiles,MN,off the road network,all,all fuels,230902,published
+2024,Québec,all-terrain vehicles,VT,all uses,E,gasoline,457752,published
+2024,Québec,all-terrain vehicles,VT,all uses,D,diesel,587,published
+2024,Québec,all-terrain vehicles,VT,all uses,H,hybrid,1,published
+2024,Québec,all-terrain vehicles,VT,all uses,W,plug-in hybrid,4,published
+2024,Québec,all-terrain vehicles,VT,all uses,L,electric,478,published
+2024,Québec,all-terrain vehicles,VT,all uses,C,hydrogen,0,published
+2024,Québec,all-terrain vehicles,VT,all uses,M,methanol,0,published
+2024,Québec,all-terrain vehicles,VT,all uses,N,natural gas,5,published
+2024,Québec,all-terrain vehicles,VT,all uses,P,propane,0,published
+2024,Québec,all-terrain vehicles,VT,all uses,,ethanol,0,published
+2024,Québec,all-terrain vehicles,VT,all uses,,other,32,published
+2024,Québec,all-terrain vehicles,VT,all uses,,not propelled,2,published
+2024,Québec,all-terrain vehicles,VT,all uses,,not stated,5,published
+2024,Québec,all-terrain vehicles,VT,all uses,all,all fuels,458866,published
+2024,Québec,all-terrain vehicles,VT,off the road network,E,gasoline,457752,published
+2024,Québec,all-terrain vehicles,VT,off the road network,D,diesel,587,published
+2024,Québec,all-terrain vehicles,VT,off the road network,H,hybrid,1,published
+2024,Québec,all-terrain vehicles,VT,off the road network,W,plug-in hybrid,4,published
+2024,Québec,all-terrain vehicles,VT,off the road network,L,electric,478,published
+2024,Québec,all-terrain vehicles,VT,off the road network,C,hydrogen,0,published
+2024,Québec,all-terrain vehicles,VT,off the road network,M,methanol,0,published
+2024,Québec,all-terrain vehicles,VT,off the road network,N,natural gas,5,published
+2024,Québec,all-terrain vehicles,VT,off the road network,P,propane,0,published
+2024,Québec,all-terrain vehicles,VT,off the road network,,ethanol,0,published
+2024,Québec,all-terrain vehicles,VT,off the road network,,other,32,published
+2024,Québec,all-terrain vehicles,VT,off the road network,,not propelled,2,published
+2024,Québec,all-terrain vehicles,VT,off the road network,,not stated,5,published
+2024,Québec,all-terrain vehicles,VT,off the road network,all,all fuels,458866,published
+2024,Québec,other vehicles,,all uses,E,gasoline,15440,published
+2024,Québec,other vehicles,,all uses,D,diesel,4962,published
+2024,Québec,other vehicles,,all uses,H,hybrid,6,published
+2024,Québec,other vehicles,,all uses,W,plug-in hybrid,1,published
+2024,Québec,other vehicles,,all uses,L,electric,235,published
+2024,Québec,other vehicles,,all uses,C,hydrogen,0,published
+2024,Québec,other vehicles,,all uses,M,methanol,0,published
+2024,Québec,other vehicles,,all uses,N,natural gas,2,published
+2024,Québec,other vehicles,,all uses,P,propane,143,published
+2024,Québec,other vehicles,,all uses,,ethanol,0,published
+2024,Québec,other vehicles,,all uses,,other,7,published
+2024,Québec,other vehicles,,all uses,,not propelled,2,published
+2024,Québec,other vehicles,,all uses,,not stated,6,published
+2024,Québec,other vehicles,,all uses,all,all fuels,20804,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",E,gasoline,1058,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",D,diesel,2077,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",L,electric,5,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",N,natural gas,1,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",P,propane,126,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",,other,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",,not propelled,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",,not stated,0,published
+2024,Québec,other vehicles,,"institutional, professional or commercial",all,all fuels,3268,published
+2024,Québec,other vehicles,,restricted circulation,E,gasoline,24,published
+2024,Québec,other vehicles,,restricted circulation,D,diesel,11,published
+2024,Québec,other vehicles,,restricted circulation,H,hybrid,0,published
+2024,Québec,other vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2024,Québec,other vehicles,,restricted circulation,L,electric,0,published
+2024,Québec,other vehicles,,restricted circulation,C,hydrogen,0,published
+2024,Québec,other vehicles,,restricted circulation,M,methanol,0,published
+2024,Québec,other vehicles,,restricted circulation,N,natural gas,0,published
+2024,Québec,other vehicles,,restricted circulation,P,propane,0,published
+2024,Québec,other vehicles,,restricted circulation,,ethanol,0,published
+2024,Québec,other vehicles,,restricted circulation,,other,0,published
+2024,Québec,other vehicles,,restricted circulation,,not propelled,0,published
+2024,Québec,other vehicles,,restricted circulation,,not stated,0,published
+2024,Québec,other vehicles,,restricted circulation,all,all fuels,35,published
+2024,Québec,other vehicles,,off the road network,E,gasoline,14358,published
+2024,Québec,other vehicles,,off the road network,D,diesel,2874,published
+2024,Québec,other vehicles,,off the road network,H,hybrid,6,published
+2024,Québec,other vehicles,,off the road network,W,plug-in hybrid,0,published
+2024,Québec,other vehicles,,off the road network,L,electric,230,published
+2024,Québec,other vehicles,,off the road network,C,hydrogen,0,published
+2024,Québec,other vehicles,,off the road network,M,methanol,0,published
+2024,Québec,other vehicles,,off the road network,N,natural gas,1,published
+2024,Québec,other vehicles,,off the road network,P,propane,17,published
+2024,Québec,other vehicles,,off the road network,,ethanol,0,published
+2024,Québec,other vehicles,,off the road network,,other,7,published
+2024,Québec,other vehicles,,off the road network,,not propelled,2,published
+2024,Québec,other vehicles,,off the road network,,not stated,6,published
+2024,Québec,other vehicles,,off the road network,all,all fuels,17501,published
+2025,Québec,all vehicles,,all uses,E,gasoline,6020799,published
+2025,Québec,all vehicles,,all uses,D,diesel,615569,published
+2025,Québec,all vehicles,,all uses,H,hybrid,193292,published
+2025,Québec,all vehicles,,all uses,W,plug-in hybrid,129814,published
+2025,Québec,all vehicles,,all uses,L,electric,310974,published
+2025,Québec,all vehicles,,all uses,C,hydrogen,6,published
+2025,Québec,all vehicles,,all uses,M,methanol,0,published
+2025,Québec,all vehicles,,all uses,N,natural gas,1095,published
+2025,Québec,all vehicles,,all uses,P,propane,8489,published
+2025,Québec,all vehicles,,all uses,,ethanol,0,published
+2025,Québec,all vehicles,,all uses,,other,301,published
+2025,Québec,all vehicles,,all uses,,not propelled,63,published
+2025,Québec,all vehicles,,all uses,,not stated,2,published
+2025,Québec,all vehicles,,all uses,all,all fuels,7280404,published
+2025,Québec,all vehicles,,personal (promenade),E,gasoline,4805050,published
+2025,Québec,all vehicles,,personal (promenade),D,diesel,79430,published
+2025,Québec,all vehicles,,personal (promenade),H,hybrid,159148,published
+2025,Québec,all vehicles,,personal (promenade),W,plug-in hybrid,114822,published
+2025,Québec,all vehicles,,personal (promenade),L,electric,269234,published
+2025,Québec,all vehicles,,personal (promenade),C,hydrogen,2,published
+2025,Québec,all vehicles,,personal (promenade),M,methanol,0,published
+2025,Québec,all vehicles,,personal (promenade),N,natural gas,403,published
+2025,Québec,all vehicles,,personal (promenade),P,propane,1183,published
+2025,Québec,all vehicles,,personal (promenade),,ethanol,0,published
+2025,Québec,all vehicles,,personal (promenade),,other,152,published
+2025,Québec,all vehicles,,personal (promenade),,not propelled,11,published
+2025,Québec,all vehicles,,personal (promenade),,not stated,1,published
+2025,Québec,all vehicles,,personal (promenade),all,all fuels,5429436,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",E,gasoline,463810,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",D,diesel,263267,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",H,hybrid,34125,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",W,plug-in hybrid,14978,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",L,electric,40098,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",C,hydrogen,4,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",N,natural gas,647,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",P,propane,5494,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",,other,36,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",,not propelled,15,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",,not stated,1,published
+2025,Québec,all vehicles,,"institutional, professional or commercial",all,all fuels,822475,published
+2025,Québec,all vehicles,,restricted circulation,E,gasoline,5468,published
+2025,Québec,all vehicles,,restricted circulation,D,diesel,71,published
+2025,Québec,all vehicles,,restricted circulation,H,hybrid,0,published
+2025,Québec,all vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,all vehicles,,restricted circulation,L,electric,111,published
+2025,Québec,all vehicles,,restricted circulation,C,hydrogen,0,published
+2025,Québec,all vehicles,,restricted circulation,M,methanol,0,published
+2025,Québec,all vehicles,,restricted circulation,N,natural gas,0,published
+2025,Québec,all vehicles,,restricted circulation,P,propane,3,published
+2025,Québec,all vehicles,,restricted circulation,,ethanol,0,published
+2025,Québec,all vehicles,,restricted circulation,,other,1,published
+2025,Québec,all vehicles,,restricted circulation,,not propelled,1,published
+2025,Québec,all vehicles,,restricted circulation,,not stated,0,published
+2025,Québec,all vehicles,,restricted circulation,all,all fuels,5655,published
+2025,Québec,all vehicles,,off the road network,E,gasoline,746471,published
+2025,Québec,all vehicles,,off the road network,D,diesel,272801,published
+2025,Québec,all vehicles,,off the road network,H,hybrid,19,published
+2025,Québec,all vehicles,,off the road network,W,plug-in hybrid,14,published
+2025,Québec,all vehicles,,off the road network,L,electric,1531,published
+2025,Québec,all vehicles,,off the road network,C,hydrogen,0,published
+2025,Québec,all vehicles,,off the road network,M,methanol,0,published
+2025,Québec,all vehicles,,off the road network,N,natural gas,45,published
+2025,Québec,all vehicles,,off the road network,P,propane,1809,published
+2025,Québec,all vehicles,,off the road network,,ethanol,0,published
+2025,Québec,all vehicles,,off the road network,,other,112,published
+2025,Québec,all vehicles,,off the road network,,not propelled,36,published
+2025,Québec,all vehicles,,off the road network,,not stated,0,published
+2025,Québec,all vehicles,,off the road network,all,all fuels,1022838,published
+2025,Québec,automobiles and light trucks,AU,all uses,E,gasoline,4967773,published
+2025,Québec,automobiles and light trucks,AU,all uses,D,diesel,108710,published
+2025,Québec,automobiles and light trucks,AU,all uses,H,hybrid,192131,published
+2025,Québec,automobiles and light trucks,AU,all uses,W,plug-in hybrid,129785,published
+2025,Québec,automobiles and light trucks,AU,all uses,L,electric,302550,published
+2025,Québec,automobiles and light trucks,AU,all uses,C,hydrogen,5,published
+2025,Québec,automobiles and light trucks,AU,all uses,M,methanol,0,published
+2025,Québec,automobiles and light trucks,AU,all uses,N,natural gas,451,published
+2025,Québec,automobiles and light trucks,AU,all uses,P,propane,3921,published
+2025,Québec,automobiles and light trucks,AU,all uses,,ethanol,0,published
+2025,Québec,automobiles and light trucks,AU,all uses,,other,142,published
+2025,Québec,automobiles and light trucks,AU,all uses,,not propelled,12,published
+2025,Québec,automobiles and light trucks,AU,all uses,,not stated,1,published
+2025,Québec,automobiles and light trucks,AU,all uses,all,all fuels,5705481,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),E,gasoline,4536350,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),D,diesel,75847,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),H,hybrid,159137,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),W,plug-in hybrid,114811,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),L,electric,267688,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),C,hydrogen,1,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),M,methanol,0,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),N,natural gas,399,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),P,propane,1162,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),,ethanol,0,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),,other,132,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),,not propelled,7,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),,not stated,1,published
+2025,Québec,automobiles and light trucks,AU,personal (promenade),all,all fuels,5155535,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",E,gasoline,425280,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",D,diesel,32640,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",H,hybrid,32991,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",W,plug-in hybrid,14972,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",L,electric,34749,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",C,hydrogen,4,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",N,natural gas,51,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",P,propane,2752,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,other,9,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,not propelled,0,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,automobiles and light trucks,AU,"institutional, professional or commercial",all,all fuels,543448,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,E,gasoline,1751,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,D,diesel,38,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,H,hybrid,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,L,electric,104,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,C,hydrogen,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,M,methanol,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,N,natural gas,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,P,propane,3,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,,ethanol,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,,other,1,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,,not propelled,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,,not stated,0,published
+2025,Québec,automobiles and light trucks,AU,restricted circulation,all,all fuels,1897,published
+2025,Québec,automobiles and light trucks,AU,off the road network,E,gasoline,4392,published
+2025,Québec,automobiles and light trucks,AU,off the road network,D,diesel,185,published
+2025,Québec,automobiles and light trucks,AU,off the road network,H,hybrid,3,published
+2025,Québec,automobiles and light trucks,AU,off the road network,W,plug-in hybrid,2,published
+2025,Québec,automobiles and light trucks,AU,off the road network,L,electric,9,published
+2025,Québec,automobiles and light trucks,AU,off the road network,C,hydrogen,0,published
+2025,Québec,automobiles and light trucks,AU,off the road network,M,methanol,0,published
+2025,Québec,automobiles and light trucks,AU,off the road network,N,natural gas,1,published
+2025,Québec,automobiles and light trucks,AU,off the road network,P,propane,4,published
+2025,Québec,automobiles and light trucks,AU,off the road network,,ethanol,0,published
+2025,Québec,automobiles and light trucks,AU,off the road network,,other,0,published
+2025,Québec,automobiles and light trucks,AU,off the road network,,not propelled,5,published
+2025,Québec,automobiles and light trucks,AU,off the road network,,not stated,0,published
+2025,Québec,automobiles and light trucks,AU,off the road network,all,all fuels,4601,published
+2025,Québec,motorcycles,MC,all uses,E,gasoline,231197,published
+2025,Québec,motorcycles,MC,all uses,D,diesel,6,published
+2025,Québec,motorcycles,MC,all uses,H,hybrid,8,published
+2025,Québec,motorcycles,MC,all uses,W,plug-in hybrid,1,published
+2025,Québec,motorcycles,MC,all uses,L,electric,399,published
+2025,Québec,motorcycles,MC,all uses,C,hydrogen,0,published
+2025,Québec,motorcycles,MC,all uses,M,methanol,0,published
+2025,Québec,motorcycles,MC,all uses,N,natural gas,1,published
+2025,Québec,motorcycles,MC,all uses,P,propane,2,published
+2025,Québec,motorcycles,MC,all uses,,ethanol,0,published
+2025,Québec,motorcycles,MC,all uses,,other,12,published
+2025,Québec,motorcycles,MC,all uses,,not propelled,3,published
+2025,Québec,motorcycles,MC,all uses,,not stated,0,published
+2025,Québec,motorcycles,MC,all uses,all,all fuels,231629,published
+2025,Québec,motorcycles,MC,personal (promenade),E,gasoline,225661,published
+2025,Québec,motorcycles,MC,personal (promenade),D,diesel,6,published
+2025,Québec,motorcycles,MC,personal (promenade),H,hybrid,8,published
+2025,Québec,motorcycles,MC,personal (promenade),W,plug-in hybrid,1,published
+2025,Québec,motorcycles,MC,personal (promenade),L,electric,278,published
+2025,Québec,motorcycles,MC,personal (promenade),C,hydrogen,0,published
+2025,Québec,motorcycles,MC,personal (promenade),M,methanol,0,published
+2025,Québec,motorcycles,MC,personal (promenade),N,natural gas,1,published
+2025,Québec,motorcycles,MC,personal (promenade),P,propane,2,published
+2025,Québec,motorcycles,MC,personal (promenade),,ethanol,0,published
+2025,Québec,motorcycles,MC,personal (promenade),,other,12,published
+2025,Québec,motorcycles,MC,personal (promenade),,not propelled,3,published
+2025,Québec,motorcycles,MC,personal (promenade),,not stated,0,published
+2025,Québec,motorcycles,MC,personal (promenade),all,all fuels,225972,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",E,gasoline,2590,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",D,diesel,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",H,hybrid,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",L,electric,121,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",N,natural gas,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",P,propane,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",,other,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",,not propelled,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,motorcycles,MC,"institutional, professional or commercial",all,all fuels,2711,published
+2025,Québec,motorcycles,MC,restricted circulation,E,gasoline,2946,published
+2025,Québec,motorcycles,MC,restricted circulation,D,diesel,0,published
+2025,Québec,motorcycles,MC,restricted circulation,H,hybrid,0,published
+2025,Québec,motorcycles,MC,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,motorcycles,MC,restricted circulation,L,electric,0,published
+2025,Québec,motorcycles,MC,restricted circulation,C,hydrogen,0,published
+2025,Québec,motorcycles,MC,restricted circulation,M,methanol,0,published
+2025,Québec,motorcycles,MC,restricted circulation,N,natural gas,0,published
+2025,Québec,motorcycles,MC,restricted circulation,P,propane,0,published
+2025,Québec,motorcycles,MC,restricted circulation,,ethanol,0,published
+2025,Québec,motorcycles,MC,restricted circulation,,other,0,published
+2025,Québec,motorcycles,MC,restricted circulation,,not propelled,0,published
+2025,Québec,motorcycles,MC,restricted circulation,,not stated,0,published
+2025,Québec,motorcycles,MC,restricted circulation,all,all fuels,2946,published
+2025,Québec,mopeds,CY,all uses,E,gasoline,35051,published
+2025,Québec,mopeds,CY,all uses,D,diesel,6,published
+2025,Québec,mopeds,CY,all uses,H,hybrid,3,published
+2025,Québec,mopeds,CY,all uses,W,plug-in hybrid,8,published
+2025,Québec,mopeds,CY,all uses,L,electric,1313,published
+2025,Québec,mopeds,CY,all uses,C,hydrogen,1,published
+2025,Québec,mopeds,CY,all uses,M,methanol,0,published
+2025,Québec,mopeds,CY,all uses,N,natural gas,2,published
+2025,Québec,mopeds,CY,all uses,P,propane,0,published
+2025,Québec,mopeds,CY,all uses,,ethanol,0,published
+2025,Québec,mopeds,CY,all uses,,other,8,published
+2025,Québec,mopeds,CY,all uses,,not propelled,0,published
+2025,Québec,mopeds,CY,all uses,,not stated,0,published
+2025,Québec,mopeds,CY,all uses,all,all fuels,36392,published
+2025,Québec,mopeds,CY,personal (promenade),E,gasoline,34067,published
+2025,Québec,mopeds,CY,personal (promenade),D,diesel,6,published
+2025,Québec,mopeds,CY,personal (promenade),H,hybrid,3,published
+2025,Québec,mopeds,CY,personal (promenade),W,plug-in hybrid,8,published
+2025,Québec,mopeds,CY,personal (promenade),L,electric,1266,published
+2025,Québec,mopeds,CY,personal (promenade),C,hydrogen,1,published
+2025,Québec,mopeds,CY,personal (promenade),M,methanol,0,published
+2025,Québec,mopeds,CY,personal (promenade),N,natural gas,2,published
+2025,Québec,mopeds,CY,personal (promenade),P,propane,0,published
+2025,Québec,mopeds,CY,personal (promenade),,ethanol,0,published
+2025,Québec,mopeds,CY,personal (promenade),,other,8,published
+2025,Québec,mopeds,CY,personal (promenade),,not propelled,0,published
+2025,Québec,mopeds,CY,personal (promenade),,not stated,0,published
+2025,Québec,mopeds,CY,personal (promenade),all,all fuels,35361,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",E,gasoline,397,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",D,diesel,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",H,hybrid,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",L,electric,36,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",N,natural gas,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",P,propane,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",,other,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",,not propelled,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,mopeds,CY,"institutional, professional or commercial",all,all fuels,433,published
+2025,Québec,mopeds,CY,restricted circulation,E,gasoline,481,published
+2025,Québec,mopeds,CY,restricted circulation,D,diesel,0,published
+2025,Québec,mopeds,CY,restricted circulation,H,hybrid,0,published
+2025,Québec,mopeds,CY,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,mopeds,CY,restricted circulation,L,electric,7,published
+2025,Québec,mopeds,CY,restricted circulation,C,hydrogen,0,published
+2025,Québec,mopeds,CY,restricted circulation,M,methanol,0,published
+2025,Québec,mopeds,CY,restricted circulation,N,natural gas,0,published
+2025,Québec,mopeds,CY,restricted circulation,P,propane,0,published
+2025,Québec,mopeds,CY,restricted circulation,,ethanol,0,published
+2025,Québec,mopeds,CY,restricted circulation,,other,0,published
+2025,Québec,mopeds,CY,restricted circulation,,not propelled,0,published
+2025,Québec,mopeds,CY,restricted circulation,,not stated,0,published
+2025,Québec,mopeds,CY,restricted circulation,all,all fuels,488,published
+2025,Québec,mopeds,CY,off the road network,E,gasoline,106,published
+2025,Québec,mopeds,CY,off the road network,D,diesel,0,published
+2025,Québec,mopeds,CY,off the road network,H,hybrid,0,published
+2025,Québec,mopeds,CY,off the road network,W,plug-in hybrid,0,published
+2025,Québec,mopeds,CY,off the road network,L,electric,4,published
+2025,Québec,mopeds,CY,off the road network,C,hydrogen,0,published
+2025,Québec,mopeds,CY,off the road network,M,methanol,0,published
+2025,Québec,mopeds,CY,off the road network,N,natural gas,0,published
+2025,Québec,mopeds,CY,off the road network,P,propane,0,published
+2025,Québec,mopeds,CY,off the road network,,ethanol,0,published
+2025,Québec,mopeds,CY,off the road network,,other,0,published
+2025,Québec,mopeds,CY,off the road network,,not propelled,0,published
+2025,Québec,mopeds,CY,off the road network,,not stated,0,published
+2025,Québec,mopeds,CY,off the road network,all,all fuels,110,published
+2025,Québec,motorhomes,HM,all uses,E,gasoline,9608,published
+2025,Québec,motorhomes,HM,all uses,D,diesel,3989,published
+2025,Québec,motorhomes,HM,all uses,H,hybrid,0,published
+2025,Québec,motorhomes,HM,all uses,W,plug-in hybrid,2,published
+2025,Québec,motorhomes,HM,all uses,L,electric,3,published
+2025,Québec,motorhomes,HM,all uses,C,hydrogen,0,published
+2025,Québec,motorhomes,HM,all uses,M,methanol,0,published
+2025,Québec,motorhomes,HM,all uses,N,natural gas,1,published
+2025,Québec,motorhomes,HM,all uses,P,propane,22,published
+2025,Québec,motorhomes,HM,all uses,,ethanol,0,published
+2025,Québec,motorhomes,HM,all uses,,other,0,published
+2025,Québec,motorhomes,HM,all uses,,not propelled,3,published
+2025,Québec,motorhomes,HM,all uses,,not stated,0,published
+2025,Québec,motorhomes,HM,all uses,all,all fuels,13628,published
+2025,Québec,motorhomes,HM,personal (promenade),E,gasoline,8972,published
+2025,Québec,motorhomes,HM,personal (promenade),D,diesel,3571,published
+2025,Québec,motorhomes,HM,personal (promenade),H,hybrid,0,published
+2025,Québec,motorhomes,HM,personal (promenade),W,plug-in hybrid,2,published
+2025,Québec,motorhomes,HM,personal (promenade),L,electric,2,published
+2025,Québec,motorhomes,HM,personal (promenade),C,hydrogen,0,published
+2025,Québec,motorhomes,HM,personal (promenade),M,methanol,0,published
+2025,Québec,motorhomes,HM,personal (promenade),N,natural gas,1,published
+2025,Québec,motorhomes,HM,personal (promenade),P,propane,19,published
+2025,Québec,motorhomes,HM,personal (promenade),,ethanol,0,published
+2025,Québec,motorhomes,HM,personal (promenade),,other,0,published
+2025,Québec,motorhomes,HM,personal (promenade),,not propelled,1,published
+2025,Québec,motorhomes,HM,personal (promenade),,not stated,0,published
+2025,Québec,motorhomes,HM,personal (promenade),all,all fuels,12568,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",E,gasoline,636,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",D,diesel,418,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",H,hybrid,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",L,electric,1,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",N,natural gas,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",P,propane,3,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",,other,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",,not propelled,2,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,motorhomes,HM,"institutional, professional or commercial",all,all fuels,1060,published
+2025,Québec,buses,,all uses,E,gasoline,2463,published
+2025,Québec,buses,,all uses,D,diesel,5143,published
+2025,Québec,buses,,all uses,H,hybrid,1119,published
+2025,Québec,buses,,all uses,W,plug-in hybrid,0,published
+2025,Québec,buses,,all uses,L,electric,107,published
+2025,Québec,buses,,all uses,C,hydrogen,0,published
+2025,Québec,buses,,all uses,M,methanol,0,published
+2025,Québec,buses,,all uses,N,natural gas,5,published
+2025,Québec,buses,,all uses,P,propane,324,published
+2025,Québec,buses,,all uses,,ethanol,0,published
+2025,Québec,buses,,all uses,,other,1,published
+2025,Québec,buses,,all uses,,not propelled,0,published
+2025,Québec,buses,,all uses,,not stated,0,published
+2025,Québec,buses,,all uses,all,all fuels,9162,published
+2025,Québec,buses,,"institutional, professional or commercial",E,gasoline,2420,published
+2025,Québec,buses,,"institutional, professional or commercial",D,diesel,5032,published
+2025,Québec,buses,,"institutional, professional or commercial",H,hybrid,1119,published
+2025,Québec,buses,,"institutional, professional or commercial",W,plug-in hybrid,0,published
+2025,Québec,buses,,"institutional, professional or commercial",L,electric,107,published
+2025,Québec,buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,buses,,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,buses,,"institutional, professional or commercial",N,natural gas,5,published
+2025,Québec,buses,,"institutional, professional or commercial",P,propane,322,published
+2025,Québec,buses,,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,buses,,"institutional, professional or commercial",,other,1,published
+2025,Québec,buses,,"institutional, professional or commercial",,not propelled,0,published
+2025,Québec,buses,,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,buses,,"institutional, professional or commercial",all,all fuels,9006,published
+2025,Québec,buses,,off the road network,E,gasoline,43,published
+2025,Québec,buses,,off the road network,D,diesel,111,published
+2025,Québec,buses,,off the road network,H,hybrid,0,published
+2025,Québec,buses,,off the road network,W,plug-in hybrid,0,published
+2025,Québec,buses,,off the road network,L,electric,0,published
+2025,Québec,buses,,off the road network,C,hydrogen,0,published
+2025,Québec,buses,,off the road network,M,methanol,0,published
+2025,Québec,buses,,off the road network,N,natural gas,0,published
+2025,Québec,buses,,off the road network,P,propane,2,published
+2025,Québec,buses,,off the road network,,ethanol,0,published
+2025,Québec,buses,,off the road network,,other,0,published
+2025,Québec,buses,,off the road network,,not propelled,0,published
+2025,Québec,buses,,off the road network,,not stated,0,published
+2025,Québec,buses,,off the road network,all,all fuels,156,published
+2025,Québec,school buses,,all uses,E,gasoline,1769,published
+2025,Québec,school buses,,all uses,D,diesel,7022,published
+2025,Québec,school buses,,all uses,H,hybrid,0,published
+2025,Québec,school buses,,all uses,W,plug-in hybrid,2,published
+2025,Québec,school buses,,all uses,L,electric,1835,published
+2025,Québec,school buses,,all uses,C,hydrogen,0,published
+2025,Québec,school buses,,all uses,M,methanol,0,published
+2025,Québec,school buses,,all uses,N,natural gas,0,published
+2025,Québec,school buses,,all uses,P,propane,955,published
+2025,Québec,school buses,,all uses,,ethanol,0,published
+2025,Québec,school buses,,all uses,,other,0,published
+2025,Québec,school buses,,all uses,,not propelled,0,published
+2025,Québec,school buses,,all uses,,not stated,0,published
+2025,Québec,school buses,,all uses,all,all fuels,11583,published
+2025,Québec,school buses,,"institutional, professional or commercial",E,gasoline,1769,published
+2025,Québec,school buses,,"institutional, professional or commercial",D,diesel,7022,published
+2025,Québec,school buses,,"institutional, professional or commercial",H,hybrid,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",W,plug-in hybrid,2,published
+2025,Québec,school buses,,"institutional, professional or commercial",L,electric,1835,published
+2025,Québec,school buses,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",N,natural gas,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",P,propane,955,published
+2025,Québec,school buses,,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",,other,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",,not propelled,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,school buses,,"institutional, professional or commercial",all,all fuels,11583,published
+2025,Québec,trucks and road tractors,,all uses,E,gasoline,27345,published
+2025,Québec,trucks and road tractors,,all uses,D,diesel,157446,published
+2025,Québec,trucks and road tractors,,all uses,H,hybrid,16,published
+2025,Québec,trucks and road tractors,,all uses,W,plug-in hybrid,1,published
+2025,Québec,trucks and road tractors,,all uses,L,electric,3140,published
+2025,Québec,trucks and road tractors,,all uses,C,hydrogen,0,published
+2025,Québec,trucks and road tractors,,all uses,M,methanol,0,published
+2025,Québec,trucks and road tractors,,all uses,N,natural gas,584,published
+2025,Québec,trucks and road tractors,,all uses,P,propane,939,published
+2025,Québec,trucks and road tractors,,all uses,,ethanol,0,published
+2025,Québec,trucks and road tractors,,all uses,,other,14,published
+2025,Québec,trucks and road tractors,,all uses,,not propelled,8,published
+2025,Québec,trucks and road tractors,,all uses,,not stated,1,published
+2025,Québec,trucks and road tractors,,all uses,all,all fuels,189494,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",E,gasoline,26679,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",D,diesel,153314,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",H,hybrid,15,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",L,electric,3127,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",N,natural gas,583,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",P,propane,937,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",,other,13,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",,not propelled,8,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",,not stated,1,published
+2025,Québec,trucks and road tractors,,"institutional, professional or commercial",all,all fuels,184678,published
+2025,Québec,trucks and road tractors,,restricted circulation,E,gasoline,44,published
+2025,Québec,trucks and road tractors,,restricted circulation,D,diesel,15,published
+2025,Québec,trucks and road tractors,,restricted circulation,H,hybrid,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,L,electric,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,C,hydrogen,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,M,methanol,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,N,natural gas,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,P,propane,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,,ethanol,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,,other,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,,not propelled,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,,not stated,0,published
+2025,Québec,trucks and road tractors,,restricted circulation,all,all fuels,59,published
+2025,Québec,trucks and road tractors,,off the road network,E,gasoline,622,published
+2025,Québec,trucks and road tractors,,off the road network,D,diesel,4117,published
+2025,Québec,trucks and road tractors,,off the road network,H,hybrid,1,published
+2025,Québec,trucks and road tractors,,off the road network,W,plug-in hybrid,0,published
+2025,Québec,trucks and road tractors,,off the road network,L,electric,13,published
+2025,Québec,trucks and road tractors,,off the road network,C,hydrogen,0,published
+2025,Québec,trucks and road tractors,,off the road network,M,methanol,0,published
+2025,Québec,trucks and road tractors,,off the road network,N,natural gas,1,published
+2025,Québec,trucks and road tractors,,off the road network,P,propane,2,published
+2025,Québec,trucks and road tractors,,off the road network,,ethanol,0,published
+2025,Québec,trucks and road tractors,,off the road network,,other,1,published
+2025,Québec,trucks and road tractors,,off the road network,,not propelled,0,published
+2025,Québec,trucks and road tractors,,off the road network,,not stated,0,published
+2025,Québec,trucks and road tractors,,off the road network,all,all fuels,4757,published
+2025,Québec,tool vehicles,,all uses,E,gasoline,37482,published
+2025,Québec,tool vehicles,,all uses,D,diesel,327413,published
+2025,Québec,tool vehicles,,all uses,H,hybrid,8,published
+2025,Québec,tool vehicles,,all uses,W,plug-in hybrid,4,published
+2025,Québec,tool vehicles,,all uses,L,electric,628,published
+2025,Québec,tool vehicles,,all uses,C,hydrogen,0,published
+2025,Québec,tool vehicles,,all uses,M,methanol,0,published
+2025,Québec,tool vehicles,,all uses,N,natural gas,32,published
+2025,Québec,tool vehicles,,all uses,P,propane,2173,published
+2025,Québec,tool vehicles,,all uses,,ethanol,0,published
+2025,Québec,tool vehicles,,all uses,,other,87,published
+2025,Québec,tool vehicles,,all uses,,not propelled,30,published
+2025,Québec,tool vehicles,,all uses,,not stated,0,published
+2025,Québec,tool vehicles,,all uses,all,all fuels,367857,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",E,gasoline,2964,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",D,diesel,62820,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",W,plug-in hybrid,2,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",L,electric,116,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",N,natural gas,7,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",P,propane,392,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",,other,13,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",,not propelled,5,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,tool vehicles,,"institutional, professional or commercial",all,all fuels,66319,published
+2025,Québec,tool vehicles,,off the road network,E,gasoline,34518,published
+2025,Québec,tool vehicles,,off the road network,D,diesel,264593,published
+2025,Québec,tool vehicles,,off the road network,H,hybrid,8,published
+2025,Québec,tool vehicles,,off the road network,W,plug-in hybrid,2,published
+2025,Québec,tool vehicles,,off the road network,L,electric,512,published
+2025,Québec,tool vehicles,,off the road network,C,hydrogen,0,published
+2025,Québec,tool vehicles,,off the road network,M,methanol,0,published
+2025,Québec,tool vehicles,,off the road network,N,natural gas,25,published
+2025,Québec,tool vehicles,,off the road network,P,propane,1781,published
+2025,Québec,tool vehicles,,off the road network,,ethanol,0,published
+2025,Québec,tool vehicles,,off the road network,,other,74,published
+2025,Québec,tool vehicles,,off the road network,,not propelled,25,published
+2025,Québec,tool vehicles,,off the road network,,not stated,0,published
+2025,Québec,tool vehicles,,off the road network,all,all fuels,301538,published
+2025,Québec,snowmobiles,MN,all uses,E,gasoline,229595,published
+2025,Québec,snowmobiles,MN,all uses,D,diesel,132,published
+2025,Québec,snowmobiles,MN,all uses,H,hybrid,0,published
+2025,Québec,snowmobiles,MN,all uses,W,plug-in hybrid,2,published
+2025,Québec,snowmobiles,MN,all uses,L,electric,119,published
+2025,Québec,snowmobiles,MN,all uses,C,hydrogen,0,published
+2025,Québec,snowmobiles,MN,all uses,M,methanol,0,published
+2025,Québec,snowmobiles,MN,all uses,N,natural gas,10,published
+2025,Québec,snowmobiles,MN,all uses,P,propane,1,published
+2025,Québec,snowmobiles,MN,all uses,,ethanol,0,published
+2025,Québec,snowmobiles,MN,all uses,,other,2,published
+2025,Québec,snowmobiles,MN,all uses,,not propelled,3,published
+2025,Québec,snowmobiles,MN,all uses,,not stated,0,published
+2025,Québec,snowmobiles,MN,all uses,all,all fuels,229864,published
+2025,Québec,snowmobiles,MN,restricted circulation,E,gasoline,222,published
+2025,Québec,snowmobiles,MN,restricted circulation,D,diesel,8,published
+2025,Québec,snowmobiles,MN,restricted circulation,H,hybrid,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,L,electric,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,C,hydrogen,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,M,methanol,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,N,natural gas,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,P,propane,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,,ethanol,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,,other,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,,not propelled,1,published
+2025,Québec,snowmobiles,MN,restricted circulation,,not stated,0,published
+2025,Québec,snowmobiles,MN,restricted circulation,all,all fuels,231,published
+2025,Québec,snowmobiles,MN,off the road network,E,gasoline,229373,published
+2025,Québec,snowmobiles,MN,off the road network,D,diesel,124,published
+2025,Québec,snowmobiles,MN,off the road network,H,hybrid,0,published
+2025,Québec,snowmobiles,MN,off the road network,W,plug-in hybrid,2,published
+2025,Québec,snowmobiles,MN,off the road network,L,electric,119,published
+2025,Québec,snowmobiles,MN,off the road network,C,hydrogen,0,published
+2025,Québec,snowmobiles,MN,off the road network,M,methanol,0,published
+2025,Québec,snowmobiles,MN,off the road network,N,natural gas,10,published
+2025,Québec,snowmobiles,MN,off the road network,P,propane,1,published
+2025,Québec,snowmobiles,MN,off the road network,,ethanol,0,published
+2025,Québec,snowmobiles,MN,off the road network,,other,2,published
+2025,Québec,snowmobiles,MN,off the road network,,not propelled,2,published
+2025,Québec,snowmobiles,MN,off the road network,,not stated,0,published
+2025,Québec,snowmobiles,MN,off the road network,all,all fuels,229633,published
+2025,Québec,all-terrain vehicles,VT,all uses,E,gasoline,460386,published
+2025,Québec,all-terrain vehicles,VT,all uses,D,diesel,630,published
+2025,Québec,all-terrain vehicles,VT,all uses,H,hybrid,1,published
+2025,Québec,all-terrain vehicles,VT,all uses,W,plug-in hybrid,8,published
+2025,Québec,all-terrain vehicles,VT,all uses,L,electric,620,published
+2025,Québec,all-terrain vehicles,VT,all uses,C,hydrogen,0,published
+2025,Québec,all-terrain vehicles,VT,all uses,M,methanol,0,published
+2025,Québec,all-terrain vehicles,VT,all uses,N,natural gas,7,published
+2025,Québec,all-terrain vehicles,VT,all uses,P,propane,0,published
+2025,Québec,all-terrain vehicles,VT,all uses,,ethanol,0,published
+2025,Québec,all-terrain vehicles,VT,all uses,,other,30,published
+2025,Québec,all-terrain vehicles,VT,all uses,,not propelled,1,published
+2025,Québec,all-terrain vehicles,VT,all uses,,not stated,0,published
+2025,Québec,all-terrain vehicles,VT,all uses,all,all fuels,461683,published
+2025,Québec,all-terrain vehicles,VT,off the road network,E,gasoline,460386,published
+2025,Québec,all-terrain vehicles,VT,off the road network,D,diesel,630,published
+2025,Québec,all-terrain vehicles,VT,off the road network,H,hybrid,1,published
+2025,Québec,all-terrain vehicles,VT,off the road network,W,plug-in hybrid,8,published
+2025,Québec,all-terrain vehicles,VT,off the road network,L,electric,620,published
+2025,Québec,all-terrain vehicles,VT,off the road network,C,hydrogen,0,published
+2025,Québec,all-terrain vehicles,VT,off the road network,M,methanol,0,published
+2025,Québec,all-terrain vehicles,VT,off the road network,N,natural gas,7,published
+2025,Québec,all-terrain vehicles,VT,off the road network,P,propane,0,published
+2025,Québec,all-terrain vehicles,VT,off the road network,,ethanol,0,published
+2025,Québec,all-terrain vehicles,VT,off the road network,,other,30,published
+2025,Québec,all-terrain vehicles,VT,off the road network,,not propelled,1,published
+2025,Québec,all-terrain vehicles,VT,off the road network,,not stated,0,published
+2025,Québec,all-terrain vehicles,VT,off the road network,all,all fuels,461683,published
+2025,Québec,other vehicles,,all uses,E,gasoline,18130,published
+2025,Québec,other vehicles,,all uses,D,diesel,5072,published
+2025,Québec,other vehicles,,all uses,H,hybrid,6,published
+2025,Québec,other vehicles,,all uses,W,plug-in hybrid,1,published
+2025,Québec,other vehicles,,all uses,L,electric,260,published
+2025,Québec,other vehicles,,all uses,C,hydrogen,0,published
+2025,Québec,other vehicles,,all uses,M,methanol,0,published
+2025,Québec,other vehicles,,all uses,N,natural gas,2,published
+2025,Québec,other vehicles,,all uses,P,propane,152,published
+2025,Québec,other vehicles,,all uses,,ethanol,0,published
+2025,Québec,other vehicles,,all uses,,other,5,published
+2025,Québec,other vehicles,,all uses,,not propelled,3,published
+2025,Québec,other vehicles,,all uses,,not stated,0,published
+2025,Québec,other vehicles,,all uses,all,all fuels,23631,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",E,gasoline,1075,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",D,diesel,2021,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",H,hybrid,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",W,plug-in hybrid,1,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",L,electric,6,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",C,hydrogen,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",M,methanol,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",N,natural gas,1,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",P,propane,133,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",,ethanol,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",,other,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",,not propelled,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",,not stated,0,published
+2025,Québec,other vehicles,,"institutional, professional or commercial",all,all fuels,3237,published
+2025,Québec,other vehicles,,restricted circulation,E,gasoline,24,published
+2025,Québec,other vehicles,,restricted circulation,D,diesel,10,published
+2025,Québec,other vehicles,,restricted circulation,H,hybrid,0,published
+2025,Québec,other vehicles,,restricted circulation,W,plug-in hybrid,0,published
+2025,Québec,other vehicles,,restricted circulation,L,electric,0,published
+2025,Québec,other vehicles,,restricted circulation,C,hydrogen,0,published
+2025,Québec,other vehicles,,restricted circulation,M,methanol,0,published
+2025,Québec,other vehicles,,restricted circulation,N,natural gas,0,published
+2025,Québec,other vehicles,,restricted circulation,P,propane,0,published
+2025,Québec,other vehicles,,restricted circulation,,ethanol,0,published
+2025,Québec,other vehicles,,restricted circulation,,other,0,published
+2025,Québec,other vehicles,,restricted circulation,,not propelled,0,published
+2025,Québec,other vehicles,,restricted circulation,,not stated,0,published
+2025,Québec,other vehicles,,restricted circulation,all,all fuels,34,published
+2025,Québec,other vehicles,,off the road network,E,gasoline,17031,published
+2025,Québec,other vehicles,,off the road network,D,diesel,3041,published
+2025,Québec,other vehicles,,off the road network,H,hybrid,6,published
+2025,Québec,other vehicles,,off the road network,W,plug-in hybrid,0,published
+2025,Québec,other vehicles,,off the road network,L,electric,254,published
+2025,Québec,other vehicles,,off the road network,C,hydrogen,0,published
+2025,Québec,other vehicles,,off the road network,M,methanol,0,published
+2025,Québec,other vehicles,,off the road network,N,natural gas,1,published
+2025,Québec,other vehicles,,off the road network,P,propane,19,published
+2025,Québec,other vehicles,,off the road network,,ethanol,0,published
+2025,Québec,other vehicles,,off the road network,,other,5,published
+2025,Québec,other vehicles,,off the road network,,not propelled,3,published
+2025,Québec,other vehicles,,off the road network,,not stated,0,published
+2025,Québec,other vehicles,,off the road network,all,all fuels,20360,published

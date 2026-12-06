@@ -1,0 +1,19 @@
+file_year,group,quantity,vehicles
+2020,town of Mont-Royal,all vehicles,20442
+2020,town of Mont-Royal,commercial automobiles and light trucks (class CAU),9036
+2021,town of Mont-Royal,all vehicles,32364
+2021,town of Mont-Royal,commercial automobiles and light trucks (class CAU),19165
+2022,town of Mont-Royal,all vehicles,33991
+2022,town of Mont-Royal,commercial automobiles and light trucks (class CAU),21290
+2022,town of Mont-Royal,"commercial automobiles and light trucks, model year 2020",2793
+2022,town of Mont-Royal,"commercial automobiles and light trucks, model year 2021",8773
+2022,town of Mont-Royal,"commercial automobiles and light trucks, model year 2022",7612
+2022,rows with no Québec region,all vehicles,32455
+2023,rows with no Québec region,all vehicles,71307
+2024,rows with no Québec region,all vehicles,69457
+2023,"rows with no Québec region, postal area B3J",all vehicles,21813
+2024,"rows with no Québec region, postal area B3J",all vehicles,19843
+2023,"rows with no Québec region, postal area B3J","all vehicles, model year 2020",1443
+2023,"rows with no Québec region, postal area B3J","all vehicles, model year 2021",5986
+2023,"rows with no Québec region, postal area B3J","all vehicles, model year 2022",6836
+2023,"rows with no Québec region, postal area B3J","all vehicles, model year 2023",4791

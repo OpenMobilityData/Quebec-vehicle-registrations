@@ -1,0 +1,220 @@
+"""Motor vehicles registered in Montréal, 1899-2025: the long record. Two figures.
+  long_record              the official counts found for the City of Montréal as it then was and for the island, set
+                           side by side from the first years of the automobile;
+  long_record_with_limits  the City of Montréal as it then was (to 1958) and the municipality of Montréal (from 2011)
+                           with the two hypothetical limit bands of scripts/street_space.py (parking, traffic), which
+                           are computed for the municipality of Montréal on today's streets. The island's series are
+                           NOT drawn in this figure and it has no enlargement (ruling of December 6, 2026): the bands
+                           are the municipality's. Vehicles registered in the island's other towns, and beyond, are
+                           also driven and parked in the municipality, in numbers not measured here. The bands are
+                           never measurements of parking or congestion.
+The segments do NOT count the same thing (registrations or licences issued; vehicles by owner's address; vehicles in
+circulation at the end of the year) and the territories changed: nothing is joined and no gap is filled. The figures
+published for 1961-1976 are registration transactions: they are in the table and are not drawn. Dotted with hollow
+markers: a secondary source (a thesis table citing Québec's statistical yearbook, 1907-1931) and the Régie's report
+of 1990 (1980-1988).
+Reads derived/tables/history_long_record.csv; for the second figure also history_island_series.csv (the
+municipality's lines) and street_space_bounds.csv. Sources, pages and how each was read: history/README.md.
+Run:  ~/.venvs/omd/bin/python derived/figures/long-record/long_record.py"""
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[2] / "scripts"))
+import fig_lib  # noqa: E402
+from fig_lib import *  # noqa: E402,F403
+import history  # noqa: E402
+
+d = history.long_record()
+isl = history.island()
+b = pd.read_csv(paths.TABLES / "street_space_bounds.csv").set_index("quantity").value
+park = (b["parking bound: vehicles at 6.0 m each"], b["parking bound: vehicles at 5.0 m each"])
+drive = (b["driving bound: vehicles at 8.0 m each"], b["driving bound: vehicles at 6.0 m each"])
+central = b["parking bound: vehicles at 5.37 m each"]
+
+thesis = d.status.str.contains("thesis")
+address = d.what_is_counted.str.startswith("vehicles by owner's home address")
+office = d.what_is_counted.str.startswith("licences issued by issuing office")
+
+
+def part(series, mask):
+    return d[(d.series == series) & mask].set_index("year").value.sort_index()
+
+
+def yrs(s):
+    return f"{s.index.min()}–{s.index.max()}"
+
+
+city_t, city_a, city_o = part("city", thesis), part("city", address), part("city", ~thesis & ~address)
+isl_t, isl_a, isl_o = part("island", thesis), part("island", address), part("island", ~thesis & ~address)
+trans = history.segment(d, "transactions")
+circ = history.segment(d, "circulation")
+regie = d[(d.series == "circulation") & d.source.str.startswith("Régie")].set_index("year").value.sort_index()
+saaq = circ.drop(regie.index)
+four = history.segment(d, "fourwheel")
+tot = isl.island_all_vehicles
+mt, ma = isl.municipality_all_vehicles.dropna(), isl.municipality_automobiles_light_trucks_every_use.dropna()
+first_city = city_t.index.min()
+gap = (isl_a.index.max() + 1, circ.index.min() - 1)                          # 1960-1979
+both_t = f"{min(city_t.index.min(), isl_t.index.min())}–{max(city_t.index.max(), isl_t.index.max())}"
+TICKS = (1899.9, 1904.33, 1906.19)                                            # November 1899, May 1, 1904, March 9, 1906
+
+
+def mil(v, lang):
+    t = f"{v / 1e6:.2f}"
+    return t.replace(".", ",") if lang == "fr" else t
+
+
+T = {
+    "en": dict(
+        title=f"Motor vehicles registered in Montréal, 1899–{circ.index.max()}: the long record",
+        title_limits=f"Motor vehicles registered in the City and municipality of Montréal, 1899–{mt.index.max()}, with two hypothetical limits",
+        sub="From the first automobile to a million vehicles; several kinds of count, each labelled, none joined",
+        sub_limits=f"From the first automobile to more than {num(100_000 * (mt.iloc[-1] // 100_000), 'en')} vehicles; several kinds of count, each labelled, none joined",
+        gap_limits=f"{city_a.index.max() + 1}–{mt.index.min() - 1}: no count found\nfor the City or the municipality",
+        dates="November 1899: first automobile in Montréal (a steam car)\nMay 1, 1904: City licence for owners of automobiles\n"
+              f"March 9, 1906: compulsory provincial register\n({num(city_t[first_city], 'en')} vehicles in the City in {first_city})\n"
+              "The first registration in Montréal is not documented\nin the record read.",
+        ticks="Ticks on the axis: November 1899, first automobile; May 1904, City licence;\nMarch 1906, compulsory provincial register.",
+        city="City of Montréal\nas it then was", island="Island\n(county)",
+        gap=f"{gap[0]}–{gap[1]}: no count of vehicles\n(the figures published for these years\nare registration transactions)",
+        regie=f"{yrs(regie)}\nRégie (total)", four=f"{yrs(four)}\nautomobiles,\ntrucks, buses",
+        saaq=f"Island, all vehicles in circulation\n(SAAQ, {yrs(saaq)})", inset="1899–1925, enlarged",
+        drive=f"Hypothetical traffic limit, municipality of Montréal, today's streets: {mil(drive[0], 'en')} to {mil(drive[1], 'en')} million vehicles\n"
+              "(every travel lane full, nose to tail, 8 to 6 m a vehicle)",
+        park=f"Hypothetical parking limit, municipality of Montréal, today's streets: {mil(park[0], 'en')} to {mil(park[1], 'en')} million vehicles\n"
+             "(every legal metre of curb used, 6 to 5 m a vehicle)",
+        mun_all="Municipality, all vehicles",
+        mun_au="Municipality, automobiles\nand light trucks",
+        note_limits="The two bands are HYPOTHETICAL limits for the municipality of Montréal on today's streets, never measurements of parking or "
+                    f"congestion. They are computed for the municipality's streets: read them first against its lines (orange, from {mt.index.min()}). "
+                    "Vehicles registered in the island's other towns, and beyond, are also driven and parked in the municipality, in numbers not measured here. "
+                    f"Parking: whole vehicles in every uninterrupted stretch of legal curb ({mil(central, 'en')} million at 5.37 m a vehicle, the length at which "
+                    "the count of places on rue de Terrebonne comes within about 1 % of the consultant's count on like-for-like block faces). "
+                    "Traffic: every travel lane full, nose to tail. Off-street parking is in neither; the fleet is never all on the road; vehicles from "
+                    "outside are not counted. Bounds: scripts/street_space.py (City géobase and parking-sign inventory; © OpenStreetMap contributors). "
+                    f"The municipality's automobiles and light trucks of {mt.index.max() - 1}–{mt.index.max()} are inferred.",
+        note_city=["This chart sets side by side figures that do NOT count the same thing: registrations or licences issued "
+                   f"(to {city_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(city_a)}), "
+                   f"and vehicles in circulation at the end of the year (from {mt.index.min()}). The figures published for {yrs(trans)} are registration "
+                   "transactions and are not drawn.",
+                   f"The City's territory grew by annexation. Dotted, hollow: {yrs(city_t)} from a table in D. Veilleux's thesis (McGill, 1998) citing "
+                   "Québec's Annuaire statistique, not read at the source. No gap is filled."],
+        note=["This chart sets side by side figures that do NOT count the same thing: registrations or licences issued "
+              f"(to {isl_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(isl_a)}), "
+              f"and vehicles in circulation at the end of the year (from {circ.index.min()}). The figures published for {yrs(trans)} are registration "
+              "transactions and are not drawn.",
+              "The City's territory grew by annexation; the island's rows are counties as printed (with Île Jésus in 1943–1946). "
+              f"Dotted, hollow: {both_t} from a table in D. Veilleux's thesis (McGill, 1998) citing Québec's Annuaire statistique, not read at the source; "
+              f"{yrs(regie)} the Régie's 1990 report. No gap is filled.",
+              "Federal yearly reports: Dominion Bureau of Statistics and Statistics Canada, catalogues 53-201, 53-203, 53-219. Statutes of Québec 1904 c. 30 "
+              "and 1906 c. 13; Gazette municipale de Montréal, April 25, 1904. First automobile: Ville de Montréal, Encyclopédie du MEM; Album universel, "
+              "May 9, 1903 (BAnQ's record). Pages and how each was read: history/README.md."]),
+    "fr": dict(
+        title=f"Véhicules immatriculés à Montréal, 1899–{circ.index.max()} : le relevé de longue période",
+        title_limits=f"Véhicules immatriculés dans la Ville et la municipalité de Montréal, 1899–{mt.index.max()}, avec deux limites hypothétiques",
+        sub="De la première automobile au million de véhicules ; plusieurs sortes de dénombrement, chacune indiquée, aucune raccordée",
+        sub_limits=f"De la première automobile à plus de {num(100_000 * (mt.iloc[-1] // 100_000), 'fr')} véhicules ; plusieurs sortes de dénombrement, chacune indiquée, aucune raccordée",
+        gap_limits=f"{city_a.index.max() + 1}–{mt.index.min() - 1} : aucun dénombrement trouvé\npour la Ville ou la municipalité",
+        dates="Novembre 1899 : première automobile à Montréal (à vapeur)\n1er mai 1904 : permis de la Ville pour les propriétaires d’automobiles\n"
+              f"9 mars 1906 : registre provincial obligatoire\n({num(city_t[first_city], 'fr')} véhicules dans la Ville en {first_city})\n"
+              "La première immatriculation à Montréal n’est pas\ndocumentée dans les sources lues.",
+        ticks="Repères sur l’axe : novembre 1899, première automobile ; mai 1904, permis de la Ville ;\nmars 1906, registre provincial obligatoire.",
+        city="Ville de Montréal\ntelle qu’elle était alors", island="Île\n(comté)",
+        gap=f"{gap[0]}–{gap[1]} : aucun dénombrement de véhicules\n(les chiffres publiés pour ces années sont\ndes transactions d’immatriculation)",
+        regie=f"{yrs(regie)}\nRégie (total)", four=f"{yrs(four)}\nautomobiles,\ncamions,\nautobus",
+        saaq=f"Île, tous les véhicules en circulation\n(SAAQ, {yrs(saaq)})", inset="1899–1925, agrandi",
+        drive=f"Limite hypothétique de circulation, municipalité de Montréal, rues d’aujourd’hui : {mil(drive[0], 'fr')} à {mil(drive[1], 'fr')} million de véhicules\n"
+              "(chaque voie de circulation pleine, pare-chocs contre pare-chocs, 8 à 6 m par véhicule)",
+        park=f"Limite hypothétique de stationnement, municipalité de Montréal, rues d’aujourd’hui : {mil(park[0], 'fr')} à {mil(park[1], 'fr')} million de véhicules\n"
+             "(chaque mètre de bordure permis occupé, 6 à 5 m par véhicule)",
+        mun_all="Municipalité, tous véhicules",
+        mun_au="Municipalité, automobiles\net camions légers",
+        note_limits="Les deux bandes sont des limites HYPOTHÉTIQUES pour la municipalité de Montréal sur les rues d’aujourd’hui, jamais des mesures du "
+                    f"stationnement ou de la congestion. Elles sont calculées pour les rues de la municipalité : les lire d’abord en regard de ses courbes (orange, à partir de {mt.index.min()}). "
+                    "Des véhicules immatriculés dans les autres villes de l’île, et au-delà, circulent et stationnent aussi dans la municipalité, en nombres non mesurés ici. "
+                    f"Stationnement : véhicules entiers dans chaque tronçon ininterrompu de bordure permise ({mil(central, 'fr')} million à 5,37 m "
+                    "par véhicule, la longueur à laquelle le nombre de places sur la rue de Terrebonne s’approche à environ 1 % du compte du consultant sur les "
+                    "mêmes côtés d’îlot). Circulation : chaque voie de circulation pleine, pare-chocs contre pare-chocs. Le stationnement hors rue n’est dans "
+                    "aucune ; le parc n’est jamais tout entier sur la route ; les véhicules de l’extérieur ne sont pas comptés. Bornes : scripts/street_space.py "
+                    "(géobase et inventaire de signalisation de la Ville ; © les contributeurs d’OpenStreetMap). "
+                    f"Les automobiles et camions légers de la municipalité en {mt.index.max() - 1}–{mt.index.max()} sont inférés.",
+        note_city=["Ce graphique met côte à côte des chiffres qui ne comptent PAS la même chose : immatriculations ou permis délivrés "
+                   f"(jusqu’en {city_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
+                   f"(carrés, {yrs(city_a)}) et véhicules en circulation à la fin de l’année (à partir de {mt.index.min()}). Les chiffres publiés pour {yrs(trans)} sont des "
+                   "transactions d’immatriculation et ne sont pas tracés.",
+                   f"Le territoire de la Ville s’est agrandi par annexions. Pointillé, points creux : {yrs(city_t)}, d’après un tableau de la thèse de D. Veilleux "
+                   "(McGill, 1998) citant l’Annuaire statistique du Québec, non lu à la source. Aucun intervalle n’est comblé."],
+        note=["Ce graphique met côte à côte des chiffres qui ne comptent PAS la même chose : immatriculations ou permis délivrés "
+              f"(jusqu’en {isl_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
+              f"(carrés, {yrs(isl_a)}) et véhicules en circulation à la fin de l’année (à partir de {circ.index.min()}). Les chiffres publiés pour {yrs(trans)} sont des "
+              "transactions d’immatriculation et ne sont pas tracés.",
+              "Le territoire de la Ville s’est agrandi par annexions ; les lignes de l’île sont des comtés tels qu’imprimés (avec l’île Jésus en 1943–1946). "
+              f"Pointillé, points creux : {both_t}, d’après un tableau de la thèse de D. Veilleux (McGill, 1998) citant l’Annuaire statistique du Québec, "
+              f"non lu à la source ; {yrs(regie)}, rapport de la Régie (1990). Aucun intervalle n’est comblé.",
+              "Rapports annuels fédéraux : Bureau fédéral de la statistique et Statistique Canada, catalogues 53-201, 53-203, 53-219. Statuts du Québec 1904, "
+              "chap. 30, et 1906, chap. 13 ; Gazette municipale de Montréal, 25 avril 1904. Première automobile : Ville de Montréal, Encyclopédie du MEM ; "
+              "Album universel, 9 mai 1903 (notice de BAnQ). Pages et mode de lecture de chaque source : history/README.md."]),
+}
+
+
+def draw(a, ms, with_island=True):
+    hollow = dict(lw=1.4, ls=(0, (1, 1.2)), marker="o", mfc=SURFACE, ms=ms)
+    for (sec, add, rest), col in (((city_t, city_a, city_o), ORANGE), ((isl_t, isl_a, isl_o), BLUE))[:2 if with_island else 1]:
+        a.plot(sec, color=col, **hollow)                                # secondary source
+        a.plot(rest, color=col, lw=1.6, marker="o", ms=ms)             # registrations or licences issued
+        a.plot(add, color=col, lw=1.6, marker="s", ms=ms)              # vehicles by owner's address
+
+
+for limits in (False, True):
+    for lang, L in T.items():
+        fig, ax = plt.subplots(figsize=(11, 6.6))
+        draw(ax, 2.6, with_island=not limits)
+        # the registration transactions of 1961-1976 are in the table and are NOT drawn
+        if not limits:                                                  # the island's series: not in the figure with the limits
+            ax.plot(regie, color=BLUE, lw=1.6, ls=(0, (1, 1.2)), marker="o", ms=3, mfc=SURFACE)
+            ax.plot(four, color=AQUA, lw=1.8, marker="o", ms=3)
+            ax.plot(saaq, color=BLUE, lw=2.2)
+        if limits:
+            ax.axhspan(*drive, color=VIOLET, alpha=0.10, lw=0, zorder=0)
+            ax.axhspan(*park, color=YELLOW, alpha=0.22, lw=0, zorder=0)
+            ax.text(1899, drive[1] - 12_000, history.typo(L["drive"], lang), fontsize=8, va="top")
+            ax.text(1899, park[1] - 12_000, history.typo(L["park"], lang), fontsize=8, va="top")
+            ax.plot(mt, color=ORANGE, lw=2.2)
+            ax.plot(ma, color=ORANGE, lw=1.3, ls="--")                 # its last two years are inferred (said in the note)
+            last = mt.index.max()
+            ax.text(last + 2.3, mt.iloc[-1] + 12_000, L["mun_all"], fontsize=8.5, va="center")
+            ax.text(last + 2.3, ma.iloc[-1] - 22_000, L["mun_au"], fontsize=8.5, va="center")
+            ax.text(1985, 420_000, history.typo(L["gap_limits"], lang), fontsize=8, color=MUTED, ha="center", va="center")
+        for x in TICKS:
+            ax.plot([x], [0], marker="|", ms=14, color=INK, mew=1.4, clip_on=False, zorder=5)
+        if limits:
+            ax.text(1899.2, 990_000, history.typo(L["ticks"], lang), fontsize=8, va="top")
+        else:
+            ax.text(1899.2, 1_070_000, history.typo(L["dates"], lang), fontsize=8, va="top")
+        ax.text(*((1957, 30_000) if limits else (1951, 60_000)), L["city"], fontsize=8.5, color=INK, ha="left")
+        if not limits:
+            ax.text(1948, 250_000, L["island"], fontsize=8.5, ha="right", va="top")
+            ax.text(1970, 500_000, history.typo(L["gap"], lang), fontsize=8, color=MUTED, ha="center", va="center")
+            ax.text(1984, 650_000, L["regie"], fontsize=8, color=MUTED, ha="center", va="top")
+            ax.text(1993, 700_000, L["four"], fontsize=8, color=MUTED, ha="center", va="top")
+            ax.text(2011, 1_015_000, L["saaq"], fontsize=8.5, ha="center")
+        ax.set_xlim(1897, 2047 if limits else 2026); ax.set_ylim(0, 1_480_000 if limits else 1_080_000)
+        ax.set_xticks(range(1900, 2021, 10)); thousands(ax, lang)
+        if not limits:                                                  # no enlargement on the figure with the limits
+            ins = ax.inset_axes([0.052, 0.36, 0.30, 0.29])
+            draw(ins, 3)
+            ins.set_xlim(1898, 1926); ins.set_ylim(0, 42_000); ins.set_xticks([1900, 1907, 1915, 1924]); ins.tick_params(labelsize=7.5)
+            ins.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: num(v, lang)))
+            ins.set_title(L["inset"], fontsize=8, loc="left", color=MUTED)
+            for x in TICKS:
+                ins.plot([x], [0], marker="|", ms=9, color=INK, mew=1.2, clip_on=False, zorder=5)
+        if limits:   # the sources of this figure are the open data and the 2023-2024 release: nothing of file 03.06.35334 is drawn
+            history.finish(fig_lib, fig, HERE, "long_record_with_limits", lang, L["title_limits"], L["sub_limits"],
+                           [L["note_limits"]] + L["note_city"] + L["note"][2:], fig_lib.SRC)
+        else:
+            history.finish(fig_lib, fig, HERE, "long_record", lang, L["title"], L["sub"], L["note"], SRC_PUBLISHED)
+print(d.groupby("series").agg(first=("year", "min"), last=("year", "max"), n=("year", "size")).to_string())
+print("parking band", park, "traffic band", drive, "central", central)
