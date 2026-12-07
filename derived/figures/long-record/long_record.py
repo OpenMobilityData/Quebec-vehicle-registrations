@@ -13,13 +13,16 @@
                            never a rate of occupancy or of congestion).
 The segments do NOT count the same thing (registrations or licences issued; vehicles by owner's address; vehicles in
 circulation at the end of the year) and the territories changed: nothing is joined and no gap is filled. The figures
-published for 1961-1976 are registration transactions: they are in the table and are not drawn. Dotted with hollow
-markers: a secondary source (a thesis table citing Québec's statistical yearbook, 1907-1931) and the Régie's report
-of 1990 (1980-1988).
+published for 1961-1976 are registration transactions: they are in the table and are not drawn. The City's rows of
+1907-1923 are from Québec's Annuaire statistique itself (volumes of 1915 to 1924, read on the page: vehicles
+registered by owners domiciled in the City) and are drawn like the City's other years. Dotted with hollow markers: a
+secondary source (the island in 1915-1931, a thesis table that adds up the yearbook's rows) and the Régie's report of
+1990 (1980-1988).
 Reads derived/tables/history_long_record.csv; for the second figure also history_island_series.csv (the
 municipality's lines) and street_space_bounds.csv. Sources, pages and how each was read: history/README.md.
 Run:  ~/.venvs/omd/bin/python derived/figures/long-record/long_record.py"""
 import sys
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -60,9 +63,13 @@ saaq = circ.drop(regie.index)
 four = history.segment(d, "fourwheel")
 tot = isl.island_all_vehicles
 mt, ma = isl.municipality_all_vehicles.dropna(), isl.municipality_automobiles_light_trucks_every_use.dropna()
-first_city = city_t.index.min()
+in_yearbook = d.source.str.contains("Annuaire statistique") & ~thesis          # read in Québec's yearbook itself (the City, 1907-1923)
+yearbook = part("city", in_yearbook)
+assert city_t.empty and not isl_t.empty and not yearbook.empty               # dotted, hollow: the island's thesis rows only
+VOLS = re.search(r"volumes of (\d{4}) to (\d{4})", d[in_yearbook].source.iloc[0]).groups()   # the yearbook's volumes, as the table names them
+first_city = city_o.index.min()
+assert first_city == yearbook.index.min()
 gap = (isl_a.index.max() + 1, circ.index.min() - 1)                          # 1960-1979
-both_t = f"{min(city_t.index.min(), isl_t.index.min())}–{max(city_t.index.max(), isl_t.index.max())}"
 TICKS = (1899.9, 1904.33, 1906.19)                                            # November 1899, May 1, 1904, March 9, 1906
 share = lambda s, k: f"{100 * s.iloc[-1] / MID[k]:.0f}"                        # the last year of a line as a percentage of a midpoint
 
@@ -79,8 +86,8 @@ T = {
         sub="From the first automobile to a million vehicles; several kinds of count, each labelled, none joined",
         sub_limits=f"From the first automobile to more than {num(100_000 * (mt.iloc[-1] // 100_000), 'en')} vehicles; several kinds of count, each labelled, none joined",
         gap_limits=f"{city_a.index.max() + 1}–{mt.index.min() - 1}: no count found\nfor the City or the municipality",
-        dates="November 1899: first automobile in Montréal\nMay 1, 1904: City licence for owners of automobiles\n"
-              f"March 9, 1906: compulsory provincial register\n({num(city_t[first_city], 'en')} vehicles in the City in {first_city})\n"
+        dates="November 21, 1899: first automobile in Montréal\nMay 1, 1904: City licence for owners of automobiles\n"
+              f"March 9, 1906: compulsory provincial register\n({num(city_o[first_city], 'en')} vehicles in the City in {first_city})\n"
               "The first registration in Montréal is not documented\nin the record read.",
         ticks="Ticks on the axis: November 1899, first automobile; May 1904, City licence;\nMarch 1906, compulsory provincial register.",
         city="City of Montréal\nas it then was", island="Island\n(county)",
@@ -110,27 +117,28 @@ T = {
                    f"(to {city_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(city_a)}), "
                    f"and vehicles in circulation at the end of the year (from {mt.index.min()}). The figures published for {yrs(trans)} are registration "
                    "transactions and are not drawn.",
-                   f"The City's territory grew by annexation. Dotted, hollow: {yrs(city_t)} from a table in D. Veilleux's thesis (McGill, 1998) citing "
-                   "Québec's Annuaire statistique, not read at the source. No gap is filled."],
+                   f"The City's territory grew by annexation. The City in {yrs(yearbook)}: Québec's Annuaire statistique (volumes of {VOLS[0]} to {VOLS[1]}), "
+                   "vehicles registered by owners domiciled in the City. No gap is filled."],
         note=["This chart sets side by side figures that do NOT count the same thing: registrations or licences issued "
               f"(to {isl_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(isl_a)}), "
               f"and vehicles in circulation at the end of the year (from {circ.index.min()}; the municipality of Montréal from {mt.index.min()}). The figures published for "
               f"{yrs(trans)} are registration transactions and are not drawn.",
               f"The City's territory grew by annexation, and the municipality of {yrs(mt)} is not the territory of the City of {first_city}–{city_a.index.max()}; no count was found for either "
               "in between. The island's rows are counties as printed (with Île Jésus in 1943–1946). "
-              f"Dotted, hollow: {both_t} from a table in D. Veilleux's thesis (McGill, 1998) citing Québec's Annuaire statistique, not read at the source; "
+              f"The City in {yrs(yearbook)}: Québec's Annuaire statistique (volumes of {VOLS[0]} to {VOLS[1]}), vehicles registered by owners domiciled in the City. "
+              f"Dotted, hollow: the island in {yrs(isl_t)}, from a table in D. Veilleux's thesis (McGill, 1998) that adds up the yearbook's rows; "
               f"{yrs(regie)} the Régie's 1990 report. No gap is filled.",
               "Federal yearly reports: Dominion Bureau of Statistics and Statistics Canada, catalogues 53-201, 53-203, 53-219. Statutes of Québec 1904 c. 30 "
-              "and 1906 c. 13; Gazette municipale de Montréal, April 25, 1904. First automobile: Ville de Montréal, Encyclopédie du MEM; Album universel, "
-              "May 9, 1903 (BAnQ's record). Pages and how each was read: history/README.md."]),
+              "and 1906 c. 13; Gazette municipale de Montréal, April 25, 1904. First automobile: La Patrie, November 22, 1899, p. 1; Album universel, "
+              "May 9, 1903, p. 41. Pages and how each was read: history/README.md."]),
     "fr": dict(
         title=f"Véhicules immatriculés à Montréal, 1899–{circ.index.max()} : le relevé de longue période",
         title_limits=f"Véhicules immatriculés dans la Ville et la municipalité de Montréal, 1899–{mt.index.max()}, avec deux limites hypothétiques",
         sub="De la première automobile au million de véhicules ; plusieurs sortes de dénombrement, chacune indiquée, aucune raccordée",
         sub_limits=f"De la première automobile à plus de {num(100_000 * (mt.iloc[-1] // 100_000), 'fr')} véhicules ; plusieurs sortes de dénombrement, chacune indiquée, aucune raccordée",
         gap_limits=f"{city_a.index.max() + 1}–{mt.index.min() - 1} : aucun dénombrement trouvé\npour la Ville ou la municipalité",
-        dates="Novembre 1899 : première automobile à Montréal\n1er mai 1904 : permis de la Ville pour les propriétaires d’automobiles\n"
-              f"9 mars 1906 : registre provincial obligatoire\n({num(city_t[first_city], 'fr')} véhicules dans la Ville en {first_city})\n"
+        dates="21 novembre 1899 : première automobile à Montréal\n1er mai 1904 : permis de la Ville pour les propriétaires d’automobiles\n"
+              f"9 mars 1906 : registre provincial obligatoire\n({num(city_o[first_city], 'fr')} véhicules dans la Ville en {first_city})\n"
               "La première immatriculation à Montréal n’est pas\ndocumentée dans les sources lues.",
         ticks="Repères sur l’axe : novembre 1899, première automobile ; mai 1904, permis de la Ville ;\nmars 1906, registre provincial obligatoire.",
         city="Ville de Montréal\ntelle qu’elle était alors", island="Île\n(comté)",
@@ -161,27 +169,28 @@ T = {
                    f"(jusqu’en {city_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
                    f"(carrés, {yrs(city_a)}) et véhicules en circulation à la fin de l’année (à partir de {mt.index.min()}). Les chiffres publiés pour {yrs(trans)} sont des "
                    "transactions d’immatriculation et ne sont pas tracés.",
-                   f"Le territoire de la Ville s’est agrandi par annexions. Pointillé, points creux : {yrs(city_t)}, d’après un tableau de la thèse de D. Veilleux "
-                   "(McGill, 1998) citant l’Annuaire statistique du Québec, non lu à la source. Aucun intervalle n’est comblé."],
+                   f"Le territoire de la Ville s’est agrandi par annexions. La Ville en {yrs(yearbook)} : Annuaire statistique du Québec (volumes de {VOLS[0]} à {VOLS[1]}), "
+                   "véhicules immatriculés par des propriétaires domiciliés dans la Ville. Aucun intervalle n’est comblé."],
         note=["Ce graphique met côte à côte des chiffres qui ne comptent PAS la même chose : immatriculations ou permis délivrés "
               f"(jusqu’en {isl_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
               f"(carrés, {yrs(isl_a)}) et véhicules en circulation à la fin de l’année (à partir de {circ.index.min()} ; la municipalité de Montréal à partir de {mt.index.min()}). "
               f"Les chiffres publiés pour {yrs(trans)} sont des transactions d’immatriculation et ne sont pas tracés.",
               f"Le territoire de la Ville s’est agrandi par annexions, et la municipalité de {yrs(mt)} n’est pas le territoire de la Ville de {first_city}–{city_a.index.max()} ; aucun dénombrement "
               "n’a été trouvé pour l’une ou l’autre entre les deux. Les lignes de l’île sont des comtés tels qu’imprimés (avec l’île Jésus en 1943–1946). "
-              f"Pointillé, points creux : {both_t}, d’après un tableau de la thèse de D. Veilleux (McGill, 1998) citant l’Annuaire statistique du Québec, "
-              f"non lu à la source ; {yrs(regie)}, rapport de la Régie (1990). Aucun intervalle n’est comblé.",
+              f"La Ville en {yrs(yearbook)} : Annuaire statistique du Québec (volumes de {VOLS[0]} à {VOLS[1]}), véhicules immatriculés par des propriétaires domiciliés dans la Ville. "
+              f"Pointillé, points creux : l’île en {yrs(isl_t)}, d’après un tableau de la thèse de D. Veilleux (McGill, 1998) qui additionne les lignes de l’annuaire ; "
+              f"{yrs(regie)}, rapport de la Régie (1990). Aucun intervalle n’est comblé.",
               "Rapports annuels fédéraux : Bureau fédéral de la statistique et Statistique Canada, catalogues 53-201, 53-203, 53-219. Statuts du Québec 1904, "
-              "chap. 30, et 1906, chap. 13 ; Gazette municipale de Montréal, 25 avril 1904. Première automobile : Ville de Montréal, Encyclopédie du MEM ; "
-              "Album universel, 9 mai 1903 (notice de BAnQ). Pages et mode de lecture de chaque source : history/README.md."]),
+              "chap. 30, et 1906, chap. 13 ; Gazette municipale de Montréal, 25 avril 1904. Première automobile : La Patrie, 22 novembre 1899, p. 1 ; "
+              "Album universel, 9 mai 1903, p. 41. Pages et mode de lecture de chaque source : history/README.md."]),
 }
 
 
 def draw(a, ms, with_island=True):
     hollow = dict(lw=1.4, ls=(0, (1, 1.2)), marker="o", mfc=SURFACE, ms=ms)
     for (sec, add, rest), col in (((city_t, city_a, city_o), ORANGE), ((isl_t, isl_a, isl_o), BLUE))[:2 if with_island else 1]:
-        a.plot(sec, color=col, **hollow)                                # secondary source
-        a.plot(rest, color=col, lw=1.6, marker="o", ms=ms)             # registrations or licences issued
+        a.plot(sec, color=col, **hollow)                                # secondary source (the island's thesis rows; none for the City)
+        a.plot(rest, color=col, lw=1.6, marker="o", ms=ms)             # registrations or licences issued (the City from 1907: the yearbook's pages)
         a.plot(add, color=col, lw=1.6, marker="s", ms=ms)              # vehicles by owner's address
 
 

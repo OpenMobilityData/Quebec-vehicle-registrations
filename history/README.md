@@ -12,6 +12,10 @@ the text in the note (sections « The island of Montréal, 1980–2025 », « Pe
 The sources are publications of public bodies and one doctoral thesis. They
 are named here with a link where one exists; **their files are not reproduced
 in this repository.** The tables were assembled from them on December 6, 2026.
+On December 7, 2026 two sets of rows of the long record were taken from their
+primary pages, read that day: the City's rows of 1907–1923 and the registration
+figures of 1965–1971 (see « The long record » and « Rows revised on December 7,
+2026 »).
 
 ## Two territories, never mixed
 
@@ -30,9 +34,9 @@ No figure of one is used for the other.
 
 | In this file | In the tables' `status` column | Meaning |
 |---|---|---|
-| read on the page | `Claude` | read on the page image, in the born-digital text or in the cells of the file, on December 6, 2026 |
+| read on the page | `Claude` | read on the page image, in the born-digital text or in the cells of the file, on December 6, 2026 (the yearbook's pages of 1907–1923 and the registrar's table of 1965–1971: on December 7, 2026) |
 | read on the scanned page by eye | `reader` | read by eye on a rendered image of a scanned page, in a separate reading pass, and not read a second time; the scans' text layers were too poor to confirm these figures by program |
-| secondary source | `Claude (thesis page)` | a table in a thesis that cites the original publication; the thesis page was read, the original was not reached |
+| secondary source | `Claude (thesis page)` | a table in a thesis that cites the original publication; the thesis page was read. Since December 7, 2026 only the island's rows of 1915–1931 have this status: the thesis adds up rows of the original publication, and its sums were re-added on the original's pages for 1915 and 1923 only |
 
 The readings were made by Claude (Anthropic), which wrote this repository's
 code under the author's direction; a figure was entered only from the page or
@@ -164,14 +168,15 @@ is joined and no gap is filled.
 
 | Series in the table | Years | What is counted | Source | Read |
 |---|---|---|---|---|
-| `city` | 1907–1923 | motor vehicles registered in the City of Montréal (some farm tractors to 1918) | D. Veilleux, PhD thesis, McGill University, 1998, Tableau 2.2, p. 120, citing « Québec, Annuaire statistique » (<https://escholarship.mcgill.ca/concern/theses/cv43nz905>) | secondary source: the thesis page was read; the yearbook was not reached |
-| `island` | 1915–1931 | the same table: cities, towns or counties of the island as the yearbook grouped them (the territory varies) | the same | secondary source |
+| `city` | 1907–1923 | motor vehicles registered in the year by owners domiciled in the City of Montréal (the 1915 volume, p. 538: « par des propriétaires ayant leur domicile »), trucks and motorcycles included, farm tractors included where the table has them (2 in 1919, 3 in 1922, 6 in 1923) | Québec, Bureau des statistiques, « Annuaire statistique », volumes of 1915 to 1924, on BAnQ numérique (volumes and pages below) | read on the page, December 7, 2026 |
+| `island` | 1915–1931 | cities, towns or counties of the island as the yearbook grouped them (the territory varies): the thesis's sums of the yearbook's rows, farm tractors left out where it could | D. Veilleux, PhD thesis, McGill University, 1998, Tableau 2.2, p. 120, citing « Québec, Annuaire statistique » (<https://escholarship.mcgill.ca/concern/theses/cv43nz905>) | secondary source: the thesis page was read; the sums of 1915 and 1923 were re-added on the yearbook's pages, those of 1916–1922 were not, and the volumes of 1925 to 1960 were not opened |
 | `city` | 1924–1944 | registrations as compiled by the province; the headings vary (1928–1929 « passenger cars »; 1936 with trailers; 1939–1944 sums with trailers) | Dominion Bureau of Statistics, « The Highway, the Motor Vehicle and the Tourist in Canada » (1924–1927) and « The Highway and the Motor Vehicle in Canada » (1928–1944), catalogue 53-201, table of registrations by cities or municipalities (<https://publications.gc.ca/site/eng/9.843811/publication.html>, <https://publications.gc.ca/site/eng/9.817942/publication.html>) | read on the scanned page by eye |
 | `city` | 1945–1953 | licences issued, by issuing office (1945: a sum of three columns, trailers included) | Dominion Bureau of Statistics, « The Motor Vehicle in Canada », catalogue 53-203, Table 4 (<https://publications.gc.ca/site/eng/9.818005/publication.html>) | read on the scanned page by eye |
 | `island` | 1941–1946 | county rows; with Île Jésus in 1943–1946; sums with trailers where no total is printed | catalogues 53-201 and 53-203 | read on the scanned page by eye |
 | `island` | 1947–1956 | licences issued by issuing office, counties of the island (1947–1948: Hochelaga and Jacques-Cartier) | catalogue 53-203, Table 4 | read on the scanned page by eye |
 | `city`, `island` | 1957–1959 | vehicles by the owner's home address (a private list company) | catalogue 53-203, Table 4 | read on the scanned page by eye |
-| `transactions` | 1961–1976 | « Metropolitan », « Island » or « Islands »: registration transactions, by owner's address to 1963, by issuing office from 1964, registrations issued by mail left out from 1969, trailers included; 1968 estimated; 1970 not legible. **In the table, not drawn** | Dominion Bureau of Statistics, then Statistics Canada, « The Motor Vehicle, Part III, Registrations », catalogue 53-219 (<https://publications.gc.ca/site/eng/9.818515/publication.html>, <https://publications.gc.ca/site/eng/9.818517/publication.html>) | read on the scanned page by eye |
+| `transactions` | 1961–1964, 1972–1976 | « Metropolitan », « Island » or « Islands »: registration transactions, by owner's address to 1963, by issuing office from 1964, trailers included. **In the table, not drawn** | Dominion Bureau of Statistics, then Statistics Canada, « The Motor Vehicle, Part III, Registrations », catalogue 53-219 (<https://publications.gc.ca/site/eng/9.818515/publication.html>, <https://publications.gc.ca/site/eng/9.818517/publication.html>) | read on the scanned page by eye |
+| `transactions` | 1965–1971 | row « Montréal (l'archipel) » (1965), then « Montréal "Les Iles" »: registrations issued in the calendar year at the offices, trailers, snowmobiles and farm tractors included; from 1968 the plates issued by mail are a separate line, not shared among counties (428,498 in 1968). The reports do not define « l'archipel » or « Les Iles »; the name, and the absence of any row for Laval or Île Jésus in the lists of counties (read by eye on the scanned pages), point to more than the island of Montréal. **In the table, not drawn** | the registrar's own table: annual reports of the ministère des Transports et Communications (1964-65 to 1969) and of the ministère des Transports (1970 and 1971-72), chapter « Bureau des véhicules automobiles », table « Immatriculation (par comté) des véhicules automobiles » (the ministry's digital library: <http://www.bv.transports.gouv.qc.ca/per/1161046/>, <http://www.bv.transports.gouv.qc.ca/per/0575911/>) | 1965, 1967, 1968, 1969 and 1970 read on the page, December 7, 2026; 1966 and 1971 read on the scanned page by eye |
 | `circulation` | 1980–1988 | vehicles in circulation at the end of December, region of Montréal, total | Régie, 1990, Tableau 31 (above) | read on the page |
 | `fourwheel` | 1992–1997 | vehicles in circulation, Communauté urbaine de Montréal: automobiles, trucks and buses | Statistics Canada, 53-219, Table 2 (above) | as above |
 | `circulation` | 1998–2025 | vehicles authorized to circulate on December 31, island (region 06), all vehicles | the SAAQ's series of `history_island_series.csv` | as above |
@@ -184,12 +189,73 @@ Nothing was found in the reports of 1924–1944 on how a vehicle is assigned to 
 city or on the date in the year. The City's territory grew by annexation over
 these years.
 
+### Rows revised on December 7, 2026
+
+**The City, 1907–1923: Québec's « Annuaire statistique » itself.** Until
+December 7, 2026 these rows came from the thesis table (a secondary source).
+They now come from the yearbook's own pages, read on BAnQ numérique that day,
+one record a volume (`https://numerique.banq.qc.ca/patrimoine/details/52327/<id>`):
+
+| Year of the count | Volume (record id) | Page | Figure for the City of Montréal |
+|---|---|---|---|
+| 1907–1914 | 1915 ([4782850](https://numerique.banq.qc.ca/patrimoine/details/52327/4782850)) | p. 539; the definition on p. 538 | 162, 210, 306, 489, 1,234, 2,260, 3,328, 3,931 |
+| 1915 | 1916 ([4782851](https://numerique.banq.qc.ca/patrimoine/details/52327/4782851)) | p. 484 | 4,035 |
+| 1916 | 1917 ([4782852](https://numerique.banq.qc.ca/patrimoine/details/52327/4782852)) | p. 433 | 5,491 |
+| 1917 | 1918 ([4782853](https://numerique.banq.qc.ca/patrimoine/details/52327/4782853)) | PDF p. 456 | 6,859 |
+| 1918 | 1919 ([4782854](https://numerique.banq.qc.ca/patrimoine/details/52327/4782854)) | PDF p. 471 | 9,167 |
+| 1919 | 1920 ([4782855](https://numerique.banq.qc.ca/patrimoine/details/52327/4782855)) | p. 381 | 11,256, of which 2 farm tractors |
+| 1920 | 1921 ([4782856](https://numerique.banq.qc.ca/patrimoine/details/52327/4782856)) | p. 400 | 13,550 |
+| 1921 | 1922 ([4782857](https://numerique.banq.qc.ca/patrimoine/details/52327/4782857)) | p. 278 | 19,032 |
+| 1922 | 1923 ([4782858](https://numerique.banq.qc.ca/patrimoine/details/52327/4782858)) | p. 338 | 21,764, of which 3 tractors |
+| 1923 | 1924 ([4782859](https://numerique.banq.qc.ca/patrimoine/details/52327/4782859)) | p. 392 | 25,997, of which 6 tractors |
+
+The 1915 volume says of its table (p. 538): « Le tableau II fait connaître le
+nombre d'automobiles enregistrés par des propriétaires ayant leur domicile dans
+les 25 cités et villes les plus populeuses de la province de Québec, depuis
+1907 »: a vehicle is placed by its owner's domicile. A note on the same page
+names the director of the Bureau des automobiles, Département du Trésor, as the
+source of the figures of its Tableau I (the province). The tables are titled
+« automobiles » or « véhicules-moteurs »; the breakdowns by kind that were read
+(1915 and 1923) include trucks and motorcycles.
+
+One figure was printed and later replaced: the 1917 volume's table « depuis
+1907 » prints 7,403 for Montréal in 1916, where its own table by kind of
+vehicle (p. 433) and the volumes of 1919 and 1922 print 5,491. The row is
+5,491.
+
+Three values changed with the source: 1919 is 11,256 (the thesis table prints
+11,254), 1922 is 21,764 (21,761) and 1923 is 25,997 (25,991). The yearbook's
+totals include 2, 3 and 6 farm tractors, which the thesis table leaves out. The
+other fourteen years are the same in both. On the charts these years are now
+drawn like the City's other years (solid line, filled markers).
+
+**The island, 1915–1931: unchanged.** The values and the source are the thesis
+table's, which adds up the yearbook's rows for the island's cities and towns.
+Its sums of 1915 (5,109) and 1923 (29,589) were re-added on the yearbook's
+pages on December 7, 2026 and give the thesis's figures (1915: the rows of the
+island's cities and towns that were read; 1923: the island's five cities, less
+11 tractors); the sums of 1916–1922 were not re-added. These rows stay a
+secondary source, drawn dotted with hollow markers.
+
+**Registrations issued, 1965–1971: the registrar's own table.** Until December
+7, 2026 these rows came from the federal reports (catalogue 53-219), which
+print « 780,000 », « Estimated », for 1968 and are not legible for 1970 in the
+scan read. They now come from the table by county of the ministry's annual
+reports (above): 608,460 (1965), 596,246 (1966), 737,557 (1967), 446,403
+(1968), 476,243 (1969), 509,269 (1970), 557,324 (1971). The federal reports
+print the same figures for 1965, 1966, 1967, 1969 and 1971. From 1968 the
+plates issued by mail are a separate line of the registrar's table, not shared
+among counties (428,498 in 1968). These are registrations issued, not a count
+of vehicles, for a territory the reports do not define; they stay in the table
+and are not drawn.
+
 ### The three dates marked on the charts
 
 | Date | What | Source | Read |
 |---|---|---|---|
-| November 1899 | The first automobile in Montréal (a steam car by this account; « mue par la gazoline » in an account quoted by Bussière 1989 from J.-P. Dagenais, *L'Ironie du char*, 1982, p. 68) | Ville de Montréal, MEM – Centre des mémoires montréalaises, « Encyclopédie du MEM », article « Ucal-Henri Dandurand » (December 11, 2015): « en cette fin de novembre 1899 »; the page cites no source (<https://ville.montreal.qc.ca/memoiresdesmontrealais/ucal-henri-dandurand>) | a secondary source, read as text |
-| the day, November 21, 1899 | in print three and a half years after the event | Bibliothèque et Archives nationales du Québec (BAnQ numérique), record of an illustration in *Album universel*, vol. 20, no 54 (May 9, 1903), p. 41, catalogued under the title « Vue du premier automobile inauguré dans les principales rues de Montréal, le 21 novembre 1899, par M. U.-H. Dandurand, accompagné du maire Préfontaine » | the catalogue record was read; the title is BAnQ's. No report of 1899 was read |
+| November 21, 1899 | The first automobile in Montréal's streets, reported the next day: « Hier après-midi, le premier automobile est passé par nos rues principales »; the machine « n'est pas mue par l'électricité »; « La force motrice est la vapeur générée par la gazoline » (a steam car whose steam was raised with gasoline). The report names neither the driver nor the make | *La Patrie*, Wednesday, November 22, 1899, p. 1, « L'automobilisme — Première expérience du véhicule à Montréal — La voiture sans cheval a fait son apparition à Montréal » (BAnQ numérique, <https://numerique.banq.qc.ca/patrimoine/details/52327/4313361>) | read on the page, December 7, 2026 |
+| the same event in later accounts | a steam car by the City museum's account; « mue par la gazoline » in an account quoted by Bussière 1989 from J.-P. Dagenais, *L'Ironie du char*, 1982, p. 68: each gives half of the 1899 report | Ville de Montréal, MEM – Centre des mémoires montréalaises, « Encyclopédie du MEM », article « Ucal-Henri Dandurand » (December 11, 2015): « en cette fin de novembre 1899 »; the page cites no source (<https://ville.montreal.qc.ca/memoiresdesmontrealais/ucal-henri-dandurand>) | a secondary source, read as text |
+| the same day, in print again in 1903 | « C'était le 21 novembre 1899 », with the names of U.-H. Dandurand and mayor Préfontaine | *Album universel*, vol. 20, no 54 (May 9, 1903), p. 41, « Les progrès de l'automobilisme » (Canadiana, <https://www.canadiana.ca/view/oocihm.8_06344_56/18>); Bibliothèque et Archives nationales du Québec catalogues its illustration under the title « Vue du premier automobile inauguré dans les principales rues de Montréal, le 21 novembre 1899, par M. U.-H. Dandurand, accompagné du maire Préfontaine » | the top of the page's left column read on the page (a soft scan), December 7, 2026; BAnQ's catalogue record read on December 6, 2026 |
 | May 1, 1904 | A by-law of the City of Montréal amending by-law No. 236 requires a licence of « Proprietors of automobiles or other similar vehicles »; « This by-law shall come into force on the first day of May next » | Gazette municipale de Montréal / The Municipal Gazette of Montreal, No. 12 (April 25, 1904), pp. 268–275 (<https://www.canadiana.ca/view/oocihm.8_06865_12>) | read on the scanned page by eye (pp. 268, 269, 271, 274, 275). The pages show a licence and a fee, not a register or a number |
 | May 31, 1904 | Québec's first act on automobiles has no registration provision | 4 Éd. VII, chap. 30, « Loi concernant les automobiles » (<https://recherchedocumentaire.assnat.qc.ca/DocumentPublique/Publique/Lois_annuelles_du_Qc/1904%20%284%20EdVII%29/1904_chap._030_fr.pdf>) | p. 60 read on the scanned page by eye; p. 61 from the text layer |
 | March 9, 1906 | Registration made compulsory with the provincial treasurer, who is to « enregistrer ce véhicule-moteur dans un livre tenu à cette fin dans le département, et lui assigner un numéro distinct » (s. 3); municipal by-laws on registration or numbering annulled (s. 31) | 6 Éd. VII, chap. 13, « Loi concernant les véhicules-moteurs » (<https://recherchedocumentaire.assnat.qc.ca/DocumentPublique/Publique/Lois_annuelles_du_Qc/1906%20%286%20EdVII%29/1906_chap._013_fr.pdf>) | read on the scanned page by eye (pp. 76, 83, 84) |
@@ -207,21 +273,24 @@ register entry, certificate or official statement of a first registration
 - **Automobiles and light trucks separately before 1998:** not found.
 - **1960–1979:** no count of registered vehicles was found in the sources read (household travel surveys give the island's automobiles for 1970 and 1978: see « Earlier work »); the figures published are registration
   transactions.
-- **1907–1923 at the source:** Québec's statistical yearbook, which the thesis
-  cites, was not reached.
+- **Québec's statistical yearbook, what remains:** the City's rows of
+  1907–1923 were read in the volumes of 1915 to 1924 (above). The island's
+  sums of 1916–1922 were not re-added on the yearbook's pages, and the volumes
+  of 1925 to 1960 were not opened.
 - **1904–1905:** the number of licences the City issued to owners of
   automobiles was not found.
-- **The first automobile:** no report of 1899 was read; the accounts read give
-  the month, and the day is in print in 1903.
+- **The first automobile:** one report of 1899 was read (*La Patrie*, November
+  22, 1899, p. 1); it names neither the driver nor the make. The other
+  Montréal dailies of those days were not read.
 
 ## Earlier work
 
 Yves Bussière, « L'automobile et l'expansion des banlieues : le cas de Montréal,
 1901-2001 », *Urban History Review / Revue d'histoire urbaine*, vol. 18, no 2
 (October 1989), pp. 159–165 ([Érudit](https://www.erudit.org/en/journals/uhr/1989-v18-n2-uhr0767/1017753ar/),
-DOI 10.7202/1017753ar). Read in part by eye on the page images on December 7,
-2026: its Tableaux 2, 3 and 5 and its notes; not read: pp. 159 and 164 and
-parts of pp. 162, 163 and 165. Its figures for the island are in
+DOI 10.7202/1017753ar). Read by eye on the page images on December 7, 2026,
+in two sittings; not read: the publisher's cover page and parts of the text of
+p. 165. Its figures for the island are in
 `derived/tables/history_prior_work.csv`:
 
 - 1911–1951, automobiles on the island: **estimates**, Québec's ratio of
@@ -236,6 +305,18 @@ Its series for the province (1910–1980) is taken from Gouvernement du Québec,
 *Rapport du groupe de travail sur l'urbanisation* (1979), p. 224, not read here.
 The record of this folder is of another kind: counts of registrations found in
 official publications, none joined.
+
+Yves Bussière and Yves Dallaire, « Étalement urbain et motorisation : où se
+situe Montréal par rapport à d'autres agglomérations ? », *Cahiers de
+géographie du Québec*, vol. 38, no 105 (December 1994), pp. 327–343
+(DOI 10.7202/022453ar, Érudit). Read by eye on the page images on December 7,
+2026 (its Tableaux 1, 6 and 11 and the text around them; the employment and
+trip tables at page scale only). It prints no count of vehicles. Its Tableau 6
+gives automobiles per person for « Montréal (CUM) »: 0,22 (1960), 0,24 (1970),
+0,32 (1980), with « Bussière, 1989 » as the source for Montréal; its Tableau
+11 gives 0,32 (1982) and 0,37 (1987), from the 1989 article and the
+origin-destination surveys of 1982 and 1987. Rates from household surveys and
+from the earlier article: not registrations, not in the tables, not drawn.
 
 ## A fleet in the island's count of 2021 and 2022
 
@@ -278,7 +359,8 @@ the tested series.
 
 ## Wording kept in the tables
 
-The six `history_` files are copied as they were assembled. A few words in
+The six `history_` files are copied as they were assembled
+(`history_long_record.csv` as revised on December 7, 2026). A few words in
 them refer to the working record: in `history_tests_island.txt`, « SCOPE.md,
 section 5 » is the rule set out above and « our files » are this repository's
 Parquet files of the open data and of the release 03.06.34729; in
