@@ -50,11 +50,11 @@ def thousands(ax, lang):
     ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: num(v, lang)))
 
 
-def finish(fig, here, stem, lang, title, subtitle, note, bottom=0.2, src=None):
+def finish(fig, here, stem, lang, title, subtitle, note, bottom=0.2, src=None, right=0.97):
     fig.text(0.012, 0.975, title, fontsize=13, fontweight="bold", va="top")
     fig.text(0.012, 0.915, subtitle, fontsize=10, color=MUTED, va="top")
     fig.text(0.012, 0.012, note + "\n" + (src or SRC)[lang], fontsize=7.5, color=MUTED, va="bottom", wrap=True)
-    fig.subplots_adjust(top=0.82, bottom=bottom, left=0.07, right=0.97)
+    fig.subplots_adjust(top=0.82, bottom=bottom, left=0.07, right=right)
     for ext in ("png", "svg"):
         fig.savefig(Path(here) / f"{stem}_{lang}.{ext}", dpi=200)
     plt.close(fig)

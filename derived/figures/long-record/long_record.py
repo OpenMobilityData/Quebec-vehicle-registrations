@@ -7,7 +7,9 @@
                            NOT drawn in this figure and it has no enlargement (ruling of December 6, 2026): the bands
                            are the municipality's. Vehicles registered in the island's other towns, and beyond, are
                            also driven and parked in the municipality, in numbers not measured here. The bands are
-                           never measurements of parking or congestion.
+                           never measurements of parking or congestion. Two scales at the right give the same
+                           counts as a percentage of the midpoint of each band (a share of a hypothetical limit,
+                           never a rate of occupancy or of congestion).
 The segments do NOT count the same thing (registrations or licences issued; vehicles by owner's address; vehicles in
 circulation at the end of the year) and the territories changed: nothing is joined and no gap is filled. The figures
 published for 1961-1976 are registration transactions: they are in the table and are not drawn. Dotted with hollow
@@ -33,6 +35,7 @@ b = pd.read_csv(paths.TABLES / "street_space_bounds.csv").set_index("quantity").
 park = (b["parking bound: vehicles at 6.0 m each"], b["parking bound: vehicles at 5.0 m each"])
 drive = (b["driving bound: vehicles at 8.0 m each"], b["driving bound: vehicles at 6.0 m each"])
 central = b["parking bound: vehicles at 5.37 m each"]
+MID = (sum(park) / 2, sum(drive) / 2)                                         # the midpoint of each band: the 100 % of the two right-hand scales
 
 thesis = d.status.str.contains("thesis")
 address = d.what_is_counted.str.startswith("vehicles by owner's home address")
@@ -60,6 +63,7 @@ first_city = city_t.index.min()
 gap = (isl_a.index.max() + 1, circ.index.min() - 1)                          # 1960-1979
 both_t = f"{min(city_t.index.min(), isl_t.index.min())}–{max(city_t.index.max(), isl_t.index.max())}"
 TICKS = (1899.9, 1904.33, 1906.19)                                            # November 1899, May 1, 1904, March 9, 1906
+share = lambda s, k: f"{100 * s.iloc[-1] / MID[k]:.0f}"                        # the last year of a line as a percentage of a midpoint
 
 
 def mil(v, lang):
@@ -87,7 +91,11 @@ T = {
         park=f"Hypothetical parking limit, municipality of Montréal, today's streets: {mil(park[0], 'en')} to {mil(park[1], 'en')} million vehicles\n"
              "(every legal metre of curb used, 6 to 5 m a vehicle)",
         mun_all="Municipality, all vehicles",
-        mun_au="Municipality, automobiles\nand light trucks",
+        mun_au="Municipality, automobiles and light trucks",
+        pct=("% of parking\nmidpoint", "% of traffic\nmidpoint"),
+        note_pct=f"Right-hand scales: the same counts as a percentage of the midpoint of each band (dashed lines: parking {mil(MID[0], 'en')} million, traffic "
+                 f"{mil(MID[1], 'en')} million); a share of a hypothetical limit, never a rate of occupancy or of congestion. In {mt.index.max()} the municipality's "
+                 f"vehicles are {share(mt, 0)} % and {share(mt, 1)} % of them, its automobiles and light trucks (inferred) {share(ma, 0)} % and {share(ma, 1)} %.",
         note_limits="The two bands are HYPOTHETICAL limits for the municipality of Montréal on today's streets, never measurements of parking or "
                     f"congestion. They are computed for the municipality's streets: read them first against its lines (orange, from {mt.index.min()}). "
                     "Vehicles registered in the island's other towns, and beyond, are also driven and parked in the municipality, in numbers not measured here. "
@@ -130,8 +138,12 @@ T = {
               "(chaque voie de circulation pleine, pare-chocs contre pare-chocs, 8 à 6 m par véhicule)",
         park=f"Limite hypothétique de stationnement, municipalité de Montréal, rues d’aujourd’hui : {mil(park[0], 'fr')} à {mil(park[1], 'fr')} million de véhicules\n"
              "(chaque mètre de bordure permis occupé, 6 à 5 m par véhicule)",
-        mun_all="Municipalité, tous véhicules",
-        mun_au="Municipalité, automobiles\net camions légers",
+        mun_all="Municipalité, tous les véhicules",
+        mun_au="Municipalité, automobiles et camions légers",
+        pct=("% du milieu,\nstationnement", "% du milieu,\ncirculation"),
+        note_pct=f"Échelles de droite : les mêmes nombres en pourcentage du milieu de chaque bande (lignes tiretées : stationnement {mil(MID[0], 'fr')} million, "
+                 f"circulation {mil(MID[1], 'fr')} million) ; une part d’une limite hypothétique, jamais un taux d’occupation ni de congestion. En {mt.index.max()}, "
+                 f"les véhicules de la municipalité en représentent {share(mt, 0)} % et {share(mt, 1)} %, ses automobiles et camions légers (inférés) {share(ma, 0)} % et {share(ma, 1)} %.",
         note_limits="Les deux bandes sont des limites HYPOTHÉTIQUES pour la municipalité de Montréal sur les rues d’aujourd’hui, jamais des mesures du "
                     f"stationnement ou de la congestion. Elles sont calculées pour les rues de la municipalité : les lire d’abord en regard de ses courbes (orange, à partir de {mt.index.min()}). "
                     "Des véhicules immatriculés dans les autres villes de l’île, et au-delà, circulent et stationnent aussi dans la municipalité, en nombres non mesurés ici. "
@@ -185,8 +197,18 @@ for limits in (False, True):
             ax.plot(mt, color=ORANGE, lw=2.2)
             ax.plot(ma, color=ORANGE, lw=1.3, ls="--")                 # its last two years are inferred (said in the note)
             last = mt.index.max()
-            ax.text(last + 2.3, mt.iloc[-1] + 12_000, L["mun_all"], fontsize=8.5, va="center")
-            ax.text(last + 2.3, ma.iloc[-1] - 22_000, L["mun_au"], fontsize=8.5, va="center")
+            ax.text(last + 1, mt.max() + 22_000, L["mun_all"], fontsize=8.5, va="bottom", ha="right")
+            ax.text(last + 1, ma.iloc[0] - 22_000, L["mun_au"], fontsize=8.5, va="top", ha="right")
+            for k, (ref, col) in enumerate(zip(MID, (YELLOW, VIOLET))):   # the same counts as a percentage of each band's midpoint
+                x = 1.0 + 0.095 * k
+                sec = ax.secondary_yaxis(x, functions=(lambda v, r=ref: 100 * v / r, lambda q, r=ref: q * r / 100))
+                sec.set_yticks(range(0, 121, 20))
+                sec.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:.0f} %"))
+                sec.tick_params(labelsize=8.5, length=3, color=col, pad=2)
+                sec.spines["right"].set_visible(True); sec.spines["right"].set_color(col); sec.spines["right"].set_linewidth(2.2)
+                sec.spines["right"].set_bounds(0, 120)
+                ax.text(x + 0.004, 1.035, L["pct"][k], transform=ax.transAxes, fontsize=7.5, color=MUTED, ha="left", va="bottom")
+                ax.plot([0.72, 1.0], [ref, ref], transform=ax.get_yaxis_transform(), color=col, lw=1.1, ls=(0, (5, 3)), zorder=1)
             ax.text(1985, 420_000, history.typo(L["gap_limits"], lang), fontsize=8, color=MUTED, ha="center", va="center")
         for x in TICKS:
             ax.plot([x], [0], marker="|", ms=14, color=INK, mew=1.4, clip_on=False, zorder=5)
@@ -201,7 +223,7 @@ for limits in (False, True):
             ax.text(1984, 650_000, L["regie"], fontsize=8, color=MUTED, ha="center", va="top")
             ax.text(1993, 700_000, L["four"], fontsize=8, color=MUTED, ha="center", va="top")
             ax.text(2011, 1_015_000, L["saaq"], fontsize=8.5, ha="center")
-        ax.set_xlim(1897, 2047 if limits else 2026); ax.set_ylim(0, 1_480_000 if limits else 1_080_000)
+        ax.set_xlim(1897, 2030 if limits else 2026); ax.set_ylim(0, 1_480_000 if limits else 1_080_000)
         ax.set_xticks(range(1900, 2021, 10)); thousands(ax, lang)
         if not limits:                                                  # no enlargement on the figure with the limits
             ins = ax.inset_axes([0.052, 0.36, 0.30, 0.29])
@@ -213,7 +235,7 @@ for limits in (False, True):
                 ins.plot([x], [0], marker="|", ms=9, color=INK, mew=1.2, clip_on=False, zorder=5)
         if limits:   # the sources of this figure are the open data and the 2023-2024 release: nothing of file 03.06.35334 is drawn
             history.finish(fig_lib, fig, HERE, "long_record_with_limits", lang, L["title_limits"], L["sub_limits"],
-                           [L["note_limits"]] + L["note_city"] + L["note"][2:], fig_lib.SRC)
+                           [L["note_limits"], L["note_pct"]] + L["note_city"] + L["note"][2:], fig_lib.SRC, right=0.845)
         else:
             history.finish(fig_lib, fig, HERE, "long_record", lang, L["title"], L["sub"], L["note"], SRC_PUBLISHED)
 print(d.groupby("series").agg(first=("year", "min"), last=("year", "max"), n=("year", "size")).to_string())

@@ -157,13 +157,13 @@ def wrap(paragraphs, lang, width):
     return "\n".join(textwrap.fill(typo(p, lang), width=width, break_long_words=False, break_on_hyphens=False) for p in paragraphs)
 
 
-def finish(fig_lib, fig, here, stem, lang, title, subtitle, paragraphs, src, width=205, pad=0.085):
+def finish(fig_lib, fig, here, stem, lang, title, subtitle, paragraphs, src, width=205, pad=0.085, right=0.97):
     """fig_lib.finish with the note wrapped here (so that no line reaches the edge) and the bottom margin set from the
     number of lines. `src` is one of fig_lib's source dictionaries."""
     note, source = wrap(paragraphs, lang, width), wrap([src[lang]], lang, width)
     lines = note.count("\n") + source.count("\n") + 2
     bottom = pad + lines * (7.5 * 1.22 / 72) / fig.get_figheight()
-    fig_lib.finish(fig, here, stem, lang, typo(title, lang), typo(subtitle, lang), note, bottom=bottom, src={lang: source})
+    fig_lib.finish(fig, here, stem, lang, typo(title, lang), typo(subtitle, lang), note, bottom=bottom, src={lang: source}, right=right)
 
 
 if __name__ == "__main__":

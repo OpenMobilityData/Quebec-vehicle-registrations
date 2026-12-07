@@ -240,7 +240,9 @@ Where those vehicles went is not established. In the files released for 2023 and
   Montréal on today's streets: that chart draws the City of Montréal as it
   then was (to 1958) and the municipality (from 2011) only, without the
   island's series and without the enlargement of the first years (ruling of
-  December 6, 2026). Vehicles registered in the island's other towns, and beyond, are also
+  December 6, 2026). Two scales at its right give the same counts as a
+  percentage of the midpoint of each band: a share of a hypothetical limit,
+  never a rate of occupancy or of congestion. Vehicles registered in the island's other towns, and beyond, are also
   driven and parked in the municipality, in numbers not measured here. The
   bands are never measurements of parking or of congestion.
 
