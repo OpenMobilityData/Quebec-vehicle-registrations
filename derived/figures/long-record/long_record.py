@@ -14,10 +14,14 @@
 The segments do NOT count the same thing (registrations or licences issued; vehicles by owner's address; vehicles in
 circulation at the end of the year) and the territories changed: nothing is joined and no gap is filled. The figures
 published for 1961-1976 are registration transactions: they are in the table and are not drawn. The City's rows of
-1907-1923 are from Québec's Annuaire statistique itself (volumes of 1915 to 1924, read on the page: vehicles
-registered by owners domiciled in the City) and are drawn like the City's other years. Dotted with hollow markers: a
-secondary source (the island in 1915-1931, a thesis table that adds up the yearbook's rows) and the Régie's report of
-1990 (1980-1988).
+1907-1938 are from Québec's Annuaire statistique itself (volumes of 1915 to 1939: 1907-1923, vehicles registered by
+owners domiciled in the City; 1924-1938, the yearbook's table by city) and are drawn like the City's other years.
+The island's rows of 1932-1938 are sums of the yearbook's rows for the island's cities, towns and rural
+municipalities, made for this record: a primary source, drawn solid with filled circles like the island's rows of
+1941-1956, as a line of their own (no line joins 1931 to 1932 or 1938 to 1941: 1939 and 1940 have no island figure).
+Dotted with hollow markers: a secondary source (the island in 1915-1931, a thesis table that adds up the yearbook's
+rows) and the Régie's report of 1990 (1980-1988). How each row was read (on the page, or by eye by a reader) is in
+the table's status column and in history/README.md.
 Reads derived/tables/history_long_record.csv; for the second figure also history_island_series.csv (the
 municipality's lines) and street_space_bounds.csv. Sources, pages and how each was read: history/README.md.
 Run:  ~/.venvs/omd/bin/python derived/figures/long-record/long_record.py"""
@@ -54,8 +58,14 @@ def yrs(s):
     return f"{s.index.min()}–{s.index.max()}"
 
 
+# Read in Québec's Annuaire statistique itself (not through the thesis): the City in 1907-1938 and the island's sums of 1932-1938.
+in_yearbook = d.source.str.contains("Annuaire statistique") & ~thesis
+domiciled = in_yearbook & d.what_is_counted.str.contains("by owners domiciled in the City")      # the definition printed in the 1915 volume
+by_city = in_yearbook & d.what_is_counted.str.contains("the yearbook's table by city")           # the later volumes: no such definition printed
 city_t, city_a, city_o = part("city", thesis), part("city", address), part("city", ~thesis & ~address)
-isl_t, isl_a, isl_o = part("island", thesis), part("island", address), part("island", ~thesis & ~address)
+isl_t, isl_a = part("island", thesis), part("island", address)
+isl_y = part("island", in_yearbook)                                         # the island's sums of the yearbook's rows, made for this record
+isl_o = part("island", ~thesis & ~address & ~in_yearbook)                   # the federal reports' county rows
 trans = history.segment(d, "transactions")
 circ = history.segment(d, "circulation")
 regie = d[(d.series == "circulation") & d.source.str.startswith("Régie")].set_index("year").value.sort_index()
@@ -63,12 +73,21 @@ saaq = circ.drop(regie.index)
 four = history.segment(d, "fourwheel")
 tot = isl.island_all_vehicles
 mt, ma = isl.municipality_all_vehicles.dropna(), isl.municipality_automobiles_light_trucks_every_use.dropna()
-in_yearbook = d.source.str.contains("Annuaire statistique") & ~thesis          # read in Québec's yearbook itself (the City, 1907-1923)
-yearbook = part("city", in_yearbook)
+yearbook, yb_dom, yb_tab = part("city", in_yearbook), part("city", domiciled), part("city", by_city)
 assert city_t.empty and not isl_t.empty and not yearbook.empty               # dotted, hollow: the island's thesis rows only
-VOLS = re.search(r"volumes of (\d{4}) to (\d{4})", d[in_yearbook].source.iloc[0]).groups()   # the yearbook's volumes, as the table names them
+assert not yb_dom.empty and not yb_tab.empty and len(yb_dom) + len(yb_tab) == len(yearbook)      # every yearbook row of the City is of one kind or the other
+assert list(yearbook.index) == list(range(yearbook.index.min(), yearbook.index.max() + 1))       # the City from the yearbook: every year, no gap
+assert yb_tab.index.min() == yb_dom.index.max() + 1 and not (d.series.eq("island") & (domiciled | by_city)).any()
+_vols = [tuple(map(int, v)) for v in d[in_yearbook & (d.series == "city")].source.str.extract(r"volumes of (\d{4}) to (\d{4})").drop_duplicates().values]
+assert len(_vols) == 2 and all(a <= b for a, b in _vols) and sorted(_vols)[1][0] == sorted(_vols)[0][1] + 1   # two runs of volumes, one after the other
+VOLS = (str(min(a for a, _ in _vols)), str(max(b for _, b in _vols)))       # the yearbook's volumes for the City's rows, as the table names them
 first_city = city_o.index.min()
 assert first_city == yearbook.index.min()
+assert not isl_y.empty and len(isl_y) == isl_y.index.max() - isl_y.index.min() + 1               # the island's sums: consecutive years
+assert isl_y.index.min() == isl_t.index.max() + 1 and yearbook.index.max() == isl_y.index.max()  # they follow the thesis's years and end with the City's yearbook rows
+assert isl_o.index.min() > isl_y.index.max() + 1                             # years with no island figure before the federal rows: no line across them
+assert d[(d.series == "island") & in_yearbook].what_is_counted.str.contains("cities").all() and d[(d.series == "island") & in_yearbook].what_is_counted.str.contains("towns").all() \
+    and d[(d.series == "island") & in_yearbook].what_is_counted.str.contains("rural municipalities").all()   # what the note under the figure says of them
 gap = (isl_a.index.max() + 1, circ.index.min() - 1)                          # 1960-1979
 TICKS = (1899.9, 1904.33, 1906.19)                                            # November 1899, May 1, 1904, March 9, 1906
 share = lambda s, k: f"{100 * s.iloc[-1] / MID[k]:.0f}"                        # the last year of a line as a percentage of a midpoint
@@ -117,16 +136,17 @@ T = {
                    f"(to {city_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(city_a)}), "
                    f"and vehicles in circulation at the end of the year (from {mt.index.min()}). The figures published for {yrs(trans)} are registration "
                    "transactions and are not drawn.",
-                   f"The City's territory grew by annexation. The City in {yrs(yearbook)}: Québec's Annuaire statistique (volumes of {VOLS[0]} to {VOLS[1]}), "
-                   "vehicles registered by owners domiciled in the City. No gap is filled."],
+                   f"The City's territory grew by annexation. The City in {yrs(yearbook)}: Québec's Annuaire statistique (volumes of {VOLS[0]} to {VOLS[1]}); "
+                   f"{yrs(yb_dom)}, vehicles registered by owners domiciled in the City; {yrs(yb_tab)}, the yearbook's table by city. No gap is filled."],
         note=["This chart sets side by side figures that do NOT count the same thing: registrations or licences issued "
               f"(to {isl_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(isl_a)}), "
               f"and vehicles in circulation at the end of the year (from {circ.index.min()}; the municipality of Montréal from {mt.index.min()}). The figures published for "
               f"{yrs(trans)} are registration transactions and are not drawn.",
               f"The City's territory grew by annexation, and the municipality of {yrs(mt)} is not the territory of the City of {first_city}–{city_a.index.max()}; no count was found for either "
-              "in between. The island's rows are counties as printed (with Île Jésus in 1943–1946). "
-              f"The City in {yrs(yearbook)}: Québec's Annuaire statistique (volumes of {VOLS[0]} to {VOLS[1]}), vehicles registered by owners domiciled in the City. "
-              f"Dotted, hollow: the island in {yrs(isl_t)}, from a table in D. Veilleux's thesis (McGill, 1998) that adds up the yearbook's rows; "
+              f"in between. The island's rows from {isl_o.index.min()} are counties as printed (with Île Jésus in 1943–1946). "
+              f"The City in {yrs(yearbook)}: Québec's Annuaire statistique (volumes of {VOLS[0]} to {VOLS[1]}); {yrs(yb_dom)}, vehicles registered by owners domiciled in the City; "
+              f"{yrs(yb_tab)}, the yearbook's table by city. The island in {yrs(isl_y)}: sums of the yearbook's rows for the island's cities, towns and rural municipalities, "
+              f"made for this record. Dotted, hollow: the island in {yrs(isl_t)}, from a table in D. Veilleux's thesis (McGill, 1998) that adds up the yearbook's rows; "
               f"{yrs(regie)} the Régie's 1990 report. No gap is filled.",
               "Federal yearly reports: Dominion Bureau of Statistics and Statistics Canada, catalogues 53-201, 53-203, 53-219. Statutes of Québec 1904 c. 30 "
               "and 1906 c. 13; Gazette municipale de Montréal, April 25, 1904. First automobile: La Patrie, November 22, 1899, p. 1; Album universel, "
@@ -169,16 +189,18 @@ T = {
                    f"(jusqu’en {city_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
                    f"(carrés, {yrs(city_a)}) et véhicules en circulation à la fin de l’année (à partir de {mt.index.min()}). Les chiffres publiés pour {yrs(trans)} sont des "
                    "transactions d’immatriculation et ne sont pas tracés.",
-                   f"Le territoire de la Ville s’est agrandi par annexions. La Ville en {yrs(yearbook)} : Annuaire statistique du Québec (volumes de {VOLS[0]} à {VOLS[1]}), "
-                   "véhicules immatriculés par des propriétaires domiciliés dans la Ville. Aucun intervalle n’est comblé."],
+                   f"Le territoire de la Ville s’est agrandi par annexions. La Ville en {yrs(yearbook)} : Annuaire statistique du Québec (volumes de {VOLS[0]} à {VOLS[1]}) ; "
+                   f"{yrs(yb_dom)}, véhicules immatriculés par des propriétaires domiciliés dans la Ville ; {yrs(yb_tab)}, le tableau par cité de l’annuaire. "
+                   "Aucun intervalle n’est comblé."],
         note=["Ce graphique met côte à côte des chiffres qui ne comptent PAS la même chose : immatriculations ou permis délivrés "
               f"(jusqu’en {isl_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
               f"(carrés, {yrs(isl_a)}) et véhicules en circulation à la fin de l’année (à partir de {circ.index.min()} ; la municipalité de Montréal à partir de {mt.index.min()}). "
               f"Les chiffres publiés pour {yrs(trans)} sont des transactions d’immatriculation et ne sont pas tracés.",
               f"Le territoire de la Ville s’est agrandi par annexions, et la municipalité de {yrs(mt)} n’est pas le territoire de la Ville de {first_city}–{city_a.index.max()} ; aucun dénombrement "
-              "n’a été trouvé pour l’une ou l’autre entre les deux. Les lignes de l’île sont des comtés tels qu’imprimés (avec l’île Jésus en 1943–1946). "
-              f"La Ville en {yrs(yearbook)} : Annuaire statistique du Québec (volumes de {VOLS[0]} à {VOLS[1]}), véhicules immatriculés par des propriétaires domiciliés dans la Ville. "
-              f"Pointillé, points creux : l’île en {yrs(isl_t)}, d’après un tableau de la thèse de D. Veilleux (McGill, 1998) qui additionne les lignes de l’annuaire ; "
+              f"n’a été trouvé pour l’une ou l’autre entre les deux. Les lignes de l’île à partir de {isl_o.index.min()} sont des comtés tels qu’imprimés (avec l’île Jésus en 1943–1946). "
+              f"La Ville en {yrs(yearbook)} : Annuaire statistique du Québec (volumes de {VOLS[0]} à {VOLS[1]}) ; {yrs(yb_dom)}, véhicules immatriculés par des propriétaires domiciliés dans la Ville ; "
+              f"{yrs(yb_tab)}, le tableau par cité de l’annuaire. L’île en {yrs(isl_y)} : sommes des lignes de l’annuaire pour les cités, les villes et les municipalités rurales de l’île, "
+              f"faites pour ce relevé. Pointillé, points creux : l’île en {yrs(isl_t)}, d’après un tableau de la thèse de D. Veilleux (McGill, 1998) qui additionne les lignes de l’annuaire ; "
               f"{yrs(regie)}, rapport de la Régie (1990). Aucun intervalle n’est comblé.",
               "Rapports annuels fédéraux : Bureau fédéral de la statistique et Statistique Canada, catalogues 53-201, 53-203, 53-219. Statuts du Québec 1904, "
               "chap. 30, et 1906, chap. 13 ; Gazette municipale de Montréal, 25 avril 1904. Première automobile : La Patrie, 22 novembre 1899, p. 1 ; "
@@ -192,6 +214,8 @@ def draw(a, ms, with_island=True):
         a.plot(sec, color=col, **hollow)                                # secondary source (the island's thesis rows; none for the City)
         a.plot(rest, color=col, lw=1.6, marker="o", ms=ms)             # registrations or licences issued (the City from 1907: the yearbook's pages)
         a.plot(add, color=col, lw=1.6, marker="s", ms=ms)              # vehicles by owner's address
+    if with_island:                                                     # the island's sums of the yearbook's rows: a primary source, solid and filled like
+        a.plot(isl_y, color=BLUE, lw=1.6, marker="o", ms=ms)           # the federal rows, as a line of its own (no island figure for the two years after it)
 
 
 for limits in (False, True):
