@@ -179,7 +179,7 @@ is joined and no gap is filled.
 The federal reports say of the Québec figures before 1980 that they are
 registration transactions and that « the transactions count tended to overstate
 the number of vehicles on the road in Quebec » (catalogue 53-219, issue for
-1980; from the scan's text layer): the figures of 1961–1976 give no count of vehicles and are not drawn.
+1980; from the scan's text layer): the figures of 1961–1976 are not a count of vehicles and are not drawn.
 Nothing was found in the reports of 1924–1944 on how a vehicle is assigned to a
 city or on the date in the year. The City's territory grew by annexation over
 these years.
@@ -188,7 +188,7 @@ these years.
 
 | Date | What | Source | Read |
 |---|---|---|---|
-| November 1899 | The first automobile in Montréal, a steam car | Ville de Montréal, MEM – Centre des mémoires montréalaises, « Encyclopédie du MEM », article « Ucal-Henri Dandurand » (December 11, 2015): « en cette fin de novembre 1899 »; the page cites no source (<https://ville.montreal.qc.ca/memoiresdesmontrealais/ucal-henri-dandurand>) | a secondary source, read as text |
+| November 1899 | The first automobile in Montréal (a steam car by this account; « mue par la gazoline » in an account quoted by Bussière 1989 from J.-P. Dagenais, *L'Ironie du char*, 1982, p. 68) | Ville de Montréal, MEM – Centre des mémoires montréalaises, « Encyclopédie du MEM », article « Ucal-Henri Dandurand » (December 11, 2015): « en cette fin de novembre 1899 »; the page cites no source (<https://ville.montreal.qc.ca/memoiresdesmontrealais/ucal-henri-dandurand>) | a secondary source, read as text |
 | the day, November 21, 1899 | in print three and a half years after the event | Bibliothèque et Archives nationales du Québec (BAnQ numérique), record of an illustration in *Album universel*, vol. 20, no 54 (May 9, 1903), p. 41, catalogued under the title « Vue du premier automobile inauguré dans les principales rues de Montréal, le 21 novembre 1899, par M. U.-H. Dandurand, accompagné du maire Préfontaine » | the catalogue record was read; the title is BAnQ's. No report of 1899 was read |
 | May 1, 1904 | A by-law of the City of Montréal amending by-law No. 236 requires a licence of « Proprietors of automobiles or other similar vehicles »; « This by-law shall come into force on the first day of May next » | Gazette municipale de Montréal / The Municipal Gazette of Montreal, No. 12 (April 25, 1904), pp. 268–275 (<https://www.canadiana.ca/view/oocihm.8_06865_12>) | read on the scanned page by eye (pp. 268, 269, 271, 274, 275). The pages show a licence and a fee, not a register or a number |
 | May 31, 1904 | Québec's first act on automobiles has no registration provision | 4 Éd. VII, chap. 30, « Loi concernant les automobiles » (<https://recherchedocumentaire.assnat.qc.ca/DocumentPublique/Publique/Lois_annuelles_du_Qc/1904%20%284%20EdVII%29/1904_chap._030_fr.pdf>) | p. 60 read on the scanned page by eye; p. 61 from the text layer |
@@ -205,7 +205,7 @@ register entry, certificate or official statement of a first registration
   also give the SAAQ's own categories for 1992–1997.
 - **The municipality of Montréal before 2011:** no published series was found.
 - **Automobiles and light trucks separately before 1998:** not found.
-- **1960–1979:** no count of vehicles; the figures published are registration
+- **1960–1979:** no count of registered vehicles was found in the sources read (household travel surveys give the island's automobiles for 1970 and 1978: see « Earlier work »); the figures published are registration
   transactions.
 - **1907–1923 at the source:** Québec's statistical yearbook, which the thesis
   cites, was not reached.
@@ -213,6 +213,29 @@ register entry, certificate or official statement of a first registration
   automobiles was not found.
 - **The first automobile:** no report of 1899 was read; the accounts read give
   the month, and the day is in print in 1903.
+
+## Earlier work
+
+Yves Bussière, « L'automobile et l'expansion des banlieues : le cas de Montréal,
+1901-2001 », *Urban History Review / Revue d'histoire urbaine*, vol. 18, no 2
+(October 1989), pp. 159–165 ([Érudit](https://www.erudit.org/en/journals/uhr/1989-v18-n2-uhr0767/1017753ar/),
+DOI 10.7202/1017753ar). Read in part by eye on the page images on December 7,
+2026: its Tableaux 2, 3 and 5 and its notes; not read: pp. 159 and 164 and
+parts of pp. 162, 163 and 165. Its figures for the island are in
+`derived/tables/history_prior_work.csv`:
+
+- 1911–1951, automobiles on the island: **estimates**, Québec's ratio of
+  automobiles per resident applied to the island's population (« faute de
+  données disponibles »; « une approximation grossière »): 217 (1911), 12,753
+  (1921), 62,350 (1931), 78,958 (1941), 148,180 (1951).
+- 1970, 1978 and 1987, automobiles of the island's households, from the
+  origin-destination surveys of the CTCUM and the STCUM: 472,960, 598,318 and
+  650,089. A household survey, not registrations: not joined and not drawn.
+
+Its series for the province (1910–1980) is taken from Gouvernement du Québec,
+*Rapport du groupe de travail sur l'urbanisation* (1979), p. 224, not read here.
+The record of this folder is of another kind: counts of registrations found in
+official publications, none joined.
 
 ## A fleet in the island's count of 2021 and 2022
 

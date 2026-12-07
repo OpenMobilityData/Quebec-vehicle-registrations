@@ -1,6 +1,7 @@
 """Motor vehicles registered in Montréal, 1899-2025: the long record. Two figures.
-  long_record              the official counts found for the City of Montréal as it then was and for the island, set
-                           side by side from the first years of the automobile;
+  long_record              the official counts found for the City of Montréal as it then was, for the island and, from
+                           2011, for the municipality of Montréal (all vehicles), set side by side from the first
+                           years of the automobile;
   long_record_with_limits  the City of Montréal as it then was (to 1958) and the municipality of Montréal (from 2011)
                            with the two hypothetical limit bands of scripts/street_space.py (parking, traffic), which
                            are computed for the municipality of Montréal on today's streets. The island's series are
@@ -78,14 +79,15 @@ T = {
         sub="From the first automobile to a million vehicles; several kinds of count, each labelled, none joined",
         sub_limits=f"From the first automobile to more than {num(100_000 * (mt.iloc[-1] // 100_000), 'en')} vehicles; several kinds of count, each labelled, none joined",
         gap_limits=f"{city_a.index.max() + 1}–{mt.index.min() - 1}: no count found\nfor the City or the municipality",
-        dates="November 1899: first automobile in Montréal (a steam car)\nMay 1, 1904: City licence for owners of automobiles\n"
+        dates="November 1899: first automobile in Montréal\nMay 1, 1904: City licence for owners of automobiles\n"
               f"March 9, 1906: compulsory provincial register\n({num(city_t[first_city], 'en')} vehicles in the City in {first_city})\n"
               "The first registration in Montréal is not documented\nin the record read.",
         ticks="Ticks on the axis: November 1899, first automobile; May 1904, City licence;\nMarch 1906, compulsory provincial register.",
         city="City of Montréal\nas it then was", island="Island\n(county)",
-        gap=f"{gap[0]}–{gap[1]}: no count of vehicles\n(the figures published for these years\nare registration transactions)",
+        gap=f"{gap[0]}–{gap[1]}: no count of registered vehicles\nfound in the sources read (the figures published\nfor these years are registration transactions)",
         regie=f"{yrs(regie)}\nRégie (total)", four=f"{yrs(four)}\nautomobiles,\ntrucks, buses",
         saaq=f"Island, all vehicles in circulation\n(SAAQ, {yrs(saaq)})", inset="1899–1925, enlarged",
+        mun=f"Municipality of Montréal, all vehicles\n(SAAQ, {yrs(mt)})",
         drive=f"Hypothetical traffic limit, municipality of Montréal, today's streets: {mil(drive[0], 'en')} to {mil(drive[1], 'en')} million vehicles\n"
               "(every travel lane full, nose to tail, 8 to 6 m a vehicle)",
         park=f"Hypothetical parking limit, municipality of Montréal, today's streets: {mil(park[0], 'en')} to {mil(park[1], 'en')} million vehicles\n"
@@ -112,9 +114,10 @@ T = {
                    "Québec's Annuaire statistique, not read at the source. No gap is filled."],
         note=["This chart sets side by side figures that do NOT count the same thing: registrations or licences issued "
               f"(to {isl_o.index.max()}, by issuing office from {part('city', office).index.min()}), vehicles by owner's address (squares, {yrs(isl_a)}), "
-              f"and vehicles in circulation at the end of the year (from {circ.index.min()}). The figures published for {yrs(trans)} are registration "
-              "transactions and are not drawn.",
-              "The City's territory grew by annexation; the island's rows are counties as printed (with Île Jésus in 1943–1946). "
+              f"and vehicles in circulation at the end of the year (from {circ.index.min()}; the municipality of Montréal from {mt.index.min()}). The figures published for "
+              f"{yrs(trans)} are registration transactions and are not drawn.",
+              f"The City's territory grew by annexation, and the municipality of {yrs(mt)} is not the territory of the City of {first_city}–{city_a.index.max()}; no count was found for either "
+              "in between. The island's rows are counties as printed (with Île Jésus in 1943–1946). "
               f"Dotted, hollow: {both_t} from a table in D. Veilleux's thesis (McGill, 1998) citing Québec's Annuaire statistique, not read at the source; "
               f"{yrs(regie)} the Régie's 1990 report. No gap is filled.",
               "Federal yearly reports: Dominion Bureau of Statistics and Statistics Canada, catalogues 53-201, 53-203, 53-219. Statutes of Québec 1904 c. 30 "
@@ -126,14 +129,15 @@ T = {
         sub="De la première automobile au million de véhicules ; plusieurs sortes de dénombrement, chacune indiquée, aucune raccordée",
         sub_limits=f"De la première automobile à plus de {num(100_000 * (mt.iloc[-1] // 100_000), 'fr')} véhicules ; plusieurs sortes de dénombrement, chacune indiquée, aucune raccordée",
         gap_limits=f"{city_a.index.max() + 1}–{mt.index.min() - 1} : aucun dénombrement trouvé\npour la Ville ou la municipalité",
-        dates="Novembre 1899 : première automobile à Montréal (à vapeur)\n1er mai 1904 : permis de la Ville pour les propriétaires d’automobiles\n"
+        dates="Novembre 1899 : première automobile à Montréal\n1er mai 1904 : permis de la Ville pour les propriétaires d’automobiles\n"
               f"9 mars 1906 : registre provincial obligatoire\n({num(city_t[first_city], 'fr')} véhicules dans la Ville en {first_city})\n"
               "La première immatriculation à Montréal n’est pas\ndocumentée dans les sources lues.",
         ticks="Repères sur l’axe : novembre 1899, première automobile ; mai 1904, permis de la Ville ;\nmars 1906, registre provincial obligatoire.",
         city="Ville de Montréal\ntelle qu’elle était alors", island="Île\n(comté)",
-        gap=f"{gap[0]}–{gap[1]} : aucun dénombrement de véhicules\n(les chiffres publiés pour ces années sont\ndes transactions d’immatriculation)",
+        gap=f"{gap[0]}–{gap[1]} : aucun dénombrement de véhicules\nimmatriculés trouvé dans les sources lues (les chiffres\npubliés pour ces années sont des transactions)",
         regie=f"{yrs(regie)}\nRégie (total)", four=f"{yrs(four)}\nautomobiles,\ncamions,\nautobus",
         saaq=f"Île, tous les véhicules en circulation\n(SAAQ, {yrs(saaq)})", inset="1899–1925, agrandi",
+        mun=f"Municipalité de Montréal,\ntous les véhicules (SAAQ, {yrs(mt)})",
         drive=f"Limite hypothétique de circulation, municipalité de Montréal, rues d’aujourd’hui : {mil(drive[0], 'fr')} à {mil(drive[1], 'fr')} million de véhicules\n"
               "(chaque voie de circulation pleine, pare-chocs contre pare-chocs, 8 à 6 m par véhicule)",
         park=f"Limite hypothétique de stationnement, municipalité de Montréal, rues d’aujourd’hui : {mil(park[0], 'fr')} à {mil(park[1], 'fr')} million de véhicules\n"
@@ -161,9 +165,10 @@ T = {
                    "(McGill, 1998) citant l’Annuaire statistique du Québec, non lu à la source. Aucun intervalle n’est comblé."],
         note=["Ce graphique met côte à côte des chiffres qui ne comptent PAS la même chose : immatriculations ou permis délivrés "
               f"(jusqu’en {isl_o.index.max()}, par bureau de délivrance à partir de {part('city', office).index.min()}), véhicules selon l’adresse du propriétaire "
-              f"(carrés, {yrs(isl_a)}) et véhicules en circulation à la fin de l’année (à partir de {circ.index.min()}). Les chiffres publiés pour {yrs(trans)} sont des "
-              "transactions d’immatriculation et ne sont pas tracés.",
-              "Le territoire de la Ville s’est agrandi par annexions ; les lignes de l’île sont des comtés tels qu’imprimés (avec l’île Jésus en 1943–1946). "
+              f"(carrés, {yrs(isl_a)}) et véhicules en circulation à la fin de l’année (à partir de {circ.index.min()} ; la municipalité de Montréal à partir de {mt.index.min()}). "
+              f"Les chiffres publiés pour {yrs(trans)} sont des transactions d’immatriculation et ne sont pas tracés.",
+              f"Le territoire de la Ville s’est agrandi par annexions, et la municipalité de {yrs(mt)} n’est pas le territoire de la Ville de {first_city}–{city_a.index.max()} ; aucun dénombrement "
+              "n’a été trouvé pour l’une ou l’autre entre les deux. Les lignes de l’île sont des comtés tels qu’imprimés (avec l’île Jésus en 1943–1946). "
               f"Pointillé, points creux : {both_t}, d’après un tableau de la thèse de D. Veilleux (McGill, 1998) citant l’Annuaire statistique du Québec, "
               f"non lu à la source ; {yrs(regie)}, rapport de la Régie (1990). Aucun intervalle n’est comblé.",
               "Rapports annuels fédéraux : Bureau fédéral de la statistique et Statistique Canada, catalogues 53-201, 53-203, 53-219. Statuts du Québec 1904, "
@@ -189,6 +194,8 @@ for limits in (False, True):
             ax.plot(regie, color=BLUE, lw=1.6, ls=(0, (1, 1.2)), marker="o", ms=3, mfc=SURFACE)
             ax.plot(four, color=AQUA, lw=1.8, marker="o", ms=3)
             ax.plot(saaq, color=BLUE, lw=2.2)
+            ax.plot(mt, color=ORANGE, lw=2.2)                           # the municipality of Montréal, all vehicles, from 2011
+            ax.text(mt.index.max() + 0.5, mt.min() - 28_000, L["mun"], fontsize=8.5, ha="right", va="top")
         if limits:
             ax.axhspan(*drive, color=VIOLET, alpha=0.10, lw=0, zorder=0)
             ax.axhspan(*park, color=YELLOW, alpha=0.22, lw=0, zorder=0)
