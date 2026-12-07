@@ -37,8 +37,8 @@ No figure of one is used for the other.
 
 | In this file | In the tables' `status` column | Meaning |
 |---|---|---|
-| read on the page | `Claude` | read on the page image, in the born-digital text or in the cells of the file, on December 6, 2026 (the yearbook's pages of 1907–1923, its table by city for 1924, 1929, 1932, 1933 and 1935–1938, and the registrar's table of 1965–1971: on December 7, 2026) |
-| read on the scanned page by eye | `reader` | read by eye on a rendered image of a scanned page, in a separate reading pass, and not read a second time; the scans' text layers were too poor to confirm these figures by program. Since the second revision of December 7, 2026 also: the yearbook's table by city for 1925–1928, 1930, 1931 and 1934, read by eye by a reader only on the page images of BAnQ numérique; and the island's sums of 1932–1938, whose towns and counties were read by eye by a reader only (those of 1934 and 1938 in two reading passes) |
+| read on the page | `Claude` | read on the page image, in the born-digital text or in the cells of the file, on December 6, 2026 (the yearbook's pages of 1907–1923, its table by city for 1924, 1929 and 1932–1938, its tables of the towns and of the counties for the island's sums of 1932–1938, and the registrar's table of 1965–1971: on December 7, 2026) |
+| read on the scanned page by eye | `reader` | read by eye on a rendered image of a scanned page, in a separate reading pass, and not read a second time; the scans' text layers were too poor to confirm these figures by program. Since the second revision of December 7, 2026 also: the yearbook's table by city for 1925–1928, 1930 and 1931, read by eye by a reader only on the page images of BAnQ numérique |
 | secondary source | `Claude (thesis page)` | a table in a thesis that cites the original publication; the thesis page was read. Since December 7, 2026 only the island's rows of 1915–1931 have this status: the thesis adds up rows of the original publication, and its sums were re-added on the original's pages for 1915 and 1923, and from the readers' figures of the original's rows for 1924–1931 |
 
 The readings were made by Claude (Anthropic), which wrote this repository's
@@ -173,8 +173,8 @@ is joined and no gap is filled.
 |---|---|---|---|---|
 | `city` | 1907–1923 | motor vehicles registered in the year by owners domiciled in the City of Montréal (the 1915 volume, p. 538: « par des propriétaires ayant leur domicile »), trucks and motorcycles included, farm tractors included where the table has them (2 in 1919, 3 in 1922, 6 in 1923) | Québec, Bureau des statistiques, « Annuaire statistique », volumes of 1915 to 1924, on BAnQ numérique (volumes and pages below) | read on the page, December 7, 2026 |
 | `island` | 1915–1931 | cities, towns or counties of the island as the yearbook grouped them (the territory varies): the thesis's sums of the yearbook's rows, farm tractors left out where it could | D. Veilleux, PhD thesis, McGill University, 1998, Tableau 2.2, p. 120, citing « Québec, Annuaire statistique » (<https://escholarship.mcgill.ca/concern/theses/cv43nz905>) | secondary source: the thesis page was read; the sums of 1915 and 1923 were re-added on the yearbook's pages; those of 1924–1931 were re-added from the yearbook's rows as the readers read them and agree with the thesis's, that of 1928 to within one (second revision, below); those of 1916–1922 were not re-added |
-| `city` | 1924–1938 | motor vehicles (« automobiles ») registered in the year: the City's row of the yearbook's table by city (1924 and 1925: by kind of vehicle, trucks, motorcycles and taxis included, and 8 farm tractors in 1924; from 1926 one figure a city; 1936: the volume says trailers are included). The federal reports (catalogue 53-201, the row of 1939–1944 below; read on the scanned page by eye) print the same figure for 1926–1935 and 31,787 (1924), 36,274 (1925), 68,064 (1936), 70,145 (1937), 70,741 (1938). No sentence on the owner's domicile was found in these volumes (reader only) | Québec, Bureau des statistiques, « Annuaire statistique », volumes of 1925 to 1939, on BAnQ numérique, the table of motor vehicles registered by city (volumes and pages below, second revision) | 1924, 1929, 1932, 1933 and 1935–1938 read on the page, December 7, 2026; 1925–1928, 1930, 1931 and 1934 read by eye by a reader only, the same day |
-| `island` | 1932–1938 | sums made for this record, by the construction of the thesis table: the island's five cities (Montréal, Lachine, Outremont, Verdun, Westmount), its towns as printed (16 to 18 rows, Île-Dorval included) and the rural municipalities of the counties of Hochelaga and Jacques-Cartier; 1936: the volume says trailers are included | the same yearbook, volumes of 1933 to 1939: the tables of motor vehicles registered in the cities, in the towns and in the counties (pp. 405–407; 395–397; 386–387; 365–367; 394–395; 378–380; 393–394) | the five cities read on the page, except 1934 (reader only); the towns and the counties read by eye by a reader only; the sums carry the status `reader` |
+| `city` | 1924–1938 | motor vehicles (« automobiles ») registered in the year: the City's row of the yearbook's table by city (1924 and 1925: by kind of vehicle, trucks, motorcycles and taxis included, and 8 farm tractors in 1924; from 1926 one figure a city; 1936: the volume says trailers are included). The federal reports (catalogue 53-201, the row of 1939–1944 below; read on the scanned page by eye) print the same figure for 1926–1935 and 31,787 (1924), 36,274 (1925), 68,064 (1936), 70,145 (1937), 70,741 (1938). No sentence on the owner's domicile was found in these volumes (reader only) | Québec, Bureau des statistiques, « Annuaire statistique », volumes of 1925 to 1939, on BAnQ numérique, the table of motor vehicles registered by city (volumes and pages below, second revision) | 1924, 1929 and 1932–1938 read on the page, December 7, 2026; 1925–1928, 1930 and 1931 read by eye by a reader only, the same day |
+| `island` | 1932–1938 | sums made for this record, by the construction of the thesis table: the island's five cities (Montréal, Lachine, Outremont, Verdun, Westmount), its towns as printed (16 to 18 rows, Île-Dorval included) and the rural municipalities of the counties of Hochelaga and Jacques-Cartier; 1936: the volume says trailers are included | the same yearbook, volumes of 1933 to 1939: the tables of motor vehicles registered in the cities, in the towns and in the counties (pp. 405–407; 395–397; 386–387; 365–367; 394–395; 378–380; 393–394) | the five cities, the towns and the counties read on the page, December 7, 2026 (the towns and the counties first by eye by a reader, then on the page the same day: every figure the same); the sums carry the status « read on the page » |
 | `city` | 1939–1944 | registrations as compiled by the province; the headings vary (sums with trailers) | Dominion Bureau of Statistics, « The Highway, the Motor Vehicle and the Tourist in Canada » (1924–1927) and « The Highway and the Motor Vehicle in Canada » (1928–1944), catalogue 53-201, table of registrations by cities or municipalities (<https://publications.gc.ca/site/eng/9.843811/publication.html>, <https://publications.gc.ca/site/eng/9.817942/publication.html>) | read on the scanned page by eye |
 | `city` | 1945–1953 | licences issued, by issuing office (1945: a sum of three columns, trailers included) | Dominion Bureau of Statistics, « The Motor Vehicle in Canada », catalogue 53-203, Table 4 (<https://publications.gc.ca/site/eng/9.818005/publication.html>) | read on the scanned page by eye |
 | `island` | 1941–1946 | county rows; with Île Jésus in 1943–1946; sums with trailers where no total is printed | catalogues 53-201 and 53-203 | read on the scanned page by eye |
@@ -264,7 +264,7 @@ BAnQ numérique on December 7, 2026, one record a volume
 (`https://numerique.banq.qc.ca/patrimoine/details/52327/<id>`). The volumes
 were read by eye in two separate reading passes (first those of 1925, 1930,
 1935 and 1939, then the eleven others; the second pass was not given the
-figures already held); the tables of the cities for eight of the fifteen
+figures already held); the tables of the cities for nine of the fifteen
 years were then read on the page. The printed page is that of the table of
 the cities:
 
@@ -280,7 +280,7 @@ the cities:
 | 1931 | 1932 ([4782867](https://numerique.banq.qc.ca/patrimoine/details/52327/4782867)) | p. 382 | 65,321 | reader only |
 | 1932 | 1933 ([4782868](https://numerique.banq.qc.ca/patrimoine/details/52327/4782868)) | p. 406 | 62,539 | read on the page |
 | 1933 | 1934 ([4782869](https://numerique.banq.qc.ca/patrimoine/details/52327/4782869)) | p. 396 | 60,472 | read on the page |
-| 1934 | 1935 ([4782870](https://numerique.banq.qc.ca/patrimoine/details/52327/4782870)) | p. 386 | 60,783 | reader only |
+| 1934 | 1935 ([4782870](https://numerique.banq.qc.ca/patrimoine/details/52327/4782870)) | p. 386 | 60,783 | read on the page |
 | 1935 | 1936 ([4782871](https://numerique.banq.qc.ca/patrimoine/details/52327/4782871)) | p. 366 | 60,974 | read on the page |
 | 1936 | 1937 ([4782872](https://numerique.banq.qc.ca/patrimoine/details/52327/4782872)) | p. 394 | 66,164 | read on the page |
 | 1937 | 1938 ([4782873](https://numerique.banq.qc.ca/patrimoine/details/52327/4782873)) | p. 379 | 68,725 | read on the page |
@@ -368,29 +368,31 @@ of Hochelaga and Jacques-Cartier:
 | 1937 | 83,990 | 79,253 + 3,449 + 1,288 (219 and 1,069) |
 | 1938 | 85,333 | 80,357 (Montréal 69,338, Lachine 1,431, Outremont 2,145, Verdun 4,022, Westmount 3,421: read on the page) + 3,681 + 1,295 (286 and 1,009) |
 
-The five cities were read on the page for every year but 1934. **The towns
-and the counties were read by eye by a reader only** (those of 1934 and 1938
-in two reading passes), and the seven rows carry the status `reader`. These are
+The five cities were read on the page for every year. **The towns and the
+counties were read by eye by a reader** (those of 1934 and 1938 in two reading
+passes) **and then read on the page the same day: every figure is the same**,
+and the seven rows carry the status « read on the page ». These are
 counts of the same kind as the island's rows of 1915–1931, for seven years
 that had no island figure; they are joined to nothing. On the chart they are
 drawn with a solid line and filled markers, as a line of their own after the
 dotted years of the thesis table. 1939 and 1940 have no island figure, and no
 line is drawn across them.
 
-*Figures the reader flagged as odd, not re-read.* They are to be looked at on
-the page before one of the island's rows is quoted singly: among the towns,
-1926 (Isle-Dorval 80 and five others out of line), 1936 (two adjacent rows
-both 74), 1937 and 1938
-(Montréal-Nord, Montréal-Ouest, Montréal-Est, Hampstead and Mont-Royal move
-sharply from one year to the next; from 1934 to 1938 Montréal-Ouest goes from
-480 to 168, Montréal-Est from 135 to 36 and Montréal-Nord from 201 to 96);
-among the counties, Hochelaga 7 (1934), then 74, 137, 219 and 286 (1938), and
-Jacques-Cartier 799 (1931) and 534 (1932); and two tables of the cities whose
-rows as the reader read them do not add up to the printed total (637 short
-for the count of 1927, 81 short for the count of 1937), in which the island's
-five cities are not the rows in doubt as far as the reader could tell. The
-table of 1937 was afterwards read on the page: the island's five cities are
-as the reader read them; its other rows were not re-added.
+*Figures the reader flagged as odd.* Those of 1932–1938 were re-read on the
+page and are what the pages print, for 1932 to 1938 in order: among the towns,
+Montréal-Ouest 383, 455, 480, 447, 435, 235, 168; Montréal-Est 99, 113, 135,
+140, 97, 110, 36; Montréal-Nord 145, 169, 201, 206, 189, 111, 96; Mont-Royal
+233, 277, 282, 277, 317, 332, 496; Hampstead 49, 58, 71, 118, 161, 248, 279; and, in 1936,
+St-Léonard-de-Port-Maurice 74 and St-Michel 74, two rows with the same figure; among the counties, Hochelaga 18, 6, 7, 74,
+137, 219, 286, and Jacques-Cartier 534 in 1932. Why three towns
+(Montréal-Ouest, Montréal-Est and Montréal-Nord) fall after 1936 is not
+established. Not re-read: among the towns of 1926, Isle-Dorval 80 and five
+others out of line; Jacques-Cartier 799 (1931); and two tables of the cities
+whose rows as the reader read them do not add up to the printed total (637
+short for the count of 1927, 81 short for the count of 1937), in which the
+island's five cities are not the rows in doubt as far as the reader could
+tell, except that the island's five cities of 1937 were read on the page and
+are as the reader read them; the other rows of that table were not re-added.
 
 ### The three dates marked on the charts
 
@@ -417,7 +419,7 @@ register entry, certificate or official statement of a first registration
 - **1960–1979:** no count of registered vehicles was found in the sources read (household travel surveys give the island's automobiles for 1970 and 1978: see « Earlier work »); the figures published are registration
   transactions.
 - **Québec's statistical yearbook, what remains:** the City's rows of
-  1907–1938 were read in the volumes of 1915 to 1939 (above), seven of the
+  1907–1938 were read in the volumes of 1915 to 1939 (above), six of the
   years 1924–1938 by a reader only. The island's sums of 1916–1922 were not
   re-added on the yearbook's pages. The table of motor vehicles by place was
   last seen in the 1939 volume: it was not found in the 1940 volume (contents
