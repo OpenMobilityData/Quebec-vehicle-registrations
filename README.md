@@ -157,7 +157,7 @@ only the tables of this repository; the figure scripts `island-series`,
 ## Documents (`docs/`)
 
 - [`vehicle_registrations_note_en.pdf`](docs/vehicle_registrations_note_en.pdf): the written note (English), with a summary for a general reader ([`derived/lay_abstract_en.txt`](derived/lay_abstract_en.txt)).
-- [`vehicle_registrations_deck_en.pdf`](docs/vehicle_registrations_deck_en.pdf): slide deck (English).
+- [`vehicle_registrations_deck_en.pdf`](docs/vehicle_registrations_deck_en.pdf): slide deck (English). The figure of each chart slide is copied to [`docs/deck_figures_en/`](docs/deck_figures_en/) as `NN_<figure>.png` (NN = slide number), for use outside the deck; the folder is refilled at each build (`scripts/build_docs.py --final --figures-only` refills it without rebuilding the documents), and the numbers change when slides are added or moved.
 
 Both are built by `scripts/build_docs.py`; every number is read from the tables at build time. They are built with `--final`; without it the pages carry a draft marking.
 

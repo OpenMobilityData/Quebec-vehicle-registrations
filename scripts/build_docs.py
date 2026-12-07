@@ -496,7 +496,8 @@ LAY = (
 )
 WORDS = len(LAY.split())
 assert WORDS <= 300, WORDS
-(paths.REPO / "derived" / "lay_abstract_en.txt").write_text(LAY + f"\n\n({WORDS} words; {TAG})\n", encoding="utf-8")
+if "--figures-only" not in sys.argv:        # that option leaves the documents and their version stamp alone
+    (paths.REPO / "derived" / "lay_abstract_en.txt").write_text(LAY + f"\n\n({WORDS} words; {TAG})\n", encoding="utf-8")
 tex = lambda t: t.replace("%", r"\%").replace("\n\n", "\n\n")
 nfig = lambda name, stem, cap, w=1.0: (rf"\begin{{figure}}[H]\centering\includegraphics[width={w}\linewidth]{{{FIG / name / (stem + '_en.png')}}}"
                                         rf"\caption{{{cap}}}\end{{figure}}")
@@ -734,6 +735,37 @@ Code, tables and figures: \url{https://github.com/OpenMobilityData/Quebec-vehicl
 """
 
 DOCS.mkdir(exist_ok=True)
+
+
+def deck_figures():
+    """The figure of each chart slide, copied to docs/deck_figures_en/NN_<figure>.png (NN = slide number), for use
+    outside the deck. The numbers change when slides are added or moved: the folder is emptied and refilled at each build.
+    Every frame of the deck is one page (no overlays), so the n-th frame is slide n."""
+    import re
+    import shutil
+    out = DOCS / "deck_figures_en"
+    out.mkdir(exist_ok=True)
+    for f in out.glob("*.png"):
+        f.unlink()
+    frames = DECK.split(r"\begin{frame}")[1:]
+    names = []
+    for i, frame in enumerate(frames, 1):
+        for path in re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}", frame):
+            src = (DOCS / path).resolve()
+            assert src.exists(), src
+            name = f"{i:02d}_{src.stem.removesuffix('_en')}.png"
+            assert name not in names, name
+            shutil.copyfile(src, out / name); names.append(name)
+    r = subprocess.run(["pdfinfo", str(DOCS / "vehicle_registrations_deck_en.pdf")], capture_output=True, text=True)
+    if r.returncode == 0:                                              # the slide numbers are right only if a frame is a page
+        pages = int(re.search(r"Pages:\s+(\d+)", r.stdout).group(1))
+        assert pages == len(frames), f"deck: {pages} pages for {len(frames)} frames"
+    print(out, len(names), "figures of", len(frames), "slides")
+
+
+if "--figures-only" in sys.argv:        # refill docs/deck_figures_en/ without rebuilding the note and deck (their version stamp stays)
+    deck_figures()
+    raise SystemExit
 for name, src, passes in (("vehicle_registrations_deck_en", DECK, 2), ("vehicle_registrations_note_en", NOTE, 3)):
     (DOCS / (name + ".tex")).write_text(src, encoding="utf-8")
     for _ in range(passes):
@@ -743,4 +775,5 @@ for name, src, passes in (("vehicle_registrations_deck_en", DECK, 2), ("vehicle_
     for ext in (".aux", ".log", ".nav", ".snm", ".toc", ".out"):
         (DOCS / (name + ext)).unlink(missing_ok=True)
     print(DOCS / (name + ".pdf"), TAG)
+deck_figures()
 print("lay summary:", WORDS, "words")
