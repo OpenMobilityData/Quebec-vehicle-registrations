@@ -1,0 +1,128 @@
+year,value,status,kind_of_count
+1899,1,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1900,2,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1901,4,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1902,8,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1903,15,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1904,29,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1905,55,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1906,106,"interpolated value (a model): straight line on the logarithm from one automobile on November 21, 1899 to the model's value of 1907",
+1907,205,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1908,266,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1909,387,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1910,619,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1911,1562,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1912,2862,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1913,4214,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1914,4977,interpolated value (a model): the City's count of the year x the island-to-City ratio of 1915,
+1915,5109,published count,"registrations by owner's place, 1915–1938"
+1916,6953,published count,"registrations by owner's place, 1915–1938"
+1917,9271,published count,"registrations by owner's place, 1915–1938"
+1918,11153,published count,"registrations by owner's place, 1915–1938"
+1919,13667,published count,"registrations by owner's place, 1915–1938"
+1920,15972,published count,"registrations by owner's place, 1915–1938"
+1921,22303,published count,"registrations by owner's place, 1915–1938"
+1922,25893,published count,"registrations by owner's place, 1915–1938"
+1923,29589,published count,"registrations by owner's place, 1915–1938"
+1924,35685,published count,"registrations by owner's place, 1915–1938"
+1925,40677,published count,"registrations by owner's place, 1915–1938"
+1926,46812,published count,"registrations by owner's place, 1915–1938"
+1927,54815,published count,"registrations by owner's place, 1915–1938"
+1928,63940,published count,"registrations by owner's place, 1915–1938"
+1929,74075,published count,"registrations by owner's place, 1915–1938"
+1930,77875,published count,"registrations by owner's place, 1915–1938"
+1931,78484,published count,"registrations by owner's place, 1915–1938"
+1932,74459,published count,"registrations by owner's place, 1915–1938"
+1933,73393,published count,"registrations by owner's place, 1915–1938"
+1934,74450,published count,"registrations by owner's place, 1915–1938"
+1935,75168,published count,"registrations by owner's place, 1915–1938"
+1936,80664,published count,"registrations by owner's place, 1915–1938"
+1937,83990,published count,"registrations by owner's place, 1915–1938"
+1938,85333,published count,"registrations by owner's place, 1915–1938"
+1939,87080,interpolated value (a model): interpolation between the neighbouring counts,
+1940,88895,interpolated value (a model): interpolation between the neighbouring counts,
+1941,89738,published count,"county rows, 1941–1956"
+1942,87436,interpolated value (a model): interpolation between the neighbouring counts,
+1943,84883,published count,"county rows, 1941–1956"
+1944,84495,published count,"county rows, 1941–1956"
+1945,85411,published count,"county rows, 1941–1956"
+1946,97294,published count,"county rows, 1941–1956"
+1947,111119,published count,"county rows, 1941–1956"
+1948,121022,published count,"county rows, 1941–1956"
+1949,128096,published count,"county rows, 1941–1956"
+1950,145576,published count,"county rows, 1941–1956"
+1951,169672,published count,"county rows, 1941–1956"
+1952,195249,published count,"county rows, 1941–1956"
+1953,209061,published count,"county rows, 1941–1956"
+1954,221250,interpolated value (a model): interpolation between the neighbouring counts,
+1955,237064,published count,"county rows, 1941–1956"
+1956,272624,published count,"county rows, 1941–1956"
+1957,331499,published count,"by owner's address, 1957–1959"
+1958,360939,published count,"by owner's address, 1957–1959"
+1959,320210,published count,"by owner's address, 1957–1959"
+1960,321012,interpolated value (a model): interpolation between the neighbouring counts,
+1961,323372,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1962,327241,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1963,332584,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1964,339384,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1965,347636,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1966,357345,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1967,368525,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1968,381197,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1969,395386,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1970,411121,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1971,428432,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1972,447346,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1973,467888,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1974,490076,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1975,513919,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1976,539416,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1977,566546,interpolated value (a model): interpolation between the neighbouring counts,
+1978,595275,interpolated value (a model): interpolation between the neighbouring counts,
+1979,625543,interpolated value (a model): interpolation between the neighbouring counts,
+1980,657264,published count,"Régie, vehicles in circulation, 1980–1988"
+1981,701053,published count,"Régie, vehicles in circulation, 1980–1988"
+1982,697488,published count,"Régie, vehicles in circulation, 1980–1988"
+1983,696020,published count,"Régie, vehicles in circulation, 1980–1988"
+1984,696296,published count,"Régie, vehicles in circulation, 1980–1988"
+1985,701643,published count,"Régie, vehicles in circulation, 1980–1988"
+1986,737384,published count,"Régie, vehicles in circulation, 1980–1988"
+1987,762184,published count,"Régie, vehicles in circulation, 1980–1988"
+1988,776802,published count,"Régie, vehicles in circulation, 1980–1988"
+1989,776535,interpolated value (a model): interpolation between the neighbouring counts,
+1990,775811,interpolated value (a model): interpolation between the neighbouring counts,
+1991,774745,interpolated value (a model): interpolation between the neighbouring counts,
+1992,773453,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1993,772049,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1994,770648,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1995,769362,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1996,768305,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1997,767589,interpolated value (a model): interpolation between the neighbouring counts; a figure of another kind is shown beside it and not used,
+1998,767325,published count,"SAAQ, vehicles in circulation, 1998–2025"
+1999,783363,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2000,797757,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2001,808517,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2002,821082,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2003,843514,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2004,853627,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2005,861727,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2006,868012,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2007,878131,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2008,884590,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2009,894407,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2010,897827,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2011,899221,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2012,904203,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2013,916666,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2014,925277,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2015,938079,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2016,952528,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2017,968201,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2018,969984,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2019,980834,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2020,983230,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2021,1007274,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2022,1006015,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2023,998639,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2024,995777,published count,"SAAQ, vehicles in circulation, 1998–2025"
+2025,995692,published count,"SAAQ, vehicles in circulation, 1998–2025"
