@@ -4,8 +4,8 @@ A video of 1 minute 42 seconds: one dot for every motor vehicle registered on th
 year from 1899 to 2025, followed by a closer view of the borough of Côte-des-Neiges–Notre-Dame-de-Grâce and a pan
 toward downtown.
 
-- English: link to be added when it is posted
-- French (« L'automobile à Montréal, 1899–2025 »): link to be added when it is posted
+- English: https://youtu.be/Vk04KqN-v5g (posted December 8, 2026 as « Mapping Montreal Vehicle Registrations from 1899 to 2025 »)
+- French (« L'automobile à Montréal, 1899–2025 »): https://youtu.be/F7ctqrdCb18 (posted December 8, 2026 as « Cartographie de la répartition des immatriculations d'autos à Montréal, de 1899 à 2025 »)
 
 This page describes the number shown each year and the placement of the dots. The counts themselves, their
 sources and the tests made on them are documented in [`history/README.md`](../history/README.md); the table of
