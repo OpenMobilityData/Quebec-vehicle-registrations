@@ -1,0 +1,128 @@
+year,value,rule,status,kind
+1899,0,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1900,0,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1901,0,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1902,0,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1903,0,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1904,1,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1905,2,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1906,3,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1907,6,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1908,7,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1909,11,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1910,17,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1911,44,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1912,80,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1913,118,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1914,139,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1915,143,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1916,194,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1917,259,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1918,311,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1919,382,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1920,446,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1921,623,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1922,723,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1923,826,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1924,996,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1925,1136,"the island's value of the year x Laval's share of 1926 (1,307 / 46,812)",a model,
+1926,1307,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (yearbook's rows)
+1927,1380,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (yearbook's rows)
+1928,1853,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (yearbook's rows)
+1929,1756,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1930,1782,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1931,1823,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1932,1755,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1933,1796,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1934,1800,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1935,1857,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1936,2194,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1937,2285,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1938,2415,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1939,2601,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1940,2701,count as printed,sum of published rows,sum of the county of Laval and the towns printed apart (federal pages' rows)
+1941,3267,count as printed,published count,row « Ile-Jésus »
+1942,2515,count as printed,published count,row « Ile-Jésus »
+1943,2533,"interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); USED FOR THE DOTS ONLY: the total shown is the row « Iles-de-Montréal & Jésus », which is the island's value of the posted video, and nothing is added for Laval",a model,
+1944,2587,"interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); USED FOR THE DOTS ONLY: the total shown is the row « Iles-de-Montréal & Jésus », which is the island's value of the posted video, and nothing is added for Laval",a model,
+1945,2680,"interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); USED FOR THE DOTS ONLY: the total shown is the row « Iles-de-Montréal & Jésus », which is the island's value of the posted video, and nothing is added for Laval",a model,
+1946,2818,"interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); USED FOR THE DOTS ONLY: the total shown is the row « Iles-de-Montréal & Jésus », which is the island's value of the posted video, and nothing is added for Laval",a model,
+1947,3007,count as printed,published count,county row by issuing office
+1948,3712,count as printed,published count,county row by issuing office
+1949,4935,count as printed,published count,county row by issuing office
+1950,5501,count as printed,published count,county row by issuing office
+1951,6226,count as printed,published count,county row by issuing office
+1952,6910,count as printed,published count,county row by issuing office
+1953,7381,count as printed,published count,county row by issuing office
+1954,10886,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1955,15246,count as printed,published count,county row by issuing office
+1956,14980,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1957,14719,count as printed,published count,county row by owner's residence
+1958,18873,count as printed,published count,county row by owner's residence
+1959,22226,count as printed,published count,county row by owner's residence
+1960,24882,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1961,27610,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1962,30393,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1963,33217,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1964,36074,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1965,38961,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1966,41883,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1967,44850,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1968,47882,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1969,51007,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1970,54262,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1971,57694,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1972,61360,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1973,65332,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1974,69697,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1975,74560,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1976,80051,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1977,86329,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1978,93590,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1979,102082,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1980,112119,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1981,125615,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1982,130065,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1983,133856,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1984,137180,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1985,143144,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1986,155204,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1987,166078,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1988,172194,count as printed,published count,"Régie, vehicles in circulation (regional total)"
+1989,175784,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1990,178813,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1991,181386,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm),a model,
+1992,183620,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); a figure of another kind (the federal row) exists and is not used,a model,
+1993,185643,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); a figure of another kind (the federal row) exists and is not used,a model,
+1994,187588,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); a figure of another kind (the federal row) exists and is not used,a model,
+1995,189595,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); a figure of another kind (the federal row) exists and is not used,a model,
+1996,191811,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); a figure of another kind (the federal row) exists and is not used,a model,
+1997,194389,interpolation between the neighbouring counts (monotone piecewise cubic on the logarithm); a figure of another kind (the federal row) exists and is not used,a model,
+1998,197492,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+1999,201565,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2000,206168,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2001,211563,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2002,217546,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2003,225431,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2004,232308,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2005,236770,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2006,241485,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2007,246440,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2008,251942,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2009,257197,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2010,266512,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2011,270565,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2012,274886,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2013,279983,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2014,282113,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2015,284860,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2016,288800,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2017,295437,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2018,297038,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2019,301014,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2020,304526,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2021,307938,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2022,309508,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2023,308821,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2024,308593,count as printed,published count,"SAAQ, vehicles in circulation, region 13"
+2025,310449,count as printed,published count,"SAAQ, vehicles in circulation, region 13"

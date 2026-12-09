@@ -18,7 +18,11 @@ figures of 1965–1971 (see « The long record » and « Rows revised on Decembe
 2026 »). In a second revision the same day, the City's rows of 1924–1938 were
 taken from the yearbook's volumes of 1925 to 1939, and seven rows were added
 for the island, 1932–1938, sums of the yearbook's rows made for this record
-(see « Rows revised on December 7, 2026, second revision »).
+(see « Rows revised on December 7, 2026, second revision »). On December 9,
+2026 a section was added for Laval and for the island of Montréal and Laval
+(« Laval, and the island of Montréal and Laval »): the figures found for Laval
+and the value shown each year in two videos, in which, unlike the long record,
+the years with no count are filled by a model.
 
 ## Two territories, never mixed
 
@@ -409,6 +413,173 @@ are as the reader read them; the other rows of that table were not re-added.
 register entry, certificate or official statement of a first registration
 (owner, date) was found in what was read.
 
+## Laval, and the island of Montréal and Laval (`history_laval_series.csv`, `history_tests_laval.txt`, `history_laval_values_by_year.csv`, `history_two_islands_values_by_year.csv`)
+
+Added on December 9, 2026. Charts: `derived/figures/laval-and-two-islands/`;
+text: the note's section « Laval, and the island of Montréal and Laval,
+1899–2025: the values shown in two videos ».
+
+**What is different here.** The long record above joins nothing and fills no
+gap. The two tables of values of this section give a value for every year from
+1899 to 2025, as shown in two videos (one dot for every registered motor
+vehicle: the island of Montréal,
+[`video-cars-in-montreal-1899-2025/`](../video-cars-in-montreal-1899-2025/README.md);
+and the island of Montréal and Laval). Where no count was found in the sources
+read, the value is a model. **An interpolated value is a model, not a count
+and never a forecast;** nothing is computed after 2025. Laval and the island of
+Montréal are separate columns everywhere, and their sum is always labelled
+« the island of Montréal and Laval ».
+
+### The figures found for Laval (`history_laval_series.csv`)
+
+One row a figure: year, kind, value, what is counted, the unit as printed, the
+source, how it was read, a note. The units are named as the sources print
+them; no two of them are said to be the same territory unless the files show
+it. The column `how_read` uses the words of this file (« read on the scanned
+page by eye », « read by eye by a reader only », « read on the page », « this
+repository's pipeline »), not the short codes of the other tables.
+
+| Kind in the table | Years | What is counted, and the unit as printed | Source | Read |
+|---|---|---|---|---|
+| `saaq_all_vehicles` | 2011–2022 | vehicles authorized to circulate on December 31, rows with region code 13 (administrative region of Laval) | SAAQ, open data « Véhicules en circulation » (files of December 18, 2023) | this repository's pipeline |
+| `saaq_all_vehicles` | 2023–2025 | « véhicules en circulation » on December 31, total of the region « Laval (13) » | SAAQ, tables released under the access Act to another requester, file 03.06.35334 (PDF pp. 15, 34 and 53 and next) | this repository, [`saaq-released-tables-03.06.35334/`](../saaq-released-tables-03.06.35334/README.md) |
+| `saaq_all_vehicles` | 1998–2001 | « véhicules en circulation », every type of use and vehicle, rows « Laval (13) », « région de résidence du propriétaire » | SAAQ, « Bilan 2003 » (above), Tableau 86, printed pp. 150–155 | read on the page (born-digital text; the blocks add up to the printed total) |
+| `saaq_all_vehicles` | 2002–2005 | the same | SAAQ, « Bilan 2007 », Tableau 86 (2002–2007), PDF pp. 152–157 (a scan) | read on the scanned page by eye |
+| `saaq_all_vehicles` | 2006–2010 | the same | SAAQ, « Bilan 2011 », Tableau 88 (2006–2011), PDF pp. 152–158 (a scan) | read on the scanned page by eye |
+| `statcan_road_vehicles_four_wheels` | 1992–1998 | passenger automobiles + trucks and buses, row « Laval » of the list by region of residence (census divisions). **Another measure: in the table and drawn, not used** | Statistics Canada, catalogue 53-219 (above), Table 2 (PDF pp. 18, 18, 18, 18, 18, 17 and 19) | 1992–1995 read in the text layer and on the scanned page by eye; 1996–1998 read by eye by a reader only, twice, on the page image in a browser (December 9, 2026) |
+| `regie_all_vehicles` | 1980–1988 | « véhicules en circulation », total of the six « catégories d'usages », « Région de résidence: LAVAL », one of the sixteen administrative regions defined in 1987 | Régie de l'assurance automobile du Québec, 1990 (above), Tableau 32, printed p. 71 | read in the text layer and on the scanned page by eye |
+| `federal_county_row` | 1957–1959 | row « Laval » of the list of counties of Québec, « Counties (including cities) »: vehicles by residence of the owner | Dominion Bureau of Statistics, catalogue 53-203 (above), Table 4 (PDF pp. 11, 13 and 11) | read on the scanned page by eye |
+| `federal_county_row` | 1947–1953, 1955 | the same row when the reports count **licences by issuing office**, not by the owner's residence | catalogue 53-203, Table 4 (PDF pp. 37, 12, 15, 20, 14, 13, 11 and 19) | read on the scanned page by eye |
+| `federal_ile_jesus_row` | 1941–1942 | a row « Ile-Jésus » of the list by county, trailers included (127 and 78); whether by residence or by office is not stated on the page read | Dominion Bureau of Statistics, catalogue 53-201 (above), issues of 1941 and 1942, Table 7, PDF p. 15 | read on the scanned page by eye |
+| `federal_county_excluding_towns`, `federal_town` | 1929–1940 (towns from 1926) | the row of the county of Laval in the table of counties (the Québec yearbook's table of the same figures: « à l'exception des cités et villes »), and the rows of the towns printed apart: Laval-des-Rapides, Laval-sur-le-Lac, Sainte-Rose, and Plage Laval from 1939. The issues of 1926–1928 print the towns and no county row | catalogue 53-201, issues of 1926 to 1940, the table of registrations in cities, towns and municipalities (PDF page of each issue in the table) | read on the scanned page by eye |
+| `yearbook_county_excluding_towns`, `yearbook_town` | 1926–1938 (towns 1926–1928) | the row « Laval » of the yearbook's table of automobiles registered in the counties, « à l'exception des cités et villes »; and, for 1926–1928, the rows « Laval-des-Rapides », « Laval-sur-le-Lac » and « Ste-Rose » of its table of towns (a fourth row, « Laval-de-Montréal », is entered as printed and is in no sum) | Québec, « Annuaire statistique », volumes of 1927 to 1939 on BAnQ numérique (records above); for 1926–1928, pp. 386–387, 361–362 and 369–370 | read by eye by a reader only: 1926–1928 twice on the page image in a browser (December 9, 2026); 1929–1938 in the reading passes of December 7, 2026, not re-read |
+| `sum_county_of_laval_and_towns_yearbook_rows` | 1926–1928 | **a sum made for this record**: the yearbook's county row + its three towns (1,307; 1,380; 1,853) | the rows above | arithmetic on figures read by a reader only |
+| `sum_county_of_laval_and_towns_federal_rows` | 1929–1940 | **a sum made for this record**: the federal county row + the federal rows of the towns of the same year (1,756 in 1929; 2,701 in 1940) | the rows above | arithmetic on rows read on the scanned page by eye |
+| `recorded_only` | 1977, 1985 | two rows that are not a count for Laval as a whole: « Laval », a provincial electoral county, registrations by issuing office (38,774); a row « Laval-des-Rapides » of a list by region of residence (130,602), whose territory is not established. **In the table only; not drawn, not used** | Statistics Canada, catalogue 53-219, issues of 1977 and 1985, Table 2 (PDF pp. 16 and 19) | read on the scanned page by eye |
+
+Not in this table: Laval's vehicles by type of use and type of vehicle (the
+note and the videos use all vehicles only).
+
+**The territory.** From 2011 the SAAQ's count for region 13 equals, in every
+year to 2024, this repository's count for the municipality of Laval
+(`vehicles_by_municipality.csv`, code 65005; checked at each run of
+`scripts/history_laval.py`). Before 1998 each source prints its own unit: the
+Régie's region of residence, Statistics Canada's census division, and, in the
+federal reports and the yearbook, a **county of Laval** whose row in the
+yearbook's table leaves cities and towns out, with towns printed apart. **That
+the county of Laval was Île Jésus, and that the towns added to its row were on
+it, rests on no document read.** The sums of 1926–1940 are therefore labelled
+sums of a county row and of towns, not counts of Île Jésus.
+
+### The tests (`history_tests_laval.txt`), by the rule set out above
+
+- **1998–2010, the same series as the open data.** In the thirteen
+  edition-years that the SAAQ's editions of 2011, 2017 and 2019 share with the
+  open data (2011–2019) the total for Laval is the same in every one. On the
+  years common to two successive editions (2002 and 2003; 2006 and 2007) the
+  totals differ by 0 or 1 vehicle, and automobiles and light trucks on the road
+  network by at most 0.05 %. The personal-use class of the editions of 2003
+  and 2007 is 2.3 % below that of the 2011 edition (an earlier
+  classification, as for the island); it is not used here.
+- **2023–2025.** The published totals for Laval (308,821; 308,593; 310,449)
+  equal the number of rows of the released files for 2023 and 2024.
+- **1992–1998, another measure.** In 1998 Statistics Canada's total for Laval
+  (185,169) equals the SAAQ's automobiles and light trucks, taxis, buses,
+  school buses and trucks of the 2003 edition (185,169), and its two columns
+  equal theirs: as for the island, the federal table is the SAAQ's count of
+  road vehicles of four wheels or more, 6.2 % below all vehicles (197,492). It
+  is not joined and not used for the value of a year.
+- **1980–1988, no shared year.** The Régie's six categories add up to its
+  printed total in every year; no year is shared with a tested source.
+- **The county row in two publications.** The federal reports' county row
+  equals the yearbook's in 1929–1936 and is higher by 60 in 1937 and by 68 in
+  1938 (cause not established; the same was found for the City of Montréal's
+  rows of 1936–1938). Of the nine town figures of 1926–1928, eight are the
+  same in both; **for Laval-des-Rapides in 1928 the yearbook has 273 and the
+  federal page 271.** Both are in the table; the sum uses the yearbook's 273
+  (1,853; it would be 1,851 with 271).
+- **Two steps kept as printed.** 2,701 (the sum of 1940) → 3,267 (the row
+  « Ile-Jésus » of 1941) → 2,515 (1942): the two printings are probably not
+  the same kind of count; not established. 7,381 (1953) → 15,246 (1955) →
+  14,719 (1957): to 1955 the rows are licences issued at offices, from 1957
+  vehicles by the owner's residence.
+- **The tables against this repository's own tables.** `scripts/history_laval.py`
+  checks, at each run, the SAAQ's count for region 13 against the municipality
+  of Laval in `vehicles_by_municipality.csv` (2011–2024) and against the block
+  totals of the published tables (2023–2025), each sum against its county row
+  and its towns, every interpolated value against its two neighbouring counts,
+  and the two tables of values on disk against the values recomputed.
+
+### The value used each year (`history_laval_values_by_year.csv`, `history_two_islands_values_by_year.csv`)
+
+Written by `scripts/history_laval.py` from the table of figures and from the
+island's value of each year
+(`video-cars-in-montreal-1899-2025/island_values_by_year_1899-2025.csv`).
+
+| Years | Laval's value | Status |
+|---|---|---|
+| 1899–1925 (27 years) | the island of Montréal's value of the year × Laval's share of 1926 (1,307 against 46,812) | a model |
+| 1926–1940 | the sum of the county of Laval and of the towns printed apart (1926–1928 the yearbook's rows; 1929–1940 the federal reports') | sum of published rows |
+| 1941–1942 | the row « Ile-Jésus » | published count |
+| 1943–1946 | an interpolation, **used only to split the one row the federal reports print for the two islands** (« Iles-de-Montréal & Jésus »): the total shown is that row and nothing is added for Laval | a model, for the split only |
+| 1947–1953, 1955 | the county row by issuing office | published count |
+| 1954, 1956 | interpolated | a model |
+| 1957–1959 | the county row by owner's residence | published count |
+| 1960–1979 | interpolated | a model |
+| 1980–1988 | the Régie's regional total | published count |
+| 1989–1997 | interpolated between 1988 and 1998 (Statistics Canada's rows are another measure and are not used) | a model |
+| 1998–2025 | the SAAQ's vehicles in circulation, region 13 | published count |
+
+Laval's value is a figure as printed in 65 of the 127 years and a model in 62.
+The interpolation is the island's: a shape-preserving (monotone) piecewise
+cubic curve on the logarithm between the neighbouring counts, each count
+placed at December 31 of its year.
+
+**The status of a year of the total.** « Published count » where both parts
+are counts, or where one part is a model and is under 5 % of the total (the
+table names that part and its share); « published count and interpolated
+value » where one part is a model of 5 % or more; « interpolated value » where
+both are. By that rule: 77 years are published counts (in 11 of them,
+1915–1925, Laval's part is a model, 2.72 % of the total), 4 years have one
+part counted and the other modelled (1939, 1940 and 1942, the island's part;
+1956, Laval's, 5.21 % of the total), and 46 years have both parts modelled
+(1899–1914, 1954, 1960–1979, 1989–1997). The island of Montréal and Laval
+together: 48,119 in 1926, 1,315,523 in 2022 (the highest value) and 1,306,141
+in 2025.
+
+**Limits.** The counts behind the values are of several kinds and are not one
+series: only the SAAQ's years from 1998 are a tested series. The rows of
+1947–1953 and 1955 (and the island's of 1947–1956) are licences by issuing
+office. Trailers are included in Laval's figures of 1936 and 1939–1942. The
+location of the towns added to the county row rests on no document read. Over
+1960–1979 the curve runs from 22,226 to 112,119 and carries no information on
+the shape of the growth between them. The values of 1989–1997 lie between two
+counts of different kinds (the Régie's total of 1988, the SAAQ's of 1998).
+
+**Open points.**
+
+- No figure for Laval, or for a unit that would stand for it, was found for
+  1899–1925, 1943–1946 (one row with the island of Montréal), 1954, 1956,
+  1960–1979 or 1989–1991 in the sources read. The yearbook's volumes before
+  that of 1927 and the federal issues of 1924 and 1925 were not read page by
+  page for a row of Laval; the SAAQ's printed editions for 1989 to 2002 other
+  than « Bilan 2003 » were not consulted.
+- The yearbook's county rows of 1926–1938 were read by a reader only; eight
+  of them (1929–1936) are the same on the federal pages.
+- In 2010 Laval's total rises by 9,315 vehicles (+3.6 %), against 5,255 in
+  2009 and 4,053 in 2011. What that step is is not established.
+- Between the open data of 2022 and the published tables of 2023 Laval's total
+  goes from 309,508 to 308,821 while its automobiles and light trucks of
+  personal use go from 248,020 to 252,161. Whether part of that movement is a
+  difference of classification between the two sources is not established.
+- Population: no rate per 1,000 residents is given for Laval here.
+- The table `history_laval_series.csv` (157 rows) is a subset of the full table
+  of the figures found for Laval, by kind and source, which is in the folder of
+  the video of the island of Montréal and Laval:
+  [`video-cars-in-montreal-and-laval-1899-2025/tables/laval_counts_by_kind.csv`](../video-cars-in-montreal-and-laval-1899-2025/tables/laval_counts_by_kind.csv)
+  (292 rows; it adds Laval by type of use and of vehicle). The values are the
+  same in both.
+
 ## Gaps
 
 - **1989–1991, the island:** nothing was found. The SAAQ's printed editions for
@@ -512,6 +683,11 @@ rates per 1,000 residents; the long record; the decision not to draw
 the tested series.
 
 ## Wording kept in the tables
+
+`history_laval_series.csv` and `history_tests_laval.txt` were assembled on
+December 9, 2026; in the tests file « the anchor » is the open data, « the
+island's rule » is the rule set out above, and « a reader » is a separate
+reading pass by eye.
 
 The six `history_` files are copied as they were assembled
 (`history_long_record.csv` as revised twice on December 7, 2026). A few words in

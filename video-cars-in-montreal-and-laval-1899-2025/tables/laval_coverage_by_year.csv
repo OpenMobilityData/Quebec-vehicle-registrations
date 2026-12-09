@@ -1,0 +1,128 @@
+year,kinds_with_a_figure,kind_used_for_the_value,laval_value,status
+1899,,,0,a model
+1900,,,0,a model
+1901,,,0,a model
+1902,,,0,a model
+1903,,,0,a model
+1904,,,1,a model
+1905,,,2,a model
+1906,,,3,a model
+1907,,,6,a model
+1908,,,7,a model
+1909,,,11,a model
+1910,,,17,a model
+1911,,,44,a model
+1912,,,80,a model
+1913,,,118,a model
+1914,,,139,a model
+1915,,,143,a model
+1916,,,194,a model
+1917,,,259,a model
+1918,,,311,a model
+1919,,,382,a model
+1920,,,446,a model
+1921,,,623,a model
+1922,,,723,a model
+1923,,,826,a model
+1924,,,996,a model
+1925,,,1136,a model
+1926,"ile_jesus_sum_county_and_towns_yearbook_rows [parts only: federal_town, yearbook_county_excluding_towns, yearbook_town]",sum of the county of Laval and the towns printed apart (yearbook's rows),1307,sum of published rows
+1927,"ile_jesus_sum_county_and_towns_yearbook_rows [parts only: federal_town, yearbook_county_excluding_towns, yearbook_town]",sum of the county of Laval and the towns printed apart (yearbook's rows),1380,sum of published rows
+1928,"ile_jesus_sum_county_and_towns_yearbook_rows [parts only: federal_town, yearbook_county_excluding_towns, yearbook_town]",sum of the county of Laval and the towns printed apart (yearbook's rows),1853,sum of published rows
+1929,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1756,sum of published rows
+1930,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1782,sum of published rows
+1931,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1823,sum of published rows
+1932,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1755,sum of published rows
+1933,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1796,sum of published rows
+1934,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1800,sum of published rows
+1935,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),1857,sum of published rows
+1936,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),2194,sum of published rows
+1937,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),2285,sum of published rows
+1938,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town, yearbook_county_excluding_towns]",sum of the county of Laval and the towns printed apart (federal pages' rows),2415,sum of published rows
+1939,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town]",sum of the county of Laval and the towns printed apart (federal pages' rows),2601,sum of published rows
+1940,"ile_jesus_sum_county_and_towns_federal_rows [parts only: federal_county_excluding_towns, federal_town]",sum of the county of Laval and the towns printed apart (federal pages' rows),2701,sum of published rows
+1941,federal_ile_jesus_total,row « Ile-Jésus »,3267,published count
+1942,federal_ile_jesus_total,row « Ile-Jésus »,2515,published count
+1943,,,2533,a model
+1944,,,2587,a model
+1945,,,2680,a model
+1946,,,2818,a model
+1947,federal_county_total,county row by issuing office,3007,published count
+1948,federal_county_total,county row by issuing office,3712,published count
+1949,federal_county_total,county row by issuing office,4935,published count
+1950,federal_county_total,county row by issuing office,5501,published count
+1951,federal_county_total,county row by issuing office,6226,published count
+1952,federal_county_total,county row by issuing office,6910,published count
+1953,federal_county_total,county row by issuing office,7381,published count
+1954,,,10886,a model
+1955,federal_county_total,county row by issuing office,15246,published count
+1956,,,14980,a model
+1957,federal_county_total,county row by owner's residence,14719,published count
+1958,federal_county_total,county row by owner's residence,18873,published count
+1959,federal_county_total,county row by owner's residence,22226,published count
+1960,,,24882,a model
+1961,,,27610,a model
+1962,,,30393,a model
+1963,,,33217,a model
+1964,,,36074,a model
+1965,,,38961,a model
+1966,,,41883,a model
+1967,,,44850,a model
+1968,,,47882,a model
+1969,,,51007,a model
+1970,,,54262,a model
+1971,,,57694,a model
+1972,,,61360,a model
+1973,,,65332,a model
+1974,,,69697,a model
+1975,,,74560,a model
+1976,,,80051,a model
+1977, [parts only: recorded_not_a_count_of_laval],,86329,a model
+1978,,,93590,a model
+1979,,,102082,a model
+1980,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",112119,published count
+1981,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",125615,published count
+1982,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",130065,published count
+1983,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",133856,published count
+1984,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",137180,published count
+1985,regie_all_vehicles [parts only: recorded_not_a_count_of_laval],"Régie, vehicles in circulation (regional total)",143144,published count
+1986,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",155204,published count
+1987,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",166078,published count
+1988,regie_all_vehicles,"Régie, vehicles in circulation (regional total)",172194,published count
+1989,,,175784,a model
+1990,,,178813,a model
+1991,,,181386,a model
+1992,statcan_road_vehicles_four_wheels,,183620,a model
+1993,statcan_road_vehicles_four_wheels,,185643,a model
+1994,statcan_road_vehicles_four_wheels,,187588,a model
+1995,statcan_road_vehicles_four_wheels,,189595,a model
+1996,statcan_road_vehicles_four_wheels,,191811,a model
+1997,statcan_road_vehicles_four_wheels,,194389,a model
+1998,all_vehicles; statcan_road_vehicles_four_wheels,"SAAQ, vehicles in circulation, region 13",197492,published count
+1999,all_vehicles,"SAAQ, vehicles in circulation, region 13",201565,published count
+2000,all_vehicles,"SAAQ, vehicles in circulation, region 13",206168,published count
+2001,all_vehicles,"SAAQ, vehicles in circulation, region 13",211563,published count
+2002,all_vehicles,"SAAQ, vehicles in circulation, region 13",217546,published count
+2003,all_vehicles,"SAAQ, vehicles in circulation, region 13",225431,published count
+2004,all_vehicles,"SAAQ, vehicles in circulation, region 13",232308,published count
+2005,all_vehicles,"SAAQ, vehicles in circulation, region 13",236770,published count
+2006,all_vehicles,"SAAQ, vehicles in circulation, region 13",241485,published count
+2007,all_vehicles,"SAAQ, vehicles in circulation, region 13",246440,published count
+2008,all_vehicles,"SAAQ, vehicles in circulation, region 13",251942,published count
+2009,all_vehicles,"SAAQ, vehicles in circulation, region 13",257197,published count
+2010,all_vehicles,"SAAQ, vehicles in circulation, region 13",266512,published count
+2011,all_vehicles,"SAAQ, vehicles in circulation, region 13",270565,published count
+2012,all_vehicles,"SAAQ, vehicles in circulation, region 13",274886,published count
+2013,all_vehicles,"SAAQ, vehicles in circulation, region 13",279983,published count
+2014,all_vehicles,"SAAQ, vehicles in circulation, region 13",282113,published count
+2015,all_vehicles,"SAAQ, vehicles in circulation, region 13",284860,published count
+2016,all_vehicles,"SAAQ, vehicles in circulation, region 13",288800,published count
+2017,all_vehicles,"SAAQ, vehicles in circulation, region 13",295437,published count
+2018,all_vehicles,"SAAQ, vehicles in circulation, region 13",297038,published count
+2019,all_vehicles,"SAAQ, vehicles in circulation, region 13",301014,published count
+2020,all_vehicles,"SAAQ, vehicles in circulation, region 13",304526,published count
+2021,all_vehicles,"SAAQ, vehicles in circulation, region 13",307938,published count
+2022,all_vehicles,"SAAQ, vehicles in circulation, region 13",309508,published count
+2023,all_vehicles,"SAAQ, vehicles in circulation, region 13",308821,published count
+2024,all_vehicles,"SAAQ, vehicles in circulation, region 13",308593,published count
+2025,all_vehicles,"SAAQ, vehicles in circulation, region 13",310449,published count

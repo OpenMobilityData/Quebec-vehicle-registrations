@@ -1,0 +1,22 @@
+Territory check: the SAAQ's region 13 against the municipality of Laval, computed December 9, 2026
+Open data 2011-2022, rows with region code 13: rows; distinct municipality codes; the code; distinct MRC codes; MRC name; region name
+  2011: 270565; 1; 65005; 1; Laval; Laval
+  2012: 274886; 1; 65005; 1; Laval; Laval
+  2013: 279983; 1; 65005; 1; Laval; Laval
+  2014: 282113; 1; 65005; 1; Laval; Laval
+  2015: 284860; 1; 65005; 1; Laval; Laval
+  2016: 288800; 1; 65005; 1; Laval; Laval
+  2017: 295437; 1; 65005; 1; Laval; Laval
+  2018: 297038; 1; 65005; 1; Laval; Laval
+  2019: 301014; 1; 65005; 1; Laval; Laval
+  2020: 304526; 1; 65005; 1; Laval; Laval
+  2021: 307938; 1; 65005; 1; Laval; Laval
+  2022: 309508; 1; 65005; 1; Laval; Laval
+Open data 2011-2022, rows with municipality code 65005 or MRC code 65 OUTSIDE region 13: 0
+Release 03.06.34729 (2023, 2024), rows with region 13: rows; with municipality name « Laval »; distinct names; with a postal area beginning H7
+  2023: 308821; 308821; 1; 307284
+  2024: 308593; 308593; 1; 307303
+Release, rows with municipality name « Laval » outside region 13: 0
+Release, rows with a postal area beginning H7 and another region (the postal address is not the municipality of record): 2023 region 14: 94; 2023 region 15: 155; 2023 region 16: 37; 2023 region 4: 13; 2023 region 5: 4; 2023 region 6: 293; 2023 region 7: 5; 2023 region none: 15; 2024 region 14: 64; 2024 region 15: 105; 2024 region 16: 35; 2024 region 2: 1; 2024 region 3: 1; 2024 region 4: 7; 2024 region 5: 4; 2024 region 6: 261; 2024 region 7: 5; 2024 region none: 101
+Result: in the SAAQ's files the region of Laval (13), the MRC of Laval (65) and the municipality of Laval (65005) are the same rows
+in every year 2011-2024: one series serves the three names. Before 1965 Île Jésus held several municipalities (general knowledge, not verified against a document here).
