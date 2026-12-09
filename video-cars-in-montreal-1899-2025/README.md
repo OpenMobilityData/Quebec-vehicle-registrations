@@ -32,6 +32,12 @@ column `kind_of_count` of the table names the kind for each year.
 
 The largest count is 1,007,274 (end of 2021); the count at the end of 2025 is 995,692.
 
+Two things to know about the middle of the record, both stated row by row in the table of the long record
+([`history_long_record.csv`](../derived/tables/history_long_record.csv)): the figures of 1943–1946 are a row the
+federal reports print for the two islands together (« Iles-de-Montréal & Jésus »), so they include Île Jésus
+(Laval); and the figures of 1947–1956 are licences counted by issuing office in the counties of the island, not by
+the owner's residence.
+
 **Interpolated values: the other 49 years.** For these years no count of registered vehicles for the island was
 found in the sources read (which is not a statement that none exists). The value shown is a model, not a count:
 
