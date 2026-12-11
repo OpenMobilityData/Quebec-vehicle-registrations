@@ -11,6 +11,9 @@ Since the revision of December 9, 2026: Laval, and the island of Montréal and L
 history_laval_*, history_two_islands_values_by_year): the figures found for Laval and the values shown each year in the
 two videos, where the years with no count are filled by a model (an interpolated value is a model, not a count and
 never a forecast). Run scripts/history_laval.py and the figure script laval-and-two-islands before this one.
+Since December 11, 2026: one more slide after the two of Laval, the 82 municipalities of the Communauté métropolitaine de
+Montréal (scripts/history_region.py, which reads and checks the two tables of video-cars-in-greater-montreal-1899-2025/;
+figure script region-82). Nothing is added to the note. Run the figure script region-82 before this one.
 Run:  ~/.venvs/omd/bin/python scripts/build_docs.py [--final]   ->  docs/vehicle_registrations_deck_en.pdf, docs/vehicle_registrations_note_en.pdf
 """
 import datetime
@@ -24,6 +27,7 @@ import pandas as pd
 
 import history as hist
 import history_laval as hl
+import history_region as hreg
 import paths
 import published_2023_2025 as pub
 
@@ -312,6 +316,26 @@ SL_TWO = hslide("The island of Montréal and Laval, " + rg(TW.index) + ": the va
     + str(len(TW_MIXED)) + " years one part is a count and the other a model; in " + str(len(TW_BOTH)) + " years (" + runs(TW_BOTH.index) + ") both are models. An interpolated value is a model, not a count and never a forecast.",
     "The counts are of several kinds and are not one series. In " + runs(LA_COMBINED) + " the federal reports print one row for the two islands: the total is that row, and its split is a model."], h=0.60)
 
+# The 82 municipalities of the Communauté métropolitaine de Montréal (stage 16, scripts/history_region.py): the island of
+# Montréal, Laval and « the ring » (the 65 others), as shown each year in the video « Cars in Greater Montréal »; read from
+# the two tables of video-cars-in-greater-montreal-1899-2025/ (its method page: README.md, sections 2 and 10).
+hreg.check()
+RG_D, RG_R, RG_S = hreg.region(), hreg.ring(), hreg.summary()
+RG_CY = RG_S["ring_years"][hreg.COUNT]                                     # the ring counted: 2011-2024
+RG_EST, RG_MOD = RG_S["ring_years"][hreg.EST], RG_S["ring_years"][hreg.MOD]
+RG_SOLID = RG_S["shown_years"]["published count"]
+RG_UP = RG_R.upper_end.dropna()
+RG_PEAK, RG_LAST = RG_S["counted_peak"], RG_S["last"]
+assert RG_LAST == TW_LAST == 2025 and RG_SOLID == RG_CY and RG_EST[-1] == RG_LAST            # nothing after 2025; the total is a count exactly when the ring is
+RG_PAGE = "video-cars-in-greater-montreal-1899-2025/README.md"
+SL_REGION = hslide("Greater Montréal, " + rg(RG_D.index) + ": the values shown each year", "region-82", "region_82_by_part", [
+    "The 82 municipalities of the Communauté métropolitaine de Montréal: the island of Montréal, Laval and the 65 others («~the ring~»). Together " + n(RG_D.total[RG_CY[0]])
+    + " vehicles in " + str(RG_CY[0]) + ", " + n(RG_D.total[RG_PEAK]) + " in " + str(RG_PEAK) + " (the largest total counted) and " + n(RG_D.total[RG_LAST]) + " in " + str(RG_LAST) + ".",
+    "Outside the island and Laval the municipalities are counted only in " + rg(RG_CY) + ". Earlier, the ring is an estimate from old counties or regions multiplied by a later share ("
+    + str(len(RG_EST) - 1) + " years) or is interpolated or scaled (" + str(len(RG_MOD)) + " years); " + str(RG_LAST) + " is an estimate. Dotted: its upper end, to " + str(int(RG_UP.index.max())) + ".",
+    "Solid: a published count (the total: " + rg(RG_SOLID) + "); long dashes: an estimate; short dashes: a model, not a count and never a forecast. The counts are of several kinds and are not one series. "
+    "Rules and limits: \\href{https://github.com/OpenMobilityData/Quebec-vehicle-registrations/blob/main/" + RG_PAGE + "}{\\texttt{" + RG_PAGE + "}}."], h=0.58)
+
 
 def cmprow(label, scope, q, foot):
     r = [cmpt.loc[(scope, q, foot, y)] for y in (2023, 2024)]
@@ -469,7 +493,7 @@ Automobiles and light trucks & """ + " & ".join(n(mau[y]) for y in (2011, 2021, 
 \end{itemize}
 \end{frame}
 
-""" + SL_ISLAND + "\n" + SL_PER1000 + "\n" + SL_PER1000_14 + "\n" + SL_LONG + "\n" + SL_LIMITS + "\n" + SL_LAVAL + "\n" + SL_TWO + r"""
+""" + SL_ISLAND + "\n" + SL_PER1000 + "\n" + SL_PER1000_14 + "\n" + SL_LONG + "\n" + SL_LIMITS + "\n" + SL_LAVAL + "\n" + SL_TWO + "\n" + SL_REGION + r"""
 \begin{frame}{Vehicles by age: nothing inferred}
 """ + fig("age-bands", "age_bands") + r"""
 \end{frame}
