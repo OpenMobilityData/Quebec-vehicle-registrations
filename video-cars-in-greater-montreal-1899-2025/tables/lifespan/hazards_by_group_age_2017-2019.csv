@@ -1,0 +1,169 @@
+group,age,age_label,n_start,n_next,ratio,hazard,capped,no_start,window,basis
+automobiles and light trucks,-1,-1,136935.0,807287.0,5.895402928396685,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,0,0,837116.0,872828.0,1.042660754304063,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,1,1,868764.0,834824.0,0.9609330036695811,0.03906699633041888,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,2,2,821393.0,774826.0,0.9433072840893458,0.05669271591065417,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,3,3,740456.0,712037.0,0.9616195965729226,0.03838040342707738,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,4,4,708171.0,692785.0,0.9782736090576993,0.021726390942300666,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,5,5,700593.0,683094.0,0.9750225880075879,0.024977411992412102,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,6,6,642276.0,620322.0,0.9658184331969434,0.03418156680305662,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,7,7,672188.0,645123.0,0.9597359667235952,0.04026403327640482,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,8,8,661821.0,631277.0,0.9538485481723911,0.046151451827608936,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,9,9,590652.0,559510.0,0.9472752145087124,0.05272478549128756,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,10,10,586670.0,540584.0,0.9214447645183834,0.07855523548161658,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,11,11,511363.0,456723.0,0.8931483114734543,0.1068516885265457,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,12,12,441974.0,378873.0,0.8572291582762787,0.14277084172372134,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,13,13,373567.0,308445.0,0.825675180088177,0.17432481991182303,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,14,14,310644.0,249699.0,0.8038107930621547,0.19618920693784525,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,15,15,245425.0,190534.0,0.7763430783335031,0.22365692166649687,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,16,16,160240.0,120300.0,0.7507488766849726,0.2492511233150274,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,17,17,117156.0,86980.0,0.7424288982211752,0.2575711017788248,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,18,18,89155.0,66576.0,0.7467444338511581,0.2532555661488419,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,19,19,64899.0,48500.0,0.7473150587836485,0.25268494121635154,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,20,20,45668.0,34432.0,0.7539633879302794,0.2460366120697206,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,21,21,27485.0,21216.0,0.7719119519738039,0.2280880480261961,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,22,22,19667.0,15517.0,0.7889866273452992,0.21101337265470077,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,23,23,17216.0,14088.0,0.8183085501858736,0.18169144981412644,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,24,24,13601.0,11340.0,0.833762223365929,0.16623777663407102,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,25,25,11825.0,10047.0,0.8496405919661734,0.15035940803382664,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,26,26,10419.0,8940.0,0.8580477972934063,0.1419522027065937,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,27,27,8817.0,7826.0,0.8876034932516729,0.11239650674832713,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,28,28,7905.0,7064.0,0.8936116382036685,0.10638836179633149,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,29,29,7151.0,6372.0,0.8910641868270172,0.10893581317298284,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,30,30,6035.0,5537.0,0.9174813587406794,0.08251864125932062,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,31,31,4848.0,4407.0,0.9090346534653465,0.09096534653465349,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,32,32,4062.0,3886.0,0.9566715903495815,0.04332840965041851,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,33,33,3359.0,3111.0,0.9261685025305151,0.07383149746948492,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,34,34,2106.0,2029.0,0.9634377967711301,0.03656220322886994,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,35,35,1294.0,1254.0,0.9690880989180835,0.03091190108191655,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,36,36,1594.0,1516.0,0.9510664993726474,0.04893350062735258,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,37,37,2112.0,2061.0,0.9758522727272727,0.024147727272727293,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,38,38,2447.0,2383.0,0.9738455251328157,0.026154474867184252,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,39,39,2289.0,2237.0,0.9772826561817387,0.022717343818261293,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+automobiles and light trucks,40,40+,22750.0,22488.0,0.9884835164835165,0.011516483516483489,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,-1,-1,1137.0,20881.0,18.36499560246262,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,0,0,19884.0,26893.0,1.3524944679139006,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,1,1,25290.0,25111.0,0.9929221035982602,0.007077896401739836,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,2,2,26889.0,25528.0,0.9493845066755923,0.050615493324407734,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,3,3,28282.0,26510.0,0.9373453079697334,0.06265469203026663,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,4,4,26726.0,25251.0,0.944810297088977,0.055189702911022986,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,5,5,23547.0,22131.0,0.9398649509491654,0.060135049050834555,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,6,6,18951.0,17844.0,0.941586195979104,0.05841380402089602,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,7,7,15616.0,14735.0,0.9435835040983607,0.05641649590163933,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,8,8,22636.0,21248.0,0.9386817458915002,0.06131825410849978,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,9,9,27031.0,25043.0,0.9264548111427621,0.07354518885723793,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,10,10,20201.0,18924.0,0.9367853076580367,0.06321469234196331,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,11,11,19655.0,18354.0,0.9338081912999237,0.06619180870007635,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,12,12,22595.0,21086.0,0.9332153131223722,0.06678468687762784,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,13,13,20866.0,19102.0,0.9154605578452986,0.08453944215470144,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,14,14,18871.0,17440.0,0.9241693603942558,0.07583063960574421,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,15,15,15800.0,14472.0,0.9159493670886076,0.08405063291139236,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,16,16,11149.0,10273.0,0.9214279307561216,0.07857206924387838,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,17,17,9714.0,8866.0,0.9127033148033765,0.08729668519662348,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,18,18,8541.0,7817.0,0.9152324083830933,0.08476759161690672,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,19,19,6378.0,5765.0,0.9038883662590154,0.09611163374098464,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,20,20,5226.0,4697.0,0.8987753539992346,0.10122464600076542,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,21,21,4446.0,4100.0,0.9221772379667117,0.0778227620332883,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,22,22,3509.0,3195.0,0.9105158164719294,0.08948418352807064,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,23,23,2767.0,2464.0,0.8904951210697506,0.1095048789302494,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,24,24,2285.0,2014.0,0.8814004376367615,0.11859956236323854,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,25,25,1880.0,1774.0,0.9436170212765957,0.05638297872340425,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,26,26,1621.0,1401.0,0.8642813078346699,0.13571869216533006,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,27,27,1303.0,1185.0,0.9094397544128934,0.09056024558710662,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,28,28,1069.0,945.0,0.8840037418147801,0.11599625818521986,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,29,29,938.0,839.0,0.894456289978678,0.10554371002132201,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,30,30,988.0,899.0,0.909919028340081,0.09008097165991902,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,31,31,1390.0,1245.0,0.89568345323741,0.10431654676258995,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,32,32,2137.0,1893.0,0.8858212447356106,0.11417875526438936,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,33,33,2771.0,2432.0,0.877661494045471,0.122338505954529,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,34,34,2632.0,2263.0,0.8598024316109423,0.14019756838905773,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,35,35,2261.0,2022.0,0.8942945599292349,0.1057054400707651,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,36,36,1746.0,1529.0,0.8757159221076747,0.12428407789232532,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,37,37,1210.0,1166.0,0.9636363636363636,0.036363636363636376,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,38,38,1114.0,1075.0,0.9649910233393177,0.035008976660682256,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,39,39,985.0,926.0,0.9401015228426396,0.05989847715736041,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+motorcycles and mopeds,40,40+,6056.0,5954.0,0.9831571994715984,0.01684280052840159,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,-1,-1,20357.0,54826.0,2.6932259173748587,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,0,0,53050.0,59653.0,1.1244674835061264,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,1,1,56308.0,55384.0,0.9835902536051716,0.016409746394828395,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,2,2,52355.0,51148.0,0.9769458504440837,0.023054149555916337,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,3,3,53573.0,52158.0,0.9735874414350513,0.02641255856494873,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,4,4,55924.0,54484.0,0.9742507689006509,0.025749231099349124,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,5,5,53560.0,52107.0,0.9728715459297984,0.02712845407020159,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,6,6,52263.0,50875.0,0.9734420144270325,0.026557985572967513,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,7,7,46204.0,44633.0,0.9659986148385421,0.0340013851614579,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,8,8,51914.0,50125.0,0.965539160919983,0.03446083908001696,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,9,9,59432.0,57670.0,0.970352671961233,0.029647328038767018,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,10,10,56317.0,54489.0,0.9675408846351901,0.03245911536480994,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,11,11,54007.0,52051.0,0.9637824726424352,0.03621752735756478,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,12,12,50138.0,48186.0,0.9610674538274363,0.0389325461725637,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,13,13,51870.0,50000.0,0.963948332369385,0.03605166763061496,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,14,14,52256.0,50379.0,0.9640806797305572,0.03591932026944278,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,15,15,44984.0,43319.0,0.9629868397652499,0.0370131602347501,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,16,16,39018.0,37482.0,0.9606335537444256,0.039366446255574394,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,17,17,36631.0,35132.0,0.959078376238705,0.040921623761295045,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,18,18,31448.0,30184.0,0.9598066649707454,0.040193335029254595,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,19,19,25822.0,24558.0,0.9510494926806599,0.04895050731934014,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,20,20,22397.0,21268.0,0.9495914631423852,0.050408536857614816,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,21,21,20623.0,19514.0,0.9462250884934297,0.05377491150657032,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,22,22,19705.0,18747.0,0.9513828977416899,0.04861710225831006,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,23,23,17343.0,16365.0,0.9436083722539353,0.056391627746064654,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,24,24,16201.0,15128.0,0.9337695203999753,0.0662304796000247,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,25,25,15470.0,14553.0,0.9407239819004525,0.05927601809954752,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,26,26,13671.0,12779.0,0.9347523955818887,0.06524760441811128,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,27,27,12145.0,11468.0,0.9442568958419103,0.055743104158089696,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,28,28,9788.0,9311.0,0.9512668573763793,0.04873314262362072,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,29,29,7702.0,7206.0,0.935601142560374,0.06439885743962603,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,30,30,9148.0,8566.0,0.9363795365107127,0.0636204634892873,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,31,31,13952.0,13181.0,0.9447391055045872,0.05526089449541283,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,32,32,13025.0,12407.0,0.9525527831094049,0.047447216890595056,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,33,33,7826.0,7482.0,0.9560439560439561,0.04395604395604391,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,34,34,4009.0,3789.0,0.945123472187578,0.05487652781242203,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,35,35,1507.0,1421.0,0.9429329794293297,0.05706702057067026,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,36,36,874.0,821.0,0.9393592677345538,0.060640732265446196,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,37,37,836.0,774.0,0.9258373205741627,0.07416267942583732,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,38,38,750.0,697.0,0.9293333333333333,0.07066666666666666,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,39,39,620.0,574.0,0.9258064516129032,0.0741935483870968,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+off-road vehicles,40,40+,5836.0,5685.0,0.9741261137765593,0.025873886223440667,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",-1,-1,17300.0,54883.0,3.17242774566474,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",0,0,48487.0,52012.0,1.0726998989419845,0.0,True,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",1,1,48466.0,46926.0,0.9682251475261008,0.03177485247389922,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",2,2,44572.0,42986.0,0.9644171228573992,0.03558287714260078,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",3,3,40676.0,39553.0,0.9723915822598093,0.027608417740190738,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",4,4,39799.0,38692.0,0.9721852307846931,0.0278147692153069,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",5,5,42563.0,41277.0,0.9697859643352207,0.030214035664779315,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",6,6,42408.0,41321.0,0.9743680437653273,0.025631956234672737,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",7,7,36250.0,35261.0,0.9727172413793104,0.02728275862068963,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",8,8,33197.0,32256.0,0.9716540651263669,0.028345934873633127,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",9,9,37575.0,36308.0,0.9662807717897538,0.0337192282102462,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",10,10,40261.0,38645.0,0.9598619010953529,0.040138098904647146,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",11,11,38711.0,36789.0,0.9503500297073183,0.0496499702926817,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",12,12,35835.0,33663.0,0.9393888656341566,0.06061113436584342,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",13,13,29705.0,28253.0,0.9511193401784211,0.048880659821578853,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",14,14,24298.0,23209.0,0.9551814964194584,0.044818503580541624,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",15,15,20276.0,19163.0,0.9451075162753995,0.05489248372460054,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",16,16,17862.0,16903.0,0.9463106035158437,0.05368939648415627,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",17,17,18335.0,17478.0,0.9532587946550314,0.04674120534496862,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",18,18,18568.0,17640.0,0.950021542438604,0.04997845756139596,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",19,19,17273.0,16505.0,0.9555375441440398,0.0444624558559602,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",20,20,14356.0,13822.0,0.9628030091947618,0.037196990805238195,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",21,21,11544.0,11090.0,0.9606722106722106,0.03932778932778935,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",22,22,11433.0,10942.0,0.9570541415201609,0.042945858479839116,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",23,23,11661.0,11148.0,0.9560072034988423,0.04399279650115773,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",24,24,9938.0,9669.0,0.9729321795129805,0.0270678204870195,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",25,25,8488.0,8248.0,0.9717247879359096,0.02827521206409045,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",26,26,7799.0,7556.0,0.968842159251186,0.031157840748814003,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",27,27,8410.0,8095.0,0.9625445897740785,0.03745541022592147,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",28,28,9613.0,9275.0,0.9648392801414751,0.03516071985852487,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",29,29,10383.0,10063.0,0.9691803910237888,0.030819608976211166,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",30,30,10130.0,9841.0,0.9714708785784798,0.028529121421520198,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",31,31,9209.0,8935.0,0.9702464979910956,0.029753502008904364,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",32,32,8214.0,8018.0,0.9761383004626248,0.02386169953737516,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",33,33,7097.0,6930.0,0.9764689305340285,0.0235310694659715,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",34,34,5429.0,5297.0,0.975686130042365,0.02431386995763496,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",35,35,4513.0,4413.0,0.9778417903833371,0.022158209616662927,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",36,36,5707.0,5662.0,0.99211494655686,0.007885053443140055,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",37,37,7363.0,7235.0,0.9826157816107565,0.017384218389243533,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",38,38,8274.0,8078.0,0.9763113367174281,0.02368866328257191,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",39,39,7792.0,7667.0,0.9839579055441479,0.01604209445585214,False,False,transitions 2017->2018 ... 2018->2019,types recorded
+"buses, heavy and other",40,40+,97658.0,96595.0,0.989115075057855,0.010884924942144991,False,False,transitions 2017->2018 ... 2018->2019,types recorded

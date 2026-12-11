@@ -1,0 +1,101 @@
+version,group,band,remaining
+pooled,automobiles and light trucks,0-9,0.0
+pooled,automobiles and light trucks,10-19,0.0
+pooled,automobiles and light trucks,20-29,0.0
+pooled,automobiles and light trucks,30-34,700.5947332483696
+pooled,automobiles and light trucks,35-39,17419.574465393158
+pooled,automobiles and light trucks,40-49,37993.529082770976
+pooled,automobiles and light trucks,50-59,36239.570395514194
+pooled,automobiles and light trucks,60+,20916.83158759626
+pooled,automobiles and light trucks,all ages,113270.10026452296
+pooled,automobiles and light trucks,share aged 35+ (%),99.38148308193227
+pooled,"buses, heavy and other",0-9,0.0
+pooled,"buses, heavy and other",10-19,0.0
+pooled,"buses, heavy and other",20-29,0.0
+pooled,"buses, heavy and other",30-34,346.7620641948939
+pooled,"buses, heavy and other",35-39,9710.592954570368
+pooled,"buses, heavy and other",40-49,14597.615209554648
+pooled,"buses, heavy and other",50-59,6692.751197219206
+pooled,"buses, heavy and other",60+,4535.647109341572
+pooled,"buses, heavy and other",all ages,35883.36853488069
+pooled,"buses, heavy and other",share aged 35+ (%),99.03364127072456
+pooled,motorcycles and mopeds,0-9,0.0
+pooled,motorcycles and mopeds,10-19,0.0
+pooled,motorcycles and mopeds,20-29,0.0
+pooled,motorcycles and mopeds,30-34,7.92144098244057
+pooled,motorcycles and mopeds,35-39,1823.1163230825637
+pooled,motorcycles and mopeds,40-49,3763.848368141854
+pooled,motorcycles and mopeds,50-59,2983.6342138974965
+pooled,motorcycles and mopeds,60+,2800.8960954613763
+pooled,motorcycles and mopeds,all ages,11379.416441565729
+pooled,motorcycles and mopeds,share aged 35+ (%),99.93038798585924
+pooled,off-road vehicles,0-9,0.0
+pooled,off-road vehicles,10-19,0.0
+pooled,off-road vehicles,20-29,0.0
+pooled,off-road vehicles,30-34,50.15473498983344
+pooled,off-road vehicles,35-39,3998.6639954810166
+pooled,off-road vehicles,40-49,6095.473899681689
+pooled,off-road vehicles,50-59,7219.08511157138
+pooled,off-road vehicles,60+,5994.916354485535
+pooled,off-road vehicles,all ages,23358.29409620945
+pooled,off-road vehicles,share aged 35+ (%),99.78528083094061
+pooled,all groups,0-9,0.0
+pooled,all groups,10-19,0.0
+pooled,all groups,20-29,0.0
+pooled,all groups,30-34,1105.4329734155376
+pooled,all groups,35-39,32951.9477385271
+pooled,all groups,40-49,62450.466560149165
+pooled,all groups,50-59,53135.04091820228
+pooled,all groups,60+,34248.291146884745
+pooled,all groups,all ages,183891.17933717882
+pooled,all groups,share aged 35+ (%),99.39886568926254
+latest5,automobiles and light trucks,0-9,0.0
+latest5,automobiles and light trucks,10-19,0.0
+latest5,automobiles and light trucks,20-29,0.0
+latest5,automobiles and light trucks,30-34,1626.296986976557
+latest5,automobiles and light trucks,35-39,42501.011423096475
+latest5,automobiles and light trucks,40-49,90525.69641956476
+latest5,automobiles and light trucks,50-59,60801.73316317507
+latest5,automobiles and light trucks,60+,23162.80496085853
+latest5,automobiles and light trucks,all ages,218617.54295367142
+latest5,automobiles and light trucks,share aged 35+ (%),99.256099503725
+latest5,"buses, heavy and other",0-9,0.0
+latest5,"buses, heavy and other",10-19,0.0
+latest5,"buses, heavy and other",20-29,0.0
+latest5,"buses, heavy and other",30-34,295.1639424607754
+latest5,"buses, heavy and other",35-39,8101.578664809675
+latest5,"buses, heavy and other",40-49,11821.879710554193
+latest5,"buses, heavy and other",50-59,5224.114573460505
+latest5,"buses, heavy and other",60+,3581.0073795087783
+latest5,"buses, heavy and other",all ages,29023.744270793926
+latest5,"buses, heavy and other",share aged 35+ (%),98.98302596761165
+latest5,motorcycles and mopeds,0-9,0.0
+latest5,motorcycles and mopeds,10-19,0.0
+latest5,motorcycles and mopeds,20-29,0.0
+latest5,motorcycles and mopeds,30-34,17.82650234027896
+latest5,motorcycles and mopeds,35-39,4294.4852773750545
+latest5,motorcycles and mopeds,40-49,7946.121196213387
+latest5,motorcycles and mopeds,50-59,5722.054241731116
+latest5,motorcycles and mopeds,60+,3629.615406512885
+latest5,motorcycles and mopeds,all ages,21610.102624172723
+latest5,motorcycles and mopeds,share aged 35+ (%),99.91750847901878
+latest5,off-road vehicles,0-9,0.0
+latest5,off-road vehicles,10-19,0.0
+latest5,off-road vehicles,20-29,0.0
+latest5,off-road vehicles,30-34,66.55795855276608
+latest5,off-road vehicles,35-39,5412.182702845486
+latest5,off-road vehicles,40-49,8410.640270412456
+latest5,off-road vehicles,50-59,9655.169111640322
+latest5,off-road vehicles,60+,7091.350349274192
+latest5,off-road vehicles,all ages,30635.900392725223
+latest5,off-road vehicles,share aged 35+ (%),99.78274521819318
+latest5,all groups,0-9,0.0
+latest5,all groups,10-19,0.0
+latest5,all groups,20-29,0.0
+latest5,all groups,30-34,2005.8453903303775
+latest5,all groups,35-39,60309.258068126685
+latest5,all groups,40-49,118704.3375967448
+latest5,all groups,50-59,81403.07109000701
+latest5,all groups,60+,37464.77809615438
+latest5,all groups,all ages,299887.29024136334
+latest5,all groups,share aged 35+ (%),99.33113357731297

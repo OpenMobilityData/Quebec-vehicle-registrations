@@ -1,0 +1,14 @@
+# Packages imported by the programs of this folder, with the versions they were run with (Python 3.15.0).
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+matplotlib==3.11.2
+shapely==2.2.0
+geopandas==1.2.0
+pyogrio==0.13.0
+pyarrow==26.0.1
+pillow==13.0.0
+duckdb==2.0.0
+# needed by the household model that scripts/video/place_dots_region.py imports from OpenMobilityData/Terrebonne-open-sources
+statsmodels==0.15.0
+# not a Python package: ffmpeg and ffprobe on the PATH (run with ffmpeg 9.0.2), for the two programs that encode a video

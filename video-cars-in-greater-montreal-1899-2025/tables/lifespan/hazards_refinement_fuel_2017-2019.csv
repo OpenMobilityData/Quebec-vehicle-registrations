@@ -1,0 +1,313 @@
+grp,fclass,cellage,n_start,n_next,ratio,hazard,capped,no_start
+automobiles and light trucks,bev,-1,2455.0,20374.0,8.2989816700611,0.0,True,False
+automobiles and light trucks,bev,0,8750.0,9370.0,1.070857142857143,0.0,True,False
+automobiles and light trucks,bev,1,5879.0,5910.0,1.0052730056131995,0.0,True,False
+automobiles and light trucks,bev,2,4513.0,5606.0,1.2421892311101264,0.0,True,False
+automobiles and light trucks,bev,3,3607.0,3962.0,1.0984197393956197,0.0,True,False
+automobiles and light trucks,bev,4,1750.0,1710.0,0.9771428571428571,0.02285714285714291,False,False
+automobiles and light trucks,bev,5,1006.0,980.0,0.974155069582505,0.025844930417495027,False,False
+automobiles and light trucks,bev,6,552.0,530.0,0.9601449275362319,0.03985507246376807,False,False
+automobiles and light trucks,bev,7,80.0,74.0,0.925,0.07499999999999996,False,False
+automobiles and light trucks,bev,8,40.0,35.0,0.875,0.125,False,False
+automobiles and light trucks,bev,9,19.0,18.0,0.9473684210526315,0.052631578947368474,False,False
+automobiles and light trucks,bev,10,2.0,3.0,1.5,0.0,True,False
+automobiles and light trucks,bev,11,1.0,1.0,1.0,0.0,False,False
+automobiles and light trucks,bev,12,2.0,2.0,1.0,0.0,False,False
+automobiles and light trucks,bev,13,2.0,1.0,0.5,0.5,False,False
+automobiles and light trucks,bev,17,1.0,1.0,1.0,0.0,False,False
+automobiles and light trucks,bev,18,3.0,3.0,1.0,0.0,False,False
+automobiles and light trucks,bev,19,2.0,2.0,1.0,0.0,False,False
+automobiles and light trucks,bev,20,1.0,1.0,1.0,0.0,False,False
+automobiles and light trucks,bev,27,1.0,1.0,1.0,0.0,False,False
+automobiles and light trucks,bev,28,1.0,0.0,0.0,1.0,False,False
+automobiles and light trucks,bev,40,2.0,2.0,1.0,0.0,False,False
+automobiles and light trucks,hybrid,-1,3601.0,30986.0,8.60483199111358,0.0,True,False
+automobiles and light trucks,hybrid,0,26908.0,30062.0,1.117214211386948,0.0,True,False
+automobiles and light trucks,hybrid,1,19494.0,19142.0,0.9819431619985637,0.018056838001436315,False,False
+automobiles and light trucks,hybrid,2,12255.0,11917.0,0.9724194206446348,0.027580579355365176,False,False
+automobiles and light trucks,hybrid,3,11430.0,11212.0,0.9809273840769904,0.019072615923009573,False,False
+automobiles and light trucks,hybrid,4,11761.0,11587.0,0.9852053396819999,0.014794660318000141,False,False
+automobiles and light trucks,hybrid,5,12421.0,12175.0,0.9801948313340311,0.01980516866596893,False,False
+automobiles and light trucks,hybrid,6,8248.0,7983.0,0.9678709990300679,0.0321290009699321,False,False
+automobiles and light trucks,hybrid,7,4485.0,4327.0,0.9647714604236344,0.035228539576365625,False,False
+automobiles and light trucks,hybrid,8,4132.0,3968.0,0.9603097773475314,0.039690222652468576,False,False
+automobiles and light trucks,hybrid,9,3320.0,3215.0,0.9683734939759037,0.031626506024096335,False,False
+automobiles and light trucks,hybrid,10,2964.0,2824.0,0.9527665317139001,0.04723346828609987,False,False
+automobiles and light trucks,hybrid,11,2178.0,2040.0,0.9366391184573003,0.0633608815426997,False,False
+automobiles and light trucks,hybrid,12,1458.0,1309.0,0.8978052126200274,0.10219478737997256,False,False
+automobiles and light trucks,hybrid,13,667.0,601.0,0.9010494752623688,0.09895052473763122,False,False
+automobiles and light trucks,hybrid,14,213.0,180.0,0.8450704225352113,0.15492957746478875,False,False
+automobiles and light trucks,hybrid,15,41.0,33.0,0.8048780487804879,0.19512195121951215,False,False
+automobiles and light trucks,hybrid,16,49.0,37.0,0.7551020408163265,0.24489795918367352,False,False
+automobiles and light trucks,hybrid,17,34.0,25.0,0.7352941176470589,0.2647058823529411,False,False
+automobiles and light trucks,hybrid,18,9.0,8.0,0.8888888888888888,0.11111111111111116,False,False
+automobiles and light trucks,other,-1,130879.0,755927.0,5.775769986017619,0.0,True,False
+automobiles and light trucks,other,0,801458.0,833396.0,1.0398498736053543,0.0,True,False
+automobiles and light trucks,other,1,843391.0,809772.0,0.9601382988435969,0.039861701156403084,False,False
+automobiles and light trucks,other,2,804625.0,757303.0,0.941187509709492,0.058812490290507946,False,False
+automobiles and light trucks,other,3,725419.0,696863.0,0.960635163953522,0.039364836046478,False,False
+automobiles and light trucks,other,4,694660.0,679488.0,0.9781590994155415,0.021840900584458534,False,False
+automobiles and light trucks,other,5,687166.0,669939.0,0.9749303661706196,0.025069633829380433,False,False
+automobiles and light trucks,other,6,633476.0,611809.0,0.9657966521225745,0.034203347877425516,False,False
+automobiles and light trucks,other,7,667623.0,640722.0,0.9597063013107697,0.04029369868923027,False,False
+automobiles and light trucks,other,8,657649.0,627274.0,0.9538127481376844,0.04618725186231565,False,False
+automobiles and light trucks,other,9,587313.0,556277.0,0.9471559458074315,0.052844054192568546,False,False
+automobiles and light trucks,other,10,583704.0,537757.0,0.921283732850897,0.07871626714910296,False,False
+automobiles and light trucks,other,11,509184.0,454682.0,0.8929620726495726,0.10703792735042739,False,False
+automobiles and light trucks,other,12,440514.0,377562.0,0.8570942126697448,0.14290578733025516,False,False
+automobiles and light trucks,other,13,372898.0,307843.0,0.8255421053478431,0.1744578946521569,False,False
+automobiles and light trucks,other,14,310431.0,249519.0,0.8037824830638692,0.19621751693613076,False,False
+automobiles and light trucks,other,15,245384.0,190501.0,0.7763383105662961,0.2236616894337039,False,False
+automobiles and light trucks,other,16,160191.0,120263.0,0.7507475451180153,0.24925245488198466,False,False
+automobiles and light trucks,other,17,117121.0,86954.0,0.7424287702461557,0.2575712297538443,False,False
+automobiles and light trucks,other,18,89143.0,66565.0,0.7467215597410901,0.2532784402589099,False,False
+automobiles and light trucks,other,19,64897.0,48498.0,0.7473072715225665,0.2526927284774335,False,False
+automobiles and light trucks,other,20,45667.0,34431.0,0.7539580003065671,0.24604199969343288,False,False
+automobiles and light trucks,other,21,27485.0,21216.0,0.7719119519738039,0.2280880480261961,False,False
+automobiles and light trucks,other,22,19667.0,15517.0,0.7889866273452992,0.21101337265470077,False,False
+automobiles and light trucks,other,23,17216.0,14088.0,0.8183085501858736,0.18169144981412644,False,False
+automobiles and light trucks,other,24,13601.0,11340.0,0.833762223365929,0.16623777663407102,False,False
+automobiles and light trucks,other,25,11825.0,10047.0,0.8496405919661734,0.15035940803382664,False,False
+automobiles and light trucks,other,26,10419.0,8940.0,0.8580477972934063,0.1419522027065937,False,False
+automobiles and light trucks,other,27,8816.0,7825.0,0.8875907441016334,0.11240925589836659,False,False
+automobiles and light trucks,other,28,7904.0,7064.0,0.8937246963562753,0.10627530364372473,False,False
+automobiles and light trucks,other,29,7151.0,6372.0,0.8910641868270172,0.10893581317298284,False,False
+automobiles and light trucks,other,30,6035.0,5537.0,0.9174813587406794,0.08251864125932062,False,False
+automobiles and light trucks,other,31,4848.0,4407.0,0.9090346534653465,0.09096534653465349,False,False
+automobiles and light trucks,other,32,4062.0,3886.0,0.9566715903495815,0.04332840965041851,False,False
+automobiles and light trucks,other,33,3359.0,3111.0,0.9261685025305151,0.07383149746948492,False,False
+automobiles and light trucks,other,34,2106.0,2029.0,0.9634377967711301,0.03656220322886994,False,False
+automobiles and light trucks,other,35,1294.0,1254.0,0.9690880989180835,0.03091190108191655,False,False
+automobiles and light trucks,other,36,1594.0,1516.0,0.9510664993726474,0.04893350062735258,False,False
+automobiles and light trucks,other,37,2112.0,2061.0,0.9758522727272727,0.024147727272727293,False,False
+automobiles and light trucks,other,38,2447.0,2383.0,0.9738455251328157,0.026154474867184252,False,False
+automobiles and light trucks,other,39,2289.0,2237.0,0.9772826561817387,0.022717343818261293,False,False
+automobiles and light trucks,other,40,22748.0,22486.0,0.9884825039563918,0.011517496043608189,False,False
+"buses, heavy and other",bev,-1,29.0,77.0,2.6551724137931036,0.0,True,False
+"buses, heavy and other",bev,0,56.0,77.0,1.375,0.0,True,False
+"buses, heavy and other",bev,1,63.0,66.0,1.0476190476190477,0.0,True,False
+"buses, heavy and other",bev,2,45.0,46.0,1.0222222222222221,0.0,True,False
+"buses, heavy and other",bev,3,31.0,33.0,1.064516129032258,0.0,True,False
+"buses, heavy and other",bev,4,48.0,48.0,1.0,0.0,False,False
+"buses, heavy and other",bev,5,48.0,48.0,1.0,0.0,False,False
+"buses, heavy and other",bev,6,42.0,39.0,0.9285714285714286,0.0714285714285714,False,False
+"buses, heavy and other",bev,7,49.0,45.0,0.9183673469387755,0.08163265306122447,False,False
+"buses, heavy and other",bev,8,45.0,42.0,0.9333333333333333,0.06666666666666665,False,False
+"buses, heavy and other",bev,9,37.0,34.0,0.918918918918919,0.08108108108108103,False,False
+"buses, heavy and other",bev,10,23.0,23.0,1.0,0.0,False,False
+"buses, heavy and other",bev,11,18.0,15.0,0.8333333333333334,0.16666666666666663,False,False
+"buses, heavy and other",bev,12,20.0,21.0,1.05,0.0,True,False
+"buses, heavy and other",bev,13,29.0,30.0,1.0344827586206897,0.0,True,False
+"buses, heavy and other",bev,14,27.0,29.0,1.0740740740740742,0.0,True,False
+"buses, heavy and other",bev,15,17.0,19.0,1.1176470588235294,0.0,True,False
+"buses, heavy and other",bev,16,15.0,16.0,1.0666666666666667,0.0,True,False
+"buses, heavy and other",bev,17,27.0,26.0,0.9629629629629629,0.03703703703703709,False,False
+"buses, heavy and other",bev,18,22.0,22.0,1.0,0.0,False,False
+"buses, heavy and other",bev,19,13.0,13.0,1.0,0.0,False,False
+"buses, heavy and other",bev,20,12.0,14.0,1.1666666666666667,0.0,True,False
+"buses, heavy and other",bev,21,4.0,4.0,1.0,0.0,False,False
+"buses, heavy and other",bev,22,3.0,3.0,1.0,0.0,False,False
+"buses, heavy and other",bev,23,5.0,5.0,1.0,0.0,False,False
+"buses, heavy and other",bev,24,11.0,11.0,1.0,0.0,False,False
+"buses, heavy and other",bev,25,9.0,8.0,0.8888888888888888,0.11111111111111116,False,False
+"buses, heavy and other",bev,26,3.0,3.0,1.0,0.0,False,False
+"buses, heavy and other",bev,27,3.0,2.0,0.6666666666666666,0.33333333333333337,False,False
+"buses, heavy and other",bev,28,2.0,2.0,1.0,0.0,False,False
+"buses, heavy and other",bev,29,3.0,3.0,1.0,0.0,False,False
+"buses, heavy and other",bev,30,5.0,2.0,0.4,0.6,False,False
+"buses, heavy and other",bev,31,4.0,3.0,0.75,0.25,False,False
+"buses, heavy and other",bev,32,10.0,8.0,0.8,0.19999999999999996,False,False
+"buses, heavy and other",bev,33,8.0,7.0,0.875,0.125,False,False
+"buses, heavy and other",bev,34,1.0,1.0,1.0,0.0,False,False
+"buses, heavy and other",bev,35,2.0,2.0,1.0,0.0,False,False
+"buses, heavy and other",bev,36,3.0,3.0,1.0,0.0,False,False
+"buses, heavy and other",bev,37,1.0,1.0,1.0,0.0,False,False
+"buses, heavy and other",bev,39,1.0,1.0,1.0,0.0,False,False
+"buses, heavy and other",bev,40,13.0,12.0,0.9230769230769231,0.07692307692307687,False,False
+"buses, heavy and other",hybrid,0,4.0,6.0,1.5,0.0,True,False
+"buses, heavy and other",hybrid,1,74.0,74.0,1.0,0.0,False,False
+"buses, heavy and other",hybrid,2,73.0,74.0,1.0136986301369864,0.0,True,False
+"buses, heavy and other",hybrid,3,7.0,7.0,1.0,0.0,False,False
+"buses, heavy and other",hybrid,4,7.0,7.0,1.0,0.0,False,False
+"buses, heavy and other",hybrid,5,1.0,1.0,1.0,0.0,False,False
+"buses, heavy and other",hybrid,8,1.0,1.0,1.0,0.0,False,False
+"buses, heavy and other",hybrid,9,1.0,1.0,1.0,0.0,False,False
+"buses, heavy and other",other,-1,17271.0,54567.0,3.1594580510682646,0.0,True,False
+"buses, heavy and other",other,0,48427.0,51929.0,1.0723150308712082,0.0,True,False
+"buses, heavy and other",other,1,48329.0,46786.0,0.9680729996482443,0.03192700035175566,False,False
+"buses, heavy and other",other,2,44454.0,42866.0,0.9642776802987357,0.03572231970126427,False,False
+"buses, heavy and other",other,3,40638.0,39513.0,0.9723165510113687,0.027683448988631287,False,False
+"buses, heavy and other",other,4,39744.0,38637.0,0.9721467391304348,0.02785326086956519,False,False
+"buses, heavy and other",other,5,42514.0,41228.0,0.9697511408006774,0.03024885919932263,False,False
+"buses, heavy and other",other,6,42366.0,41282.0,0.9744134447434263,0.025586555256573718,False,False
+"buses, heavy and other",other,7,36201.0,35215.0,0.9727631833374769,0.02723681666252309,False,False
+"buses, heavy and other",other,8,33151.0,32213.0,0.9717052275949444,0.028294772405055624,False,False
+"buses, heavy and other",other,9,37537.0,36273.0,0.9663265577963076,0.033673442203692394,False,False
+"buses, heavy and other",other,10,40238.0,38622.0,0.9598389581987177,0.04016104180128233,False,False
+"buses, heavy and other",other,11,38693.0,36774.0,0.9504044659240689,0.04959553407593109,False,False
+"buses, heavy and other",other,12,35815.0,33642.0,0.9393270975848108,0.06067290241518919,False,False
+"buses, heavy and other",other,13,29676.0,28223.0,0.9510378757244912,0.048962124275508834,False,False
+"buses, heavy and other",other,14,24271.0,23180.0,0.9550492357134028,0.04495076428659717,False,False
+"buses, heavy and other",other,15,20259.0,19144.0,0.944962732612666,0.055037267387334055,False,False
+"buses, heavy and other",other,16,17847.0,16887.0,0.9462094469658766,0.05379055303412339,False,False
+"buses, heavy and other",other,17,18308.0,17452.0,0.9532444832859952,0.0467555167140048,False,False
+"buses, heavy and other",other,18,18546.0,17618.0,0.9499622560120781,0.050037743987921934,False,False
+"buses, heavy and other",other,19,17260.0,16492.0,0.9555040556199305,0.04449594438006954,False,False
+"buses, heavy and other",other,20,14344.0,13808.0,0.9626324595649749,0.037367540435025104,False,False
+"buses, heavy and other",other,21,11540.0,11086.0,0.9606585788561525,0.03934142114384753,False,False
+"buses, heavy and other",other,22,11430.0,10939.0,0.9570428696412948,0.04295713035870519,False,False
+"buses, heavy and other",other,23,11656.0,11143.0,0.9559883321894304,0.044011667810569643,False,False
+"buses, heavy and other",other,24,9927.0,9658.0,0.9729021859574897,0.027097814042510326,False,False
+"buses, heavy and other",other,25,8479.0,8240.0,0.9718127137634155,0.028187286236584508,False,False
+"buses, heavy and other",other,26,7796.0,7553.0,0.9688301693175988,0.0311698306824012,False,False
+"buses, heavy and other",other,27,8407.0,8093.0,0.9626501724753181,0.037349827524681856,False,False
+"buses, heavy and other",other,28,9611.0,9273.0,0.9648319633752991,0.035168036624700916,False,False
+"buses, heavy and other",other,29,10380.0,10060.0,0.9691714836223507,0.030828516377649273,False,False
+"buses, heavy and other",other,30,10125.0,9839.0,0.9717530864197531,0.02824691358024689,False,False
+"buses, heavy and other",other,31,9205.0,8932.0,0.9703422053231939,0.02965779467680607,False,False
+"buses, heavy and other",other,32,8204.0,8010.0,0.9763529985372988,0.023647001462701156,False,False
+"buses, heavy and other",other,33,7089.0,6923.0,0.9765834391310481,0.02341656086895194,False,False
+"buses, heavy and other",other,34,5428.0,5296.0,0.9756816507000737,0.024318349299926267,False,False
+"buses, heavy and other",other,35,4511.0,4411.0,0.9778319663045888,0.022168033695411204,False,False
+"buses, heavy and other",other,36,5704.0,5659.0,0.9921107994389902,0.007889200561009835,False,False
+"buses, heavy and other",other,37,7362.0,7234.0,0.982613420266232,0.017386579733768004,False,False
+"buses, heavy and other",other,38,8274.0,8078.0,0.9763113367174281,0.02368866328257191,False,False
+"buses, heavy and other",other,39,7791.0,7666.0,0.9839558464895393,0.016044153510460735,False,False
+"buses, heavy and other",other,40,97645.0,96583.0,0.9891238670694864,0.010876132930513593,False,False
+motorcycles and mopeds,bev,0,99.0,131.0,1.3232323232323233,0.0,True,False
+motorcycles and mopeds,bev,1,113.0,119.0,1.0530973451327434,0.0,True,False
+motorcycles and mopeds,bev,2,93.0,90.0,0.967741935483871,0.032258064516129004,False,False
+motorcycles and mopeds,bev,3,57.0,57.0,1.0,0.0,False,False
+motorcycles and mopeds,bev,4,34.0,29.0,0.8529411764705882,0.1470588235294118,False,False
+motorcycles and mopeds,bev,5,22.0,17.0,0.7727272727272727,0.2272727272727273,False,False
+motorcycles and mopeds,bev,6,19.0,17.0,0.8947368421052632,0.10526315789473684,False,False
+motorcycles and mopeds,bev,7,10.0,7.0,0.7,0.30000000000000004,False,False
+motorcycles and mopeds,bev,8,9.0,10.0,1.1111111111111112,0.0,True,False
+motorcycles and mopeds,bev,9,10.0,7.0,0.7,0.30000000000000004,False,False
+motorcycles and mopeds,bev,10,3.0,2.0,0.6666666666666666,0.33333333333333337,False,False
+motorcycles and mopeds,bev,11,1.0,1.0,1.0,0.0,False,False
+motorcycles and mopeds,hybrid,1,2.0,1.0,0.5,0.5,False,False
+motorcycles and mopeds,hybrid,2,3.0,3.0,1.0,0.0,False,False
+motorcycles and mopeds,hybrid,3,3.0,3.0,1.0,0.0,False,False
+motorcycles and mopeds,other,-1,1137.0,20811.0,18.303430079155675,0.0,True,False
+motorcycles and mopeds,other,0,19785.0,26760.0,1.3525398028809705,0.0,True,False
+motorcycles and mopeds,other,1,25175.0,24991.0,0.9926911618669315,0.007308838133068485,False,False
+motorcycles and mopeds,other,2,26793.0,25435.0,0.9493151196207965,0.05068488037920349,False,False
+motorcycles and mopeds,other,3,28222.0,26450.0,0.9372121040323153,0.06278789596768475,False,False
+motorcycles and mopeds,other,4,26692.0,25222.0,0.9449273190469054,0.05507268095309459,False,False
+motorcycles and mopeds,other,5,23525.0,22114.0,0.9400212539851223,0.05997874601487774,False,False
+motorcycles and mopeds,other,6,18932.0,17827.0,0.941633213606592,0.05836678639340798,False,False
+motorcycles and mopeds,other,7,15606.0,14728.0,0.9437395873382033,0.05626041266179671,False,False
+motorcycles and mopeds,other,8,22627.0,21238.0,0.9386131612675123,0.061386838732487736,False,False
+motorcycles and mopeds,other,9,27021.0,25036.0,0.9265386181118389,0.07346138188816109,False,False
+motorcycles and mopeds,other,10,20198.0,18922.0,0.9368254282602237,0.06317457173977625,False,False
+motorcycles and mopeds,other,11,19654.0,18353.0,0.933804823445609,0.066195176554391,False,False
+motorcycles and mopeds,other,12,22595.0,21086.0,0.9332153131223722,0.06678468687762784,False,False
+motorcycles and mopeds,other,13,20866.0,19102.0,0.9154605578452986,0.08453944215470144,False,False
+motorcycles and mopeds,other,14,18871.0,17440.0,0.9241693603942558,0.07583063960574421,False,False
+motorcycles and mopeds,other,15,15800.0,14472.0,0.9159493670886076,0.08405063291139236,False,False
+motorcycles and mopeds,other,16,11149.0,10273.0,0.9214279307561216,0.07857206924387838,False,False
+motorcycles and mopeds,other,17,9714.0,8866.0,0.9127033148033765,0.08729668519662348,False,False
+motorcycles and mopeds,other,18,8541.0,7817.0,0.9152324083830933,0.08476759161690672,False,False
+motorcycles and mopeds,other,19,6378.0,5765.0,0.9038883662590154,0.09611163374098464,False,False
+motorcycles and mopeds,other,20,5226.0,4697.0,0.8987753539992346,0.10122464600076542,False,False
+motorcycles and mopeds,other,21,4446.0,4100.0,0.9221772379667117,0.0778227620332883,False,False
+motorcycles and mopeds,other,22,3509.0,3195.0,0.9105158164719294,0.08948418352807064,False,False
+motorcycles and mopeds,other,23,2767.0,2464.0,0.8904951210697506,0.1095048789302494,False,False
+motorcycles and mopeds,other,24,2285.0,2014.0,0.8814004376367615,0.11859956236323854,False,False
+motorcycles and mopeds,other,25,1880.0,1774.0,0.9436170212765957,0.05638297872340425,False,False
+motorcycles and mopeds,other,26,1621.0,1401.0,0.8642813078346699,0.13571869216533006,False,False
+motorcycles and mopeds,other,27,1303.0,1185.0,0.9094397544128934,0.09056024558710662,False,False
+motorcycles and mopeds,other,28,1069.0,945.0,0.8840037418147801,0.11599625818521986,False,False
+motorcycles and mopeds,other,29,938.0,839.0,0.894456289978678,0.10554371002132201,False,False
+motorcycles and mopeds,other,30,988.0,899.0,0.909919028340081,0.09008097165991902,False,False
+motorcycles and mopeds,other,31,1390.0,1245.0,0.89568345323741,0.10431654676258995,False,False
+motorcycles and mopeds,other,32,2137.0,1893.0,0.8858212447356106,0.11417875526438936,False,False
+motorcycles and mopeds,other,33,2771.0,2432.0,0.877661494045471,0.122338505954529,False,False
+motorcycles and mopeds,other,34,2632.0,2263.0,0.8598024316109423,0.14019756838905773,False,False
+motorcycles and mopeds,other,35,2261.0,2022.0,0.8942945599292349,0.1057054400707651,False,False
+motorcycles and mopeds,other,36,1746.0,1529.0,0.8757159221076747,0.12428407789232532,False,False
+motorcycles and mopeds,other,37,1210.0,1166.0,0.9636363636363636,0.036363636363636376,False,False
+motorcycles and mopeds,other,38,1114.0,1075.0,0.9649910233393177,0.035008976660682256,False,False
+motorcycles and mopeds,other,39,985.0,926.0,0.9401015228426396,0.05989847715736041,False,False
+motorcycles and mopeds,other,40,6056.0,5954.0,0.9831571994715984,0.01684280052840159,False,False
+off-road vehicles,bev,-1,5.0,55.0,11.0,0.0,True,False
+off-road vehicles,bev,0,52.0,56.0,1.0769230769230769,0.0,True,False
+off-road vehicles,bev,1,37.0,33.0,0.8918918918918919,0.10810810810810811,False,False
+off-road vehicles,bev,2,24.0,27.0,1.125,0.0,True,False
+off-road vehicles,bev,3,24.0,24.0,1.0,0.0,False,False
+off-road vehicles,bev,4,52.0,58.0,1.1153846153846154,0.0,True,False
+off-road vehicles,bev,5,56.0,59.0,1.0535714285714286,0.0,True,False
+off-road vehicles,bev,6,25.0,25.0,1.0,0.0,False,False
+off-road vehicles,bev,7,39.0,38.0,0.9743589743589743,0.02564102564102566,False,False
+off-road vehicles,bev,8,26.0,26.0,1.0,0.0,False,False
+off-road vehicles,bev,9,8.0,7.0,0.875,0.125,False,False
+off-road vehicles,bev,10,7.0,8.0,1.1428571428571428,0.0,True,False
+off-road vehicles,bev,11,2.0,2.0,1.0,0.0,False,False
+off-road vehicles,bev,12,1.0,1.0,1.0,0.0,False,False
+off-road vehicles,bev,13,12.0,10.0,0.8333333333333334,0.16666666666666663,False,False
+off-road vehicles,bev,14,11.0,10.0,0.9090909090909091,0.09090909090909094,False,False
+off-road vehicles,bev,15,5.0,3.0,0.6,0.4,False,False
+off-road vehicles,bev,16,3.0,3.0,1.0,0.0,False,False
+off-road vehicles,bev,17,2.0,1.0,0.5,0.5,False,False
+off-road vehicles,bev,18,2.0,1.0,0.5,0.5,False,False
+off-road vehicles,bev,19,2.0,2.0,1.0,0.0,False,False
+off-road vehicles,bev,20,2.0,1.0,0.5,0.5,False,False
+off-road vehicles,bev,22,1.0,0.0,0.0,1.0,False,False
+off-road vehicles,hybrid,-1,3.0,1.0,0.3333333333333333,0.6666666666666667,False,False
+off-road vehicles,hybrid,0,2.0,2.0,1.0,0.0,False,False
+off-road vehicles,hybrid,1,1.0,1.0,1.0,0.0,False,False
+off-road vehicles,hybrid,3,1.0,1.0,1.0,0.0,False,False
+off-road vehicles,hybrid,4,2.0,1.0,0.5,0.5,False,False
+off-road vehicles,hybrid,5,1.0,1.0,1.0,0.0,False,False
+off-road vehicles,hybrid,7,2.0,2.0,1.0,0.0,False,False
+off-road vehicles,hybrid,8,2.0,3.0,1.5,0.0,True,False
+off-road vehicles,hybrid,14,3.0,2.0,0.6666666666666666,0.33333333333333337,False,False
+off-road vehicles,hybrid,15,2.0,2.0,1.0,0.0,False,False
+off-road vehicles,other,-1,20349.0,54770.0,2.691532753452258,0.0,True,False
+off-road vehicles,other,0,52996.0,59595.0,1.1245188316099328,0.0,True,False
+off-road vehicles,other,1,56270.0,55350.0,0.983650257686156,0.016349742313844007,False,False
+off-road vehicles,other,2,52331.0,51121.0,0.9768779499722917,0.023122050027708285,False,False
+off-road vehicles,other,3,53548.0,52133.0,0.9735751101815194,0.026424889818480568,False,False
+off-road vehicles,other,4,55870.0,54425.0,0.9741363880436729,0.025863611956327137,False,False
+off-road vehicles,other,5,53503.0,52047.0,0.9727865727155487,0.027213427284451308,False,False
+off-road vehicles,other,6,52238.0,50850.0,0.9734293043378384,0.026570695662161636,False,False
+off-road vehicles,other,7,46163.0,44593.0,0.9659900786344042,0.034009921365595774,False,False
+off-road vehicles,other,8,51886.0,50096.0,0.9655012912924489,0.03449870870755112,False,False
+off-road vehicles,other,9,59424.0,57663.0,0.9703655088852988,0.029634491114701178,False,False
+off-road vehicles,other,10,56310.0,54481.0,0.967519090747647,0.03248090925235303,False,False
+off-road vehicles,other,11,54005.0,52049.0,0.9637811313767244,0.03621886862327561,False,False
+off-road vehicles,other,12,50137.0,48185.0,0.9610666773041865,0.03893332269581351,False,False
+off-road vehicles,other,13,51858.0,49990.0,0.9639785568282618,0.036021443171738166,False,False
+off-road vehicles,other,14,52242.0,50367.0,0.9641093373148042,0.03589066268519581,False,False
+off-road vehicles,other,15,44977.0,43314.0,0.9630255463903773,0.036974453609622704,False,False
+off-road vehicles,other,16,39015.0,37479.0,0.9606305267204921,0.039369473279507905,False,False
+off-road vehicles,other,17,36629.0,35131.0,0.9591034426274263,0.040896557372573694,False,False
+off-road vehicles,other,18,31446.0,30183.0,0.9598359091776378,0.040164090822362164,False,False
+off-road vehicles,other,19,25820.0,24556.0,0.9510457010069714,0.04895429899302861,False,False
+off-road vehicles,other,20,22395.0,21267.0,0.9496316141995981,0.05036838580040193,False,False
+off-road vehicles,other,21,20623.0,19513.0,0.9461765989429278,0.05382340105707217,False,False
+off-road vehicles,other,22,19704.0,18747.0,0.9514311814859927,0.048568818514007295,False,False
+off-road vehicles,other,23,17343.0,16365.0,0.9436083722539353,0.056391627746064654,False,False
+off-road vehicles,other,24,16201.0,15128.0,0.9337695203999753,0.0662304796000247,False,False
+off-road vehicles,other,25,15470.0,14553.0,0.9407239819004525,0.05927601809954752,False,False
+off-road vehicles,other,26,13671.0,12779.0,0.9347523955818887,0.06524760441811128,False,False
+off-road vehicles,other,27,12145.0,11468.0,0.9442568958419103,0.055743104158089696,False,False
+off-road vehicles,other,28,9788.0,9311.0,0.9512668573763793,0.04873314262362072,False,False
+off-road vehicles,other,29,7702.0,7206.0,0.935601142560374,0.06439885743962603,False,False
+off-road vehicles,other,30,9148.0,8566.0,0.9363795365107127,0.0636204634892873,False,False
+off-road vehicles,other,31,13952.0,13181.0,0.9447391055045872,0.05526089449541283,False,False
+off-road vehicles,other,32,13025.0,12407.0,0.9525527831094049,0.047447216890595056,False,False
+off-road vehicles,other,33,7826.0,7482.0,0.9560439560439561,0.04395604395604391,False,False
+off-road vehicles,other,34,4009.0,3789.0,0.945123472187578,0.05487652781242203,False,False
+off-road vehicles,other,35,1507.0,1421.0,0.9429329794293297,0.05706702057067026,False,False
+off-road vehicles,other,36,874.0,821.0,0.9393592677345538,0.060640732265446196,False,False
+off-road vehicles,other,37,836.0,774.0,0.9258373205741627,0.07416267942583732,False,False
+off-road vehicles,other,38,750.0,697.0,0.9293333333333333,0.07066666666666666,False,False
+off-road vehicles,other,39,620.0,574.0,0.9258064516129032,0.0741935483870968,False,False
+off-road vehicles,other,40,5836.0,5685.0,0.9741261137765593,0.025873886223440667,False,False
+"buses, heavy and other",hybrid,-1,0.0,239.0,,,False,True
+"buses, heavy and other",hybrid,7,0.0,1.0,,,False,True
+motorcycles and mopeds,bev,-1,0.0,70.0,,,False,True
+motorcycles and mopeds,hybrid,0,0.0,2.0,,,False,True
+off-road vehicles,bev,21,0.0,1.0,,,False,True

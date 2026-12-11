@@ -1,0 +1,1205 @@
+year,region_code,mrc_code,mrc_name,muni_code,muni_name,all_vehicles,in_cmm,dr1931_old_county,how_coded,status
+2011,6,66,Montréal,66007,Montréal-Est,3446,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66023,Montréal,739732,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66032,Westmount,10771,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66047,Montréal-Ouest,2816,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66058,Côte-Saint-Luc,15458,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66062,Hampstead,3973,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66072,Mont-Royal,19211,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66087,Dorval,19530,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66097,Pointe-Claire,21208,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66102,Kirkland,14806,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66107,Beaconsfield,12239,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66112,Baie-D'Urfé,3091,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66117,Sainte-Anne-de-Bellevue,2852,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66127,Senneville,682,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,6,66,Montréal,66142,Dollard-des-Ormeaux,29406,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2011,13,65,Laval,65005,Laval,270565,yes,Île-Jésus,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52007,Lavaltrie,11499,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52017,Lanoraie,4406,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52030,Sainte-Élisabeth,1770,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52035,Berthierville,5827,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52045,Saint-Ignace-de-Loyola,2542,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52055,Saint-Barthélemy,2262,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52062,Saint-Cuthbert,2265,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52070,Saint-Norbert,1179,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52075,Saint-Cléophas-de-Brandon,256,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52080,Saint-Gabriel,5281,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52090,Saint-Didace,760,no,Maskinongé,file's municipality code,computed from the SAAQ's file
+2011,14,52,D'Autray,52095,Mandeville,2487,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,60,L'Assomption,60005,Charlemagne,4631,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,14,60,L'Assomption,60013,Repentigny,62118,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,14,60,L'Assomption,60020,Saint-Sulpice,3258,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,14,60,L'Assomption,60028,L'Assomption,16611,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,14,60,L'Assomption,60035,?,7306,no,,file's municipality code,computed from the SAAQ's file
+2011,14,60,L'Assomption,60040,?,2,no,,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61005,Saint-Paul,5256,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61013,Crabtree,3161,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61025,Joliette,13779,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61027,Saint-Thomas,3748,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61030,Notre-Dame-des-Prairies,7453,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61035,Saint-Charles-Borromée,9902,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61040,Saint-Ambroise-de-Kildare,3982,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61045,Notre-Dame-de-Lourdes,2722,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,61,Joliette,61050,Sainte-Mélanie,3035,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62007,Saint-Félix-de-Valois,6574,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62015,Saint-Jean-de-Matha,4586,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62020,Sainte-Béatrix,1917,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62025,Saint-Alphonse-Rodriguez,3158,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62030,Sainte-Marcelline-de-Kildare,1552,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62037,Rawdon,9010,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62047,Chertsey,4661,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62053,Entrelacs,1040,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62055,Notre-Dame-de-la-Merci,1072,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62060,Saint-Donat,4266,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62065,Saint-Côme,2522,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62070,Sainte-Émélie-de-l'Énergie,1770,no,Joliette,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62075,Saint-Damien,2220,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62080,Saint-Zénon,1573,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62085,Saint-Michel-des-Saints,3238,no,Berthier,file's municipality code,computed from the SAAQ's file
+2011,14,62,Matawinie,62802,Manawan,466,no,Maskinongé,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63005,Sainte-Marie-Salomé,1242,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63013,Saint-Jacques,3724,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63023,Saint-Alexis,1641,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63030,Saint-Esprit,2269,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63035,Saint-Roch-de-l'Achigan,5261,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63048,Saint-Lin--Laurentides,15387,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63055,Saint-Calixte,5411,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63060,Sainte-Julienne,8594,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,63,Montcalm,63065,Saint-Liguori,2021,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,14,64,Les Moulins,64008,Terrebonne,82729,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,14,64,Les Moulins,64015,Mascouche,34327,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72005,Saint-Eustache,34876,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72010,Deux-Montagnes,11302,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72015,Sainte-Marthe-sur-le-Lac,12027,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72020,Pointe-Calumet,5066,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72025,Saint-Joseph-du-Lac,6321,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72032,Oka,4321,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,72043,Saint-Placide,1967,no,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73005,Boisbriand,19721,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73010,Sainte-Thérèse,17701,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73015,Blainville,40684,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73020,Rosemère,10784,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73025,Lorraine,6734,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73030,Bois-des-Filion,7078,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,73035,Sainte-Anne-des-Plaines,11416,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,74,Mirabel,74005,Mirabel,38059,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,75,La Rivière-du-Nord,75005,Saint-Colomban,12119,no,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2011,15,75,La Rivière-du-Nord,75017,Saint-Jérôme,51842,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,75,La Rivière-du-Nord,75028,Sainte-Sophie,13064,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,75,La Rivière-du-Nord,75040,Prévost,10193,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,75,La Rivière-du-Nord,75045,Saint-Hippolyte,8010,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76008,Saint-André-d'Argenteuil,3223,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76020,Lachute,9836,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76025,Gore,1309,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76035,Wentworth,620,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76043,Brownsburg-Chatham,7141,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76052,Grenville-sur-la-Rouge,2834,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76055,Grenville,1402,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,76,Argenteuil,76065,Harrington,924,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77011,Estérel,128,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77012,Sainte-Marguerite-du-Lac-Masson,2537,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77022,Sainte-Adèle,9996,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77030,Piedmont,2332,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77035,Sainte-Anne-des-Lacs,3182,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77043,Saint-Sauveur,8667,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77050,Morin-Heights,3674,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77055,Lac-des-Seize-Îles,246,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77060,Wentworth-Nord,1321,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,77065,Saint-Adolphe-d'Howard,3357,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78005,Val-Morin,2344,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78010,Val-David,4155,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78015,Lantier,1324,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78020,Sainte-Lucie-des-Laurentides,1256,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78032,Sainte-Agathe-des-Monts,8282,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78047,Mont-Blanc,4601,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78055,Montcalm,518,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78060,Arundel,725,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78065,Huberdeau,1030,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78070,Amherst,1713,no,Papineau,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78075,Brébeuf,1094,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78095,Lac-Supérieur,472,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78100,Val-des-Lacs,861,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78102,Mont-Tremblant,8894,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78115,La Conception,1399,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78120,Labelle,2750,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,78,Les Laurentides,78130,La Minerve,1447,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79005,Notre-Dame-du-Laus,1705,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79010,Notre-Dame-de-Pontmain,1457,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79022,Saint-Aimé-du-Lac-des-Îles,977,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79025,Kiamika,909,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79030,Nominingue,2244,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79037,Rivière-Rouge,4643,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79047,La Macaza,1088,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79050,L'Ascension,988,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79060,Lac-Saguay,529,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79065,Chute-Saint-Philippe,1109,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79078,Lac-des-Écorces,3037,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79088,Mont-Laurier,13931,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79097,Ferme-Neuve,3532,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79105,Lac-Saint-Paul,581,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79110,Mont-Saint-Michel,747,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,79115,Sainte-Anne-du-Lac,908,no,Labelle,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46005,Abercorn,379,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46010,Frelighsburg,1170,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46017,Saint-Armand,1453,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46025,Pike River,601,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46030,Stanbridge Station,488,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46035,Bedford,2842,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46040,Bedford,4,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46045,Stanbridge East,995,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46050,Dunham,3680,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46058,Sutton,3700,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46065,Bolton-Ouest,1586,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46070,Brome,574,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46075,Lac-Brome,4080,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46078,Bromont,6751,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46080,Cowansville,9545,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46085,East Farnham,626,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46090,Brigham,2388,no,Brome,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46095,Saint-Ignace-de-Stanbridge,813,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46100,Notre-Dame-de-Stanbridge,776,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46105,Sainte-Sabine,1320,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,46112,Farnham,6660,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47010,Saint-Alphonse-de-Granby,3083,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47017,Granby,47224,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47025,Waterloo,3219,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47030,Warden,319,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47035,Shefford,6242,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47040,Saint-Joachim-de-Shefford,1328,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47047,Roxton Pond,3830,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,47055,Sainte-Cécile-de-Milton,2280,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48005,Béthanie,410,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48010,Roxton Falls,2730,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48020,Sainte-Christine,920,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48028,Acton Vale,6336,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48038,Upton,2118,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48045,Saint-Théodore-d'Acton,1737,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,48,Acton,48050,Saint-Nazaire-d'Acton,1039,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53005,Saint-David,1067,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53015,Saint-Aimé,1981,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53020,Saint-Robert,2076,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53025,Sainte-Victoire-de-Sorel,2858,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53032,Saint-Ours,1792,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53040,Saint-Roch-de-Richelieu,2274,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53050,Saint-Joseph-de-Sorel,1000,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53052,Sorel-Tracy,29277,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53072,Yamaska,1905,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,53085,Saint-Gérard-Majella,303,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54008,Saint-Pie,5340,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54017,Saint-Damase,2965,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54030,Sainte-Marie-Madeleine,4965,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54035,La Présentation,3015,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54048,Saint-Hyacinthe,48998,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54060,Saint-Dominique,2885,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54065,Saint-Valérien-de-Milton,2189,no,Shefford,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54072,Saint-Liboire,2920,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54090,Saint-Simon,1645,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54095,Sainte-Hélène-de-Bagot,2069,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54100,Saint-Hugues,1552,no,Bagot,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54105,Saint-Barnabé-Sud,1136,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54110,Saint-Jude,1407,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54115,Saint-Bernard-de-Michaudville,769,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,54125,Saint-Marcel-de-Richelieu,777,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55008,Ange-Gardien,2933,no,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55015,Saint-Paul-d'Abbotsford,3293,no,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55023,Saint-Césaire,5332,no,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55030,Sainte-Angèle-de-Monnoir,1675,no,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55037,Rougemont,3441,no,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55048,Marieville,8515,no,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55057,Richelieu,4493,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,55,Rouville,55065,Saint-Mathias-sur-Richelieu,4265,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56005,Venise-en-Québec,1574,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56010,Clarenceville,2521,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56023,Lacolle,2506,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56030,Saint-Valentin,560,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56035,Saint-Paul-de-l'Île-aux-Noix,2048,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56042,Henryville,1683,no,Iberville,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56050,Saint-Sébastien,887,no,Iberville,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56055,Saint-Alexandre,2661,no,Iberville,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56060,Sainte-Anne-de-Sabrevois,2280,no,Iberville,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56065,Saint-Blaise-sur-Richelieu,2183,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56083,Saint-Jean-sur-Richelieu,70557,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56097,Mont-Saint-Grégoire,3193,no,Iberville,file's municipality code,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,56105,Sainte-Brigide-d'Iberville,1586,no,Iberville,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57005,Chambly,18630,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57010,Carignan,7771,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57020,Saint-Basile-le-Grand,12306,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57025,McMasterville,3966,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57030,Otterburn Park,6053,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57033,Saint-Jean-Baptiste,3219,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57035,Mont-Saint-Hilaire,14262,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57040,Beloeil,15348,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57045,Saint-Mathieu-de-Beloeil,4027,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57050,Saint-Marc-sur-Richelieu,2541,no,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57057,Saint-Charles-sur-Richelieu,1958,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57068,Saint-Denis-sur-Richelieu,2472,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,57075,Saint-Antoine-sur-Richelieu,1848,no,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,58,Longueuil,58007,Brossard,48130,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,58,Longueuil,58012,Saint-Lambert,12680,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,58,Longueuil,58033,Boucherville,32169,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,58,Longueuil,58037,Saint-Bruno-de-Montarville,18028,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,58,Longueuil,58227,Longueuil,143742,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,59010,Sainte-Julie,22871,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,59015,Saint-Amable,9628,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,59020,Varennes,17092,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,59025,Verchères,5153,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,59030,Calixa-Lavallée,609,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,59035,Contrecoeur,5717,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67005,Saint-Mathieu,2038,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67010,Saint-Philippe,5213,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67015,La Prairie,16038,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67020,Candiac,14402,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67025,Delson,6570,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67030,Sainte-Catherine,13070,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67035,Saint-Constant,18752,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67040,Saint-Isidore,2773,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67045,Mercier,9682,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67050,Châteauguay,30337,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67055,Léry,1963,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,67,Roussillon,67802,Kahnawake,5098,no,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68005,Saint-Bernard-de-Lacolle,1824,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68015,Hemmingford,2777,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68020,Sainte-Clotilde,1939,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68025,Saint-Patrice-de-Sherrington,2654,no,Napierville,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68030,Napierville,5649,no,Napierville,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68040,Saint-Jacques-le-Mineur,1830,no,Laprairie,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68045,Saint-Édouard,1677,no,Napierville,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68050,Saint-Michel,3507,no,Napierville,file's municipality code,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,68055,Saint-Rémi,7119,no,Napierville,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69005,Havelock,999,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69010,Franklin,2081,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69017,Saint-Chrysostome,2874,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69025,Howick,1967,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69037,Ormstown,3758,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69045,Hinchinbrooke,1313,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69050,Elgin,532,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69055,Huntingdon,4190,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69060,Godmanchester,151,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69065,Sainte-Barbe,1452,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69070,Saint-Anicet,2705,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69075,Dundee,824,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,69802,Akwesasne,115,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70005,Saint-Urbain-Premier,1459,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70012,Sainte-Martine,4797,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70022,Beauharnois,9893,yes,Beauharnois,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70030,Saint-Étienne-de-Beauharnois,1054,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70035,Saint-Louis-de-Gonzague,1693,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70040,Saint-Stanislas-de-Kostka,2084,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,70052,Salaberry-de-Valleyfield,30187,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71005,Rivière-Beaudette,1792,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71015,Saint-Télesphore,917,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71020,Saint-Polycarpe,2161,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71025,Saint-Zotique,5904,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71033,Les Coteaux,3784,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71040,Coteau-du-Lac,5848,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71045,Saint-Clet,1913,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71050,Les Cèdres,5882,yes,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71055,Pointe-des-Cascades,1095,yes,Soulanges,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71060,L'Île-Perrot,7554,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71065,Notre-Dame-de-l'Île-Perrot,8283,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71070,Pincourt,10072,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71075,Terrasse-Vaudreuil,1446,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71083,Vaudreuil-Dorion,24757,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71090,Vaudreuil-sur-le-Lac,1500,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71100,Hudson,4082,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71105,Saint-Lazare,15001,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71110,Sainte-Marthe,1420,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71115,Sainte-Justine-de-Newton,1096,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71125,Très-Saint-Rédempteur,830,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71133,Rigaud,6690,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,71140,Pointe-Fortune,528,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66007,Montréal-Est,3727,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66023,Montréal,783359,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66032,Westmount,10797,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66047,Montréal-Ouest,2991,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66058,Côte-Saint-Luc,16217,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66062,Hampstead,3973,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66072,Mont-Royal,23150,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66087,Dorval,22084,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66097,Pointe-Claire,22231,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66102,Kirkland,14624,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66107,Beaconsfield,12573,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66112,Baie-D'Urfé,3128,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66117,Sainte-Anne-de-Bellevue,2823,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66127,Senneville,701,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,6,66,Montréal,66142,Dollard-des-Ormeaux,30150,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2016,13,65,Laval,65005,Laval,288800,yes,Île-Jésus,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52007,Lavaltrie,12277,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52017,Lanoraie,4803,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52030,Sainte-Élisabeth,1783,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52035,Berthierville,6181,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52045,Saint-Ignace-de-Loyola,2744,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52055,Saint-Barthélemy,2399,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52062,Saint-Cuthbert,2371,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52070,Saint-Norbert,1257,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52075,Saint-Cléophas-de-Brandon,263,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52080,Saint-Gabriel,5476,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52090,Saint-Didace,851,no,Maskinongé,file's municipality code,computed from the SAAQ's file
+2016,14,52,D'Autray,52095,Mandeville,2815,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,60,L'Assomption,60005,Charlemagne,4830,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,14,60,L'Assomption,60013,Repentigny,64769,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,14,60,L'Assomption,60020,Saint-Sulpice,3579,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,14,60,L'Assomption,60028,L'Assomption,18670,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,14,60,L'Assomption,60035,?,7766,no,,file's municipality code,computed from the SAAQ's file
+2016,14,60,L'Assomption,60040,?,1,no,,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61005,Saint-Paul,5969,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61013,Crabtree,3183,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61025,Joliette,15204,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61027,Saint-Thomas,3946,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61030,Notre-Dame-des-Prairies,8064,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61035,Saint-Charles-Borromée,10565,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61040,Saint-Ambroise-de-Kildare,4349,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61045,Notre-Dame-de-Lourdes,3095,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,61,Joliette,61050,Sainte-Mélanie,3363,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62007,Saint-Félix-de-Valois,7160,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62015,Saint-Jean-de-Matha,5010,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62020,Sainte-Béatrix,2042,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62025,Saint-Alphonse-Rodriguez,3324,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62030,Sainte-Marcelline-de-Kildare,1743,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62037,Rawdon,10310,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62047,Chertsey,4953,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62053,Entrelacs,1090,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62055,Notre-Dame-de-la-Merci,1126,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62060,Saint-Donat,4282,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62065,Saint-Côme,2719,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62070,Sainte-Émélie-de-l'Énergie,1866,no,Joliette,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62075,Saint-Damien,2251,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62080,Saint-Zénon,1739,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62085,Saint-Michel-des-Saints,3407,no,Berthier,file's municipality code,computed from the SAAQ's file
+2016,14,62,Matawinie,62802,Manawan,591,no,Maskinongé,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63005,Sainte-Marie-Salomé,1282,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63013,Saint-Jacques,3986,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63023,Saint-Alexis,1864,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63030,Saint-Esprit,2350,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63035,Saint-Roch-de-l'Achigan,5825,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63048,Saint-Lin--Laurentides,19006,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63055,Saint-Calixte,6004,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63060,Sainte-Julienne,9691,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,63,Montcalm,63065,Saint-Liguori,2136,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,14,64,Les Moulins,64008,Terrebonne,88233,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,14,64,Les Moulins,64015,Mascouche,38613,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72005,Saint-Eustache,36352,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72010,Deux-Montagnes,11721,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72015,Sainte-Marthe-sur-le-Lac,13344,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72020,Pointe-Calumet,5298,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72025,Saint-Joseph-du-Lac,6858,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72032,Oka,4626,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,72043,Saint-Placide,2052,no,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73005,Boisbriand,21250,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73010,Sainte-Thérèse,18460,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73015,Blainville,45282,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73020,Rosemère,10829,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73025,Lorraine,6987,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73030,Bois-des-Filion,7517,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,73035,Sainte-Anne-des-Plaines,12067,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,74,Mirabel,74005,Mirabel,47376,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,75,La Rivière-du-Nord,75005,Saint-Colomban,14597,no,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2016,15,75,La Rivière-du-Nord,75017,Saint-Jérôme,57688,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,75,La Rivière-du-Nord,75028,Sainte-Sophie,15428,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,75,La Rivière-du-Nord,75040,Prévost,11120,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,75,La Rivière-du-Nord,75045,Saint-Hippolyte,9278,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76008,Saint-André-d'Argenteuil,3267,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76020,Lachute,10553,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76025,Gore,1608,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76035,Wentworth,582,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76043,Brownsburg-Chatham,7504,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76052,Grenville-sur-la-Rouge,3098,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76055,Grenville,1492,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,76,Argenteuil,76065,Harrington,940,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77011,Estérel,195,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77012,Sainte-Marguerite-du-Lac-Masson,2750,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77022,Sainte-Adèle,10849,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77030,Piedmont,2579,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77035,Sainte-Anne-des-Lacs,3473,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77043,Saint-Sauveur,9293,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77050,Morin-Heights,3935,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77055,Lac-des-Seize-Îles,223,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77060,Wentworth-Nord,1489,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,77065,Saint-Adolphe-d'Howard,3505,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78005,Val-Morin,2604,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78010,Val-David,4523,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78015,Lantier,907,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78020,Sainte-Lucie-des-Laurentides,1291,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78032,Sainte-Agathe-des-Monts,9397,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78047,Mont-Blanc,5050,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78055,Montcalm,565,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78060,Arundel,756,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78065,Huberdeau,1076,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78070,Amherst,1732,no,Papineau,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78075,Brébeuf,1155,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78095,Lac-Supérieur,457,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78100,Val-des-Lacs,853,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78102,Mont-Tremblant,9171,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78115,La Conception,1564,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78120,Labelle,2932,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,78,Les Laurentides,78130,La Minerve,1511,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79005,Notre-Dame-du-Laus,1904,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79010,Notre-Dame-de-Pontmain,1547,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79022,Saint-Aimé-du-Lac-des-Îles,1054,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79025,Kiamika,1057,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79030,Nominingue,2367,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79037,Rivière-Rouge,4797,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79047,La Macaza,1114,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79050,L'Ascension,1018,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79060,Lac-Saguay,557,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79065,Chute-Saint-Philippe,1192,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79078,Lac-des-Écorces,3121,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79088,Mont-Laurier,14833,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79097,Ferme-Neuve,3572,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79105,Lac-Saint-Paul,671,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79110,Mont-Saint-Michel,767,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,79115,Sainte-Anne-du-Lac,889,no,Labelle,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46005,Abercorn,376,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46010,Frelighsburg,1187,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46017,Saint-Armand,1517,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46025,Pike River,659,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46030,Stanbridge Station,497,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46035,Bedford,2856,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46040,Bedford,3,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46045,Stanbridge East,1032,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46050,Dunham,3936,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46058,Sutton,4052,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46065,Bolton-Ouest,1658,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46070,Brome,586,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46075,Lac-Brome,4259,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46078,Bromont,8144,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46080,Cowansville,10695,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46085,East Farnham,707,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46090,Brigham,2430,no,Brome,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46095,Saint-Ignace-de-Stanbridge,873,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46100,Notre-Dame-de-Stanbridge,848,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46105,Sainte-Sabine,1397,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,46112,Farnham,7394,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47010,Saint-Alphonse-de-Granby,3341,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47017,Granby,50861,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47025,Waterloo,3539,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47030,Warden,302,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47035,Shefford,6776,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47040,Saint-Joachim-de-Shefford,1619,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47047,Roxton Pond,4099,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,47055,Sainte-Cécile-de-Milton,2402,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48005,Béthanie,434,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48010,Roxton Falls,2761,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48020,Sainte-Christine,1004,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48028,Acton Vale,6958,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48038,Upton,2345,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48045,Saint-Théodore-d'Acton,1873,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,48,Acton,48050,Saint-Nazaire-d'Acton,1106,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53005,Saint-David,1110,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53015,Saint-Aimé,2142,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53020,Saint-Robert,2252,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53025,Sainte-Victoire-de-Sorel,3035,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53032,Saint-Ours,1955,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53040,Saint-Roch-de-Richelieu,2453,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53050,Saint-Joseph-de-Sorel,985,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53052,Sorel-Tracy,30452,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53072,Yamaska,1964,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,53085,Saint-Gérard-Majella,358,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54008,Saint-Pie,5701,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54017,Saint-Damase,3069,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54030,Sainte-Marie-Madeleine,5309,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54035,La Présentation,3202,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54048,Saint-Hyacinthe,51379,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54060,Saint-Dominique,3092,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54065,Saint-Valérien-de-Milton,2362,no,Shefford,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54072,Saint-Liboire,3110,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54090,Saint-Simon,1770,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54095,Sainte-Hélène-de-Bagot,2202,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54100,Saint-Hugues,1652,no,Bagot,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54105,Saint-Barnabé-Sud,1183,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54110,Saint-Jude,1507,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54115,Saint-Bernard-de-Michaudville,830,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,54125,Saint-Marcel-de-Richelieu,845,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55008,Ange-Gardien,3264,no,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55015,Saint-Paul-d'Abbotsford,3499,no,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55023,Saint-Césaire,5659,no,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55030,Sainte-Angèle-de-Monnoir,1788,no,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55037,Rougemont,3790,no,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55048,Marieville,9052,no,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55057,Richelieu,4718,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,55,Rouville,55065,Saint-Mathias-sur-Richelieu,4486,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56005,Venise-en-Québec,1729,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56010,Clarenceville,2688,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56023,Lacolle,2754,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56030,Saint-Valentin,598,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56035,Saint-Paul-de-l'Île-aux-Noix,2201,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56042,Henryville,1748,no,Iberville,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56050,Saint-Sébastien,954,no,Iberville,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56055,Saint-Alexandre,2933,no,Iberville,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56060,Sainte-Anne-de-Sabrevois,2349,no,Iberville,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56065,Saint-Blaise-sur-Richelieu,2248,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56083,Saint-Jean-sur-Richelieu,75450,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56097,Mont-Saint-Grégoire,3430,no,Iberville,file's municipality code,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,56105,Sainte-Brigide-d'Iberville,1670,no,Iberville,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57005,Chambly,21582,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57010,Carignan,9361,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57020,Saint-Basile-le-Grand,12804,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57025,McMasterville,4145,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57030,Otterburn Park,6402,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57033,Saint-Jean-Baptiste,3234,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57035,Mont-Saint-Hilaire,13807,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57040,Beloeil,17842,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57045,Saint-Mathieu-de-Beloeil,2272,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57050,Saint-Marc-sur-Richelieu,2566,no,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57057,Saint-Charles-sur-Richelieu,2048,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57068,Saint-Denis-sur-Richelieu,2559,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,57075,Saint-Antoine-sur-Richelieu,1906,no,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,58,Longueuil,58007,Brossard,52596,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,58,Longueuil,58012,Saint-Lambert,13256,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,58,Longueuil,58033,Boucherville,34647,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,58,Longueuil,58037,Saint-Bruno-de-Montarville,19212,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,58,Longueuil,58227,Longueuil,153533,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,59010,Sainte-Julie,24074,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,59015,Saint-Amable,10852,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,59020,Varennes,18079,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,59025,Verchères,5331,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,59030,Calixa-Lavallée,647,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,59035,Contrecoeur,7155,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67005,Saint-Mathieu,2242,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67010,Saint-Philippe,6020,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67015,La Prairie,17914,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67020,Candiac,15086,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67025,Delson,6768,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67030,Sainte-Catherine,13572,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67035,Saint-Constant,20986,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67040,Saint-Isidore,2914,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67045,Mercier,10804,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67050,Châteauguay,32579,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67055,Léry,2083,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,67,Roussillon,67802,Kahnawake,5299,no,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68005,Saint-Bernard-de-Lacolle,2030,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68015,Hemmingford,2909,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68020,Sainte-Clotilde,2141,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68025,Saint-Patrice-de-Sherrington,2924,no,Napierville,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68030,Napierville,6431,no,Napierville,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68040,Saint-Jacques-le-Mineur,1983,no,Laprairie,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68045,Saint-Édouard,1780,no,Napierville,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68050,Saint-Michel,4161,no,Napierville,file's municipality code,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,68055,Saint-Rémi,8299,no,Napierville,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69005,Havelock,1059,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69010,Franklin,2117,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69017,Saint-Chrysostome,3214,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69025,Howick,2114,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69037,Ormstown,3916,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69045,Hinchinbrooke,1342,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69050,Elgin,522,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69055,Huntingdon,4255,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69060,Godmanchester,166,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69065,Sainte-Barbe,1543,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69070,Saint-Anicet,2793,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69075,Dundee,821,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,69802,Akwesasne,181,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70005,Saint-Urbain-Premier,1631,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70012,Sainte-Martine,5429,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70022,Beauharnois,10889,yes,Beauharnois,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70030,Saint-Étienne-de-Beauharnois,1113,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70035,Saint-Louis-de-Gonzague,1898,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70040,Saint-Stanislas-de-Kostka,2107,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,70052,Salaberry-de-Valleyfield,32185,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71005,Rivière-Beaudette,2133,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71015,Saint-Télesphore,957,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71020,Saint-Polycarpe,2434,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71025,Saint-Zotique,6935,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71033,Les Coteaux,4550,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71040,Coteau-du-Lac,6264,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71045,Saint-Clet,1976,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71050,Les Cèdres,6636,yes,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71055,Pointe-des-Cascades,1375,yes,Soulanges,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71060,L'Île-Perrot,8083,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71065,Notre-Dame-de-l'Île-Perrot,8902,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71070,Pincourt,10674,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71075,Terrasse-Vaudreuil,1524,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71083,Vaudreuil-Dorion,28499,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71090,Vaudreuil-sur-le-Lac,1513,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71100,Hudson,4264,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71105,Saint-Lazare,16251,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71110,Sainte-Marthe,1571,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71115,Sainte-Justine-de-Newton,1218,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71125,Très-Saint-Rédempteur,909,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71133,Rigaud,7391,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,71140,Pointe-Fortune,569,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66007,Montréal-Est,5048,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66023,Montréal,817880,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66032,Westmount,10591,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66047,Montréal-Ouest,2901,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66058,Côte-Saint-Luc,16794,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66062,Hampstead,4091,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66072,Mont-Royal,33991,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66087,Dorval,25366,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66097,Pointe-Claire,25000,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66102,Kirkland,13951,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66107,Beaconsfield,12682,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66112,Baie-D'Urfé,3470,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66117,Sainte-Anne-de-Bellevue,3068,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66127,Senneville,722,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,6,66,Montréal,66142,Dollard-des-Ormeaux,30460,yes,Île-de-Montréal,file's municipality code,computed from the SAAQ's file
+2022,13,65,Laval,65005,Laval,309508,yes,Île-Jésus,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52007,Lavaltrie,14530,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52017,Lanoraie,5573,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52030,Sainte-Élisabeth,1858,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52035,Berthierville,6802,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52045,Saint-Ignace-de-Loyola,3186,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52055,Saint-Barthélemy,2716,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52062,Saint-Cuthbert,2721,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52070,Saint-Norbert,1455,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52075,Saint-Cléophas-de-Brandon,303,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52080,Saint-Gabriel,6145,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52090,Saint-Didace,1081,no,Maskinongé,file's municipality code,computed from the SAAQ's file
+2022,14,52,D'Autray,52095,Mandeville,3418,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,60,L'Assomption,60005,Charlemagne,5227,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,60,L'Assomption,60013,Repentigny,67179,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,60,L'Assomption,60020,Saint-Sulpice,3640,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,60,L'Assomption,60028,L'Assomption,20092,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,60,L'Assomption,60037,L'Épiphanie,8486,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61005,Saint-Paul,6774,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61013,Crabtree,3580,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61025,Joliette,17303,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61027,Saint-Thomas,4570,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61030,Notre-Dame-des-Prairies,8695,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61035,Saint-Charles-Borromée,11939,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61040,Saint-Ambroise-de-Kildare,5012,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61045,Notre-Dame-de-Lourdes,3591,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,61,Joliette,61050,Sainte-Mélanie,3886,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62007,Saint-Félix-de-Valois,8259,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62015,Saint-Jean-de-Matha,5723,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62020,Sainte-Béatrix,2654,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62025,Saint-Alphonse-Rodriguez,3801,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62030,Sainte-Marcelline-de-Kildare,2125,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62037,Rawdon,12408,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62047,Chertsey,5828,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62053,Entrelacs,1277,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62055,Notre-Dame-de-la-Merci,1457,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62060,Saint-Donat,5451,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62065,Saint-Côme,3382,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62070,Sainte-Émélie-de-l'Énergie,2308,no,Joliette,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62075,Saint-Damien,2741,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62080,Saint-Zénon,2223,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62085,Saint-Michel-des-Saints,4312,no,Berthier,file's municipality code,computed from the SAAQ's file
+2022,14,62,Matawinie,62802,Manawan,829,no,Maskinongé,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63005,Sainte-Marie-Salomé,1469,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63013,Saint-Jacques,4722,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63023,Saint-Alexis,2078,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63030,Saint-Esprit,2806,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63035,Saint-Roch-de-l'Achigan,6846,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63048,Saint-Lin--Laurentides,23328,no,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63055,Saint-Calixte,7399,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63060,Sainte-Julienne,12099,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,63,Montcalm,63065,Saint-Liguori,2438,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,14,64,Les Moulins,64008,Terrebonne,98455,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,14,64,Les Moulins,64015,Mascouche,43539,yes,L'Assomption,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72005,Saint-Eustache,38571,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72010,Deux-Montagnes,12537,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72015,Sainte-Marthe-sur-le-Lac,15380,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72020,Pointe-Calumet,5571,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72025,Saint-Joseph-du-Lac,7461,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72032,Oka,5399,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,72043,Saint-Placide,2128,no,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73005,Boisbriand,23333,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73010,Sainte-Thérèse,19297,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73015,Blainville,48327,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73020,Rosemère,10949,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73025,Lorraine,7187,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73030,Bois-des-Filion,8030,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,73035,Sainte-Anne-des-Plaines,13448,yes,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,74,Mirabel,74005,Mirabel,60115,yes,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,75,La Rivière-du-Nord,75005,Saint-Colomban,17568,no,Deux-Montagnes,file's municipality code,computed from the SAAQ's file
+2022,15,75,La Rivière-du-Nord,75017,Saint-Jérôme,65837,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,75,La Rivière-du-Nord,75028,Sainte-Sophie,18861,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,75,La Rivière-du-Nord,75040,Prévost,12387,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,75,La Rivière-du-Nord,75045,Saint-Hippolyte,11776,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76008,Saint-André-d'Argenteuil,3707,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76020,Lachute,12800,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76025,Gore,2106,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76035,Wentworth,734,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76043,Brownsburg-Chatham,8830,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76052,Grenville-sur-la-Rouge,3533,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76055,Grenville,1774,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,76,Argenteuil,76065,Harrington,1154,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77011,Estérel,273,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77012,Sainte-Marguerite-du-Lac-Masson,3798,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77022,Sainte-Adèle,12979,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77030,Piedmont,3141,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77035,Sainte-Anne-des-Lacs,3812,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77043,Saint-Sauveur,10997,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77050,Morin-Heights,4904,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77055,Lac-des-Seize-Îles,226,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77060,Wentworth-Nord,1848,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,77065,Saint-Adolphe-d'Howard,4086,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78005,Val-Morin,2876,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78010,Val-David,5039,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78015,Lantier,1176,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78020,Sainte-Lucie-des-Laurentides,1652,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78032,Sainte-Agathe-des-Monts,10757,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78047,Mont-Blanc,6118,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78055,Montcalm,652,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78060,Arundel,835,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78065,Huberdeau,1173,no,Argenteuil,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78070,Amherst,2152,no,Papineau,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78075,Brébeuf,1326,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78095,Lac-Supérieur,487,no,Terrebonne,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78100,Val-des-Lacs,909,no,Montcalm,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78102,Mont-Tremblant,11166,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78115,La Conception,1835,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78120,Labelle,3277,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,78,Les Laurentides,78130,La Minerve,1893,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79005,Notre-Dame-du-Laus,2418,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79010,Notre-Dame-de-Pontmain,1350,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79015,Lac-du-Cerf,564,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79022,Saint-Aimé-du-Lac-des-Îles,1203,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79025,Kiamika,1181,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79030,Nominingue,2720,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79037,Rivière-Rouge,5570,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79047,La Macaza,1291,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79050,L'Ascension,1263,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79060,Lac-Saguay,645,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79065,Chute-Saint-Philippe,1526,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79078,Lac-des-Écorces,3659,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79088,Mont-Laurier,16719,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79097,Ferme-Neuve,3839,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79105,Lac-Saint-Paul,874,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79110,Mont-Saint-Michel,926,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,79115,Sainte-Anne-du-Lac,1002,no,Labelle,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48005,Béthanie,454,no,Shefford,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48010,Roxton Falls,3210,no,Shefford,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48020,Sainte-Christine,1126,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48028,Acton Vale,7848,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48038,Upton,2671,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48045,Saint-Théodore-d'Acton,2091,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,48,Acton,48050,Saint-Nazaire-d'Acton,1220,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53005,Saint-David,1218,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53015,Saint-Aimé,2463,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53020,Saint-Robert,2550,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53025,Sainte-Victoire-de-Sorel,3202,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53032,Saint-Ours,2045,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53040,Saint-Roch-de-Richelieu,3023,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53050,Saint-Joseph-de-Sorel,1107,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53052,Sorel-Tracy,33152,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53072,Yamaska,2120,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,53085,Saint-Gérard-Majella,557,no,Yamaska,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54008,Saint-Pie,6400,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54017,Saint-Damase,3364,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54030,Sainte-Marie-Madeleine,5693,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54035,La Présentation,3666,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54048,Saint-Hyacinthe,56382,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54060,Saint-Dominique,3481,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54065,Saint-Valérien-de-Milton,2607,no,Shefford,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54072,Saint-Liboire,3376,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54090,Saint-Simon,2044,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54095,Sainte-Hélène-de-Bagot,2505,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54100,Saint-Hugues,1900,no,Bagot,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54105,Saint-Barnabé-Sud,1342,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54110,Saint-Jude,1875,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54115,Saint-Bernard-de-Michaudville,934,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,54125,Saint-Marcel-de-Richelieu,976,no,Richelieu,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55008,Ange-Gardien,3422,no,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55015,Saint-Paul-d'Abbotsford,3994,no,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55023,Saint-Césaire,6077,no,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55030,Sainte-Angèle-de-Monnoir,1929,no,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55037,Rougemont,3843,no,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55048,Marieville,9974,no,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55057,Richelieu,5238,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,55,Rouville,55065,Saint-Mathias-sur-Richelieu,4800,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56005,Venise-en-Québec,2341,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56010,Clarenceville,3244,no,Missisquoi,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56023,Lacolle,2987,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56030,Saint-Valentin,671,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56035,Saint-Paul-de-l'Île-aux-Noix,2652,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56042,Henryville,2025,no,Iberville,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56050,Saint-Sébastien,985,no,Iberville,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56055,Saint-Alexandre,3268,no,Iberville,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56060,Sainte-Anne-de-Sabrevois,2516,no,Iberville,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56065,Saint-Blaise-sur-Richelieu,2508,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56083,Saint-Jean-sur-Richelieu,81674,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56097,Mont-Saint-Grégoire,3797,no,Iberville,file's municipality code,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,56105,Sainte-Brigide-d'Iberville,1824,no,Iberville,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57005,Chambly,23460,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57010,Carignan,11013,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57020,Saint-Basile-le-Grand,13554,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57025,McMasterville,4440,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57030,Otterburn Park,7168,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57033,Saint-Jean-Baptiste,3553,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57035,Mont-Saint-Hilaire,15710,yes,Rouville,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57040,Beloeil,18887,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57045,Saint-Mathieu-de-Beloeil,4197,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57050,Saint-Marc-sur-Richelieu,2710,no,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57057,Saint-Charles-sur-Richelieu,2255,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57068,Saint-Denis-sur-Richelieu,2790,no,Saint-Hyacinthe,file's municipality code,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,57075,Saint-Antoine-sur-Richelieu,2051,no,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,58,Longueuil,58007,Brossard,59221,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,58,Longueuil,58012,Saint-Lambert,13917,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,58,Longueuil,58033,Boucherville,35753,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,58,Longueuil,58037,Saint-Bruno-de-Montarville,19971,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,58,Longueuil,58227,Longueuil,162530,yes,Chambly,file's municipality code,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,59010,Sainte-Julie,26166,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,59015,Saint-Amable,12250,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,59020,Varennes,18598,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,59025,Verchères,5651,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,59030,Calixa-Lavallée,695,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,59035,Contrecoeur,8934,yes,Verchères,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67005,Saint-Mathieu,2449,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67010,Saint-Philippe,7063,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67015,La Prairie,19402,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67020,Candiac,17432,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67025,Delson,7949,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67030,Sainte-Catherine,13760,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67035,Saint-Constant,23249,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67040,Saint-Isidore,3393,yes,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67045,Mercier,12254,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67050,Châteauguay,35145,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67055,Léry,2251,yes,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,67,Roussillon,67802,Kahnawake,6354,no,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68005,Saint-Bernard-de-Lacolle,2272,no,Saint-Jean,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68015,Hemmingford,3614,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68020,Sainte-Clotilde,2863,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68025,Saint-Patrice-de-Sherrington,3238,no,Napierville,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68030,Napierville,6808,no,Napierville,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68040,Saint-Jacques-le-Mineur,2443,no,Laprairie,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68045,Saint-Édouard,2073,no,Napierville,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68050,Saint-Michel,4427,no,Napierville,file's municipality code,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,68055,Saint-Rémi,9175,no,Napierville,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69005,Havelock,1150,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69010,Franklin,2430,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69017,Saint-Chrysostome,3601,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69025,Howick,2315,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69037,Ormstown,4540,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69045,Hinchinbrooke,1541,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69050,Elgin,610,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69055,Huntingdon,4903,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69060,Godmanchester,191,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69065,Sainte-Barbe,2019,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69070,Saint-Anicet,3178,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69075,Dundee,891,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,69802,Akwesasne,283,no,Huntingdon,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70005,Saint-Urbain-Premier,1739,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70012,Sainte-Martine,6323,no,Châteauguay,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70022,Beauharnois,12626,yes,Beauharnois,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70030,Saint-Étienne-de-Beauharnois,1396,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70035,Saint-Louis-de-Gonzague,2725,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70040,Saint-Stanislas-de-Kostka,2565,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,70052,Salaberry-de-Valleyfield,36281,no,Beauharnois,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71005,Rivière-Beaudette,2761,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71015,Saint-Télesphore,1034,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71020,Saint-Polycarpe,2801,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71025,Saint-Zotique,8596,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71033,Les Coteaux,5505,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71040,Coteau-du-Lac,6981,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71045,Saint-Clet,2161,no,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71050,Les Cèdres,7221,yes,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71055,Pointe-des-Cascades,1493,yes,Soulanges,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71060,L'Île-Perrot,8119,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71065,Notre-Dame-de-l'Île-Perrot,2102,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71070,Pincourt,19570,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71075,Terrasse-Vaudreuil,1590,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71083,Vaudreuil-Dorion,31847,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71090,Vaudreuil-sur-le-Lac,1597,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71100,Hudson,4791,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71105,Saint-Lazare,19294,yes,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71110,Sainte-Marthe,1659,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71115,Sainte-Justine-de-Newton,1352,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71125,Très-Saint-Rédempteur,1139,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71133,Rigaud,8053,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,71140,Pointe-Fortune,666,no,Vaudreuil,file's municipality code,computed from the SAAQ's file
+2024,6,66,Montréal,66007,Montréal-Est,4075,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66023,Montréal,831205,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66032,Westmount,10565,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66047,Montréal-Ouest,2872,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66058,Côte-Saint-Luc,16801,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66062,Hampstead,4014,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66072,Mont-Royal,14513,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66087,Dorval,24287,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66097,Pointe-Claire,23244,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66102,Kirkland,13856,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66107,Beaconsfield,12647,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66112,Baie-D'Urfé,3592,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66117,Sainte-Anne-de-Bellevue,3147,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66127,Senneville,762,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,6,66,Montréal,66142,Dollard-des-Ormeaux,30196,yes,Île-de-Montréal,matched by name within the region,computed from the SAAQ's file
+2024,13,65,Laval,65005,Laval,308593,yes,Île-Jésus,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52007,Lavaltrie,14948,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52017,Lanoraie,5809,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52030,Sainte-Élisabeth,1926,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52035,Berthierville,3527,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52040,Sainte-Geneviève-de-Berthier,3328,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52045,Saint-Ignace-de-Loyola,2027,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52050,La Visitation-de-l'Île-Dupas,1173,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52055,Saint-Barthélemy,2843,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52062,Saint-Cuthbert,2764,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52070,Saint-Norbert,1468,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52075,Saint-Cléophas-de-Brandon,320,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52080,Saint-Gabriel,3219,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52085,Saint-Gabriel-de-Brandon,3209,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52090,Saint-Didace,1094,no,Maskinongé,matched by name within the region,computed from the SAAQ's file
+2024,14,52,D'Autray,52095,Mandeville,3420,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,60,L'Assomption,60005,Charlemagne,5294,yes,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,60,L'Assomption,60013,Repentigny,67120,yes,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,60,L'Assomption,60020,Saint-Sulpice,3716,yes,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,60,L'Assomption,60028,L'Assomption,20299,yes,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,60,L'Assomption,60037,L'Épiphanie,8459,no,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61005,Saint-Paul,6988,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61013,Crabtree,3649,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61020,Saint-Pierre,404,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61025,Joliette,16968,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61027,Saint-Thomas,4748,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61030,Notre-Dame-des-Prairies,8713,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61035,Saint-Charles-Borromée,12592,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61040,Saint-Ambroise-de-Kildare,5232,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61045,Notre-Dame-de-Lourdes,3583,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,61,Joliette,61050,Sainte-Mélanie,4070,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62007,Saint-Félix-de-Valois,8540,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62015,Saint-Jean-de-Matha,6027,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62020,Sainte-Béatrix,2777,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62025,Saint-Alphonse-Rodriguez,3954,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62030,Sainte-Marcelline-de-Kildare,2219,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62037,Rawdon,12986,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62047,Chertsey,6128,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62053,Entrelacs,1354,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62055,Notre-Dame-de-la-Merci,1534,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62060,Saint-Donat,5785,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62065,Saint-Côme,3566,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62070,Sainte-Émélie-de-l'Énergie,2206,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62075,Saint-Damien,2860,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62080,Saint-Zénon,2309,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62085,Saint-Michel-des-Saints,4481,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62802,Manawan,834,no,Maskinongé,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62906,Baie-de-la-Bouteille,13,no,Maskinongé,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62908,Lac-Matawin,53,no,Berthier,matched by name within the region,computed from the SAAQ's file
+2024,14,62,Matawinie,62912,Saint-Guillaume-Nord,186,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63005,Sainte-Marie-Salomé,1452,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63013,Saint-Jacques,4876,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63023,Saint-Alexis,2108,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63030,Saint-Esprit,2941,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63035,Saint-Roch-de-l'Achigan,6547,no,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63040,Saint-Roch-Ouest,564,no,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63048,Saint-Lin--Laurentides,23896,no,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63055,Saint-Calixte,7781,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63060,Sainte-Julienne,12793,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,63,Montcalm,63065,Saint-Liguori,2562,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,14,64,Les Moulins,64008,Terrebonne,98842,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,14,64,Les Moulins,64015,Mascouche,45028,yes,L'Assomption,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72005,Saint-Eustache,38468,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72010,Deux-Montagnes,12484,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72015,Sainte-Marthe-sur-le-Lac,15868,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72020,Pointe-Calumet,5495,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72025,Saint-Joseph-du-Lac,7555,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72032,Oka,4935,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72043,Saint-Placide,2145,no,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes,72802,Kanesatake,606,no,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73005,Boisbriand,22920,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73010,Sainte-Thérèse,19391,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73015,Blainville,48772,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73020,Rosemère,10881,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73025,Lorraine,7195,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73030,Bois-des-Filion,7942,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville,73035,Sainte-Anne-des-Plaines,13348,yes,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,74,Mirabel,74005,Mirabel,61000,yes,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,75,La Rivière-du-Nord,75005,Saint-Colomban,17959,no,Deux-Montagnes,matched by name within the region,computed from the SAAQ's file
+2024,15,75,La Rivière-du-Nord,75017,Saint-Jérôme,64261,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,75,La Rivière-du-Nord,75028,Sainte-Sophie,19155,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,75,La Rivière-du-Nord,75040,Prévost,12681,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,75,La Rivière-du-Nord,75045,Saint-Hippolyte,12387,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76008,Saint-André-d'Argenteuil,3842,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76020,Lachute,12548,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76025,Gore,2738,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76030,Mille-Isles,2120,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76035,Wentworth,744,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76043,Brownsburg-Chatham,9417,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76052,Grenville-sur-la-Rouge,3610,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76055,Grenville,1701,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,76,Argenteuil,76065,Harrington,1176,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77011,Estérel,321,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77012,Sainte-Marguerite-du-Lac-Masson,4131,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77022,Sainte-Adèle,13276,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77030,Piedmont,3494,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77035,Sainte-Anne-des-Lacs,3847,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77043,Saint-Sauveur,10969,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77050,Morin-Heights,4757,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77055,Lac-des-Seize-Îles,249,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77060,Wentworth-Nord,1920,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut,77065,Saint-Adolphe-d'Howard,4098,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78005,Val-Morin,2885,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78010,Val-David,5083,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78015,Lantier,1251,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78020,Sainte-Lucie-des-Laurentides,1834,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78032,Sainte-Agathe-des-Monts,10589,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78042,Ivry-sur-le-Lac,431,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78047,Mont-Blanc,4514,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78050,Barkmere,55,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78055,Montcalm,783,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78060,Arundel,815,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78065,Huberdeau,1062,no,Argenteuil,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78070,Amherst,2228,no,Papineau,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78075,Brébeuf,1302,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78095,Lac-Supérieur,2321,no,Terrebonne,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78100,Val-des-Lacs,970,no,Montcalm,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78102,Mont-Tremblant,11426,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78115,La Conception,1941,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78120,Labelle,3383,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78127,Lac-Tremblant-Nord,95,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,78,Les Laurentides,78130,La Minerve,1956,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79005,Notre-Dame-du-Laus,2651,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79010,Notre-Dame-de-Pontmain,1433,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79015,Lac-du-Cerf,628,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79022,Saint-Aimé-du-Lac-des-Îles,1277,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79025,Kiamika,1237,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79030,Nominingue,2791,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79037,Rivière-Rouge,5815,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79047,La Macaza,1363,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79050,L'Ascension,1343,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79060,Lac-Saguay,698,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79065,Chute-Saint-Philippe,1570,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79078,Lac-des-Écorces,3792,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79088,Mont-Laurier,17295,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79097,Ferme-Neuve,3891,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79105,Lac-Saint-Paul,891,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79110,Mont-Saint-Michel,948,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79115,Sainte-Anne-du-Lac,1034,no,Labelle,matched by name within the region,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle,79914,Lac-Oscar,15,no,Joliette,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48005,Béthanie,501,no,Shefford,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48010,Roxton Falls,1519,no,Shefford,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48015,Roxton,1718,no,Shefford,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48020,Sainte-Christine,1186,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48028,Acton Vale,8020,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48038,Upton,2640,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48045,Saint-Théodore-d'Acton,2116,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,48,Acton,48050,Saint-Nazaire-d'Acton,1270,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53005,Saint-David,1285,no,Yamaska,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53010,Massueville,846,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53015,Saint-Aimé,789,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53020,Saint-Robert,2623,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53025,Sainte-Victoire-de-Sorel,3340,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53032,Saint-Ours,2095,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53040,Saint-Roch-de-Richelieu,3174,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53050,Saint-Joseph-de-Sorel,1112,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53052,Sorel-Tracy,30071,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53065,Sainte-Anne-de-Sorel,3094,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53072,Yamaska,2164,no,Yamaska,matched by name within the region,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel,53085,Saint-Gérard-Majella,592,no,Yamaska,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54008,Saint-Pie,6449,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54017,Saint-Damase,3405,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54025,Sainte-Madeleine,2114,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54030,Sainte-Marie-Madeleine,3423,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54035,La Présentation,3693,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54048,Saint-Hyacinthe,49591,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54060,Saint-Dominique,3604,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54065,Saint-Valérien-de-Milton,2667,no,Shefford,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54072,Saint-Liboire,3425,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54090,Saint-Simon,1966,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54095,Sainte-Hélène-de-Bagot,2590,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54100,Saint-Hugues,1939,no,Bagot,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54105,Saint-Barnabé-Sud,1426,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54110,Saint-Jude,1942,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54115,Saint-Bernard-de-Michaudville,950,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54120,Saint-Louis,907,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,54,Les Maskoutains,54125,Saint-Marcel-de-Richelieu,985,no,Richelieu,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55008,Ange-Gardien,3471,no,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55015,Saint-Paul-d'Abbotsford,3953,no,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55023,Saint-Césaire,6059,no,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55030,Sainte-Angèle-de-Monnoir,2010,no,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55037,Rougemont,3738,no,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55048,Marieville,10131,no,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55057,Richelieu,5390,yes,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,55,Rouville,55065,Saint-Mathias-sur-Richelieu,4897,yes,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56005,Venise-en-Québec,2372,no,Missisquoi,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56010,Clarenceville,1760,no,Missisquoi,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56015,Noyan,1606,no,Missisquoi,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56023,Lacolle,3028,no,Saint-Jean,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56030,Saint-Valentin,685,no,Saint-Jean,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56035,Saint-Paul-de-l'Île-aux-Noix,2670,no,Saint-Jean,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56042,Henryville,2061,no,Iberville,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56050,Saint-Sébastien,1040,no,Iberville,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56055,Saint-Alexandre,3309,no,Iberville,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56060,Sainte-Anne-de-Sabrevois,2573,no,Iberville,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56065,Saint-Blaise-sur-Richelieu,2564,no,Saint-Jean,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56083,Saint-Jean-sur-Richelieu,82213,no,Saint-Jean,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56097,Mont-Saint-Grégoire,3886,no,Iberville,matched by name within the region,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu,56105,Sainte-Brigide-d'Iberville,1866,no,Iberville,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57005,Chambly,23557,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57010,Carignan,11185,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57020,Saint-Basile-le-Grand,13651,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57025,McMasterville,4399,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57030,Otterburn Park,7360,yes,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57033,Saint-Jean-Baptiste,3547,yes,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57035,Mont-Saint-Hilaire,16148,yes,Rouville,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57040,Beloeil,19151,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57045,Saint-Mathieu-de-Beloeil,4125,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57050,Saint-Marc-sur-Richelieu,2753,no,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57057,Saint-Charles-sur-Richelieu,2310,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57068,Saint-Denis-sur-Richelieu,2857,no,Saint-Hyacinthe,matched by name within the region,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu,57075,Saint-Antoine-sur-Richelieu,2055,no,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,58,Longueuil,58007,Brossard,61534,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,58,Longueuil,58012,Saint-Lambert,13958,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,58,Longueuil,58033,Boucherville,34657,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,58,Longueuil,58037,Saint-Bruno-de-Montarville,20051,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,58,Longueuil,58227,Longueuil,163072,yes,Chambly,matched by name within the region,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville,59010,Sainte-Julie,26417,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville,59015,Saint-Amable,12352,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville,59020,Varennes,18426,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville,59025,Verchères,5627,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville,59030,Calixa-Lavallée,718,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville,59035,Contrecoeur,8981,yes,Verchères,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67005,Saint-Mathieu,2501,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67010,Saint-Philippe,7312,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67015,La Prairie,19380,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67020,Candiac,17518,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67025,Delson,7576,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67030,Sainte-Catherine,13817,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67035,Saint-Constant,23876,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67040,Saint-Isidore,3382,yes,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67045,Mercier,12421,yes,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67050,Châteauguay,36530,yes,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67055,Léry,2377,yes,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,67,Roussillon,67802,Kahnawake,6442,no,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68005,Saint-Bernard-de-Lacolle,2343,no,Saint-Jean,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68020,Sainte-Clotilde,3058,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68025,Saint-Patrice-de-Sherrington,3222,no,Napierville,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68030,Napierville,4765,no,Napierville,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68035,Saint-Cyprien-de-Napierville,2102,no,Napierville,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68040,Saint-Jacques-le-Mineur,2463,no,Laprairie,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68045,Saint-Édouard,2147,no,Napierville,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68050,Saint-Michel,4643,no,Napierville,matched by name within the region,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville,68055,Saint-Rémi,9286,no,Napierville,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69005,Havelock,1152,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69010,Franklin,2419,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69017,Saint-Chrysostome,3558,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69025,Howick,852,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69030,Très-Saint-Sacrement,1521,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69037,Ormstown,4585,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69045,Hinchinbrooke,2687,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69050,Elgin,629,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69055,Huntingdon,2665,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69060,Godmanchester,1831,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69065,Sainte-Barbe,2069,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69070,Saint-Anicet,3531,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69075,Dundee,469,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent,69802,Akwesasne,294,no,Huntingdon,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70005,Saint-Urbain-Premier,1744,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70012,Sainte-Martine,5799,no,Châteauguay,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70022,Beauharnois,13074,yes,Beauharnois,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70030,Saint-Étienne-de-Beauharnois,1425,no,Beauharnois,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70035,Saint-Louis-de-Gonzague,2822,no,Beauharnois,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70040,Saint-Stanislas-de-Kostka,2620,no,Beauharnois,matched by name within the region,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry,70052,Salaberry-de-Valleyfield,37344,no,Beauharnois,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71005,Rivière-Beaudette,2858,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71015,Saint-Télesphore,1097,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71020,Saint-Polycarpe,2804,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71025,Saint-Zotique,8891,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71033,Les Coteaux,5488,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71040,Coteau-du-Lac,7168,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71045,Saint-Clet,2120,no,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71050,Les Cèdres,7281,yes,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71055,Pointe-des-Cascades,1491,yes,Soulanges,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71060,L'Île-Perrot,8452,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71065,Notre-Dame-de-l'Île-Perrot,10162,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71070,Pincourt,11172,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71075,Terrasse-Vaudreuil,1532,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71083,Vaudreuil-Dorion,34052,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71090,Vaudreuil-sur-le-Lac,1213,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71095,L'Île-Cadieux,76,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71100,Hudson,4706,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71105,Saint-Lazare,19157,yes,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71110,Sainte-Marthe,1676,no,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71115,Sainte-Justine-de-Newton,1493,no,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71125,Très-Saint-Rédempteur,1221,no,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71133,Rigaud,8111,no,Vaudreuil,matched by name within the region,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges,71140,Pointe-Fortune,670,no,Vaudreuil,matched by name within the region,computed from the SAAQ's file

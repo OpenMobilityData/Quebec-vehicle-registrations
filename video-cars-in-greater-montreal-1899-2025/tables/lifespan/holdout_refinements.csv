@@ -1,0 +1,297 @@
+refinement,model,scope,group,year,subset,value,predicted,actual,pct_error
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2020,group total,all,4932543.338216225,5360820.0,-7.989014027402064
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2021,group total,all,4530019.809201877,5072138.0,-10.68815932843553
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2022,group total,all,4137756.3196519115,4765114.0,-13.165638436941666
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2020,group total,all,491887.14670298586,512881.0,-4.09331858599054
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2021,group total,all,476596.9810385391,510111.0,-6.569946337456144
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2022,group total,all,461307.6382234081,496775.0,-7.139522273985591
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2020,group total,all,206984.27723159292,219404.0,-5.660663783890486
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2021,group total,all,197537.0016306574,231216.0,-14.566032787239028
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2022,group total,all,187914.85376653203,228026.0,-17.59060205128712
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2020,group total,all,599254.8273513695,640936.0,-6.50317233680593
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2021,group total,all,575465.5038413558,637182.0,-9.685850535426958
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2022,group total,all,551515.5846300279,614384.0,-10.232755958809493
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2020,fuel class,bev,33770.993936932224,46781.0,-27.810448821247462
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2021,fuel class,bev,32613.138536471153,49312.0,-33.863687263807684
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2022,fuel class,bev,31248.115791113516,47164.0,-33.7458320093429
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2020,fuel class,hybrid,86212.7698799604,102353.0,-15.769181284417265
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2021,fuel class,hybrid,82213.99430503708,103368.0,-20.4647528199858
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2022,fuel class,hybrid,78037.91369064435,99434.0,-21.51787749598292
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2020,fuel class,other,4812559.574399332,5211686.0,-7.658297633446613
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2021,fuel class,other,4415192.676360368,4919458.0,-10.250424409348188
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,automobiles and light trucks,2022,fuel class,other,4028470.2901701536,4618516.0,-12.775655856336677
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2020,fuel class,bev,490.80380626076976,539.0,-8.941779914513958
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2021,fuel class,bev,476.39019570947596,572.0,-16.715000750091615
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2022,fuel class,bev,461.0670641409584,547.0,-15.709860303298283
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2020,fuel class,hybrid,324.8159449167008,642.0,-49.40561605658866
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2021,fuel class,hybrid,318.5488618092011,746.0,-57.29908018643417
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2022,fuel class,hybrid,310.2012182156466,750.0,-58.63983757124712
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2020,fuel class,other,491071.52695180837,511700.0,-4.031360767674738
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2021,fuel class,other,475802.0419810204,508793.0,-6.484161145884393
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,"buses, heavy and other",2022,fuel class,other,460536.36994105147,495478.0,-7.052105251685954
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2020,fuel class,bev,289.7822941893637,341.0,-15.019855076432929
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2021,fuel class,bev,280.03179472787485,443.0,-36.78740525330139
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2022,fuel class,bev,269.2102667449679,452.0,-40.44020647235224
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2020,fuel class,hybrid,4.852689983989795,4.0,21.31724959974488
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2021,fuel class,hybrid,4.671456161056005,4.0,16.786404026400128
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2022,fuel class,hybrid,4.4731792594356685,4.0,11.829481485891712
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2020,fuel class,other,206689.64224741957,219059.0,-5.6465873360968635
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2021,fuel class,other,197252.2983797685,230769.0,-14.523918559352209
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,motorcycles and mopeds,2022,fuel class,other,187641.17032052763,227570.0,-17.545735237277484
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2020,fuel class,bev,232.8974402106913,268.0,-13.097970070637581
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2021,fuel class,bev,226.00140911236804,284.0,-20.42203904494083
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2022,fuel class,bev,218.6543060013848,276.0,-20.777425361817098
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2020,fuel class,hybrid,7.743038180051442,6.0,29.050636334190695
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2021,fuel class,hybrid,7.464043611100455,6.0,24.40072685167425
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2022,fuel class,hybrid,7.183925767061136,6.0,19.732096117685597
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2020,fuel class,other,599014.1868729788,640662.0,-6.500746591341642
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2021,fuel class,other,575232.0383886324,636892.0,-9.681384223913575
+(i) fuel class,"base A: group x age, fitted 2011-2019 (the hold-out model)",Québec,off-road vehicles,2022,fuel class,other,551289.7463982594,614102.0,-10.228309564492639
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2020,group total,all,4946323.896049322,5360820.0,-7.731953394269504
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2021,group total,all,4555572.78756347,5072138.0,-10.184368257262122
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2022,group total,all,4174781.900161084,4765114.0,-12.388624906747587
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2020,group total,all,491041.8428309215,512881.0,-4.258133401135639
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2021,group total,all,474894.1077675311,510111.0,-6.903770401435938
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2022,group total,all,459015.8542947296,496775.0,-7.600854653569605
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2020,group total,all,202779.7739687656,219404.0,-7.5769931410705365
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2021,group total,all,189362.14191051002,231216.0,-18.1016270887352
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2022,group total,all,176137.96846790207,228026.0,-22.75531366252003
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2020,group total,all,601086.90306662,640936.0,-6.217328552832108
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2021,group total,all,579091.7538192675,637182.0,-9.116743125313098
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2022,group total,all,556881.5180827257,614384.0,-9.359371649859746
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2020,fuel class,bev,33734.282088231164,46781.0,-27.888924802310413
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2021,fuel class,bev,32494.431229895352,49312.0,-34.10441428071189
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2022,fuel class,bev,31071.25106712442,47164.0,-34.12083142412769
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2020,fuel class,hybrid,86192.89517748896,102353.0,-15.78859908601706
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2021,fuel class,hybrid,82169.76614505623,103368.0,-20.50753991074972
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2022,fuel class,hybrid,78070.57070011387,99434.0,-21.485034595697783
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2020,fuel class,other,4826396.718783601,5211686.0,-7.392795368262761
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2021,fuel class,other,4440908.590188519,4919458.0,-9.727685647717308
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,automobiles and light trucks,2022,fuel class,other,4065640.0783938454,4618516.0,-11.970856474377369
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2020,fuel class,bev,489.12664201445705,539.0,-9.25294211234563
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2021,fuel class,bev,472.981840899861,572.0,-17.310866975548773
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2022,fuel class,bev,456.07194914836407,547.0,-16.623044031377685
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2020,fuel class,hybrid,324.4831053675683,642.0,-49.4574602231202
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2021,fuel class,hybrid,314.50146176431053,746.0,-57.84162710934175
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2022,fuel class,hybrid,303.7654538788517,750.0,-59.497939482819774
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2020,fuel class,other,490228.23308353947,511700.0,-4.196163165225823
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2021,fuel class,other,474106.624464867,508793.0,-6.817384581771567
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,"buses, heavy and other",2022,fuel class,other,458256.01689170237,495478.0,-7.512338208416445
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2020,fuel class,bev,285.05937110265666,341.0,-16.40487650948485
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2021,fuel class,bev,270.0000492834591,443.0,-39.051907610957315
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2022,fuel class,bev,254.36583386622976,452.0,-43.72437303844474
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2020,fuel class,hybrid,4.776737501540784,4.0,19.418437538519594
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2021,fuel class,hybrid,4.4965482248728454,4.0,12.413705621821137
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2022,fuel class,hybrid,4.232759133152087,4.0,5.818978328802182
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2020,fuel class,other,202489.9378601614,219059.0,-7.563744078005748
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2021,fuel class,other,189087.6453130017,230769.0,-18.061938426304355
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,motorcycles and mopeds,2022,fuel class,other,175879.36987490268,227570.0,-22.714167124444046
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2020,fuel class,bev,233.21006019020365,268.0,-12.981320824550878
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2021,fuel class,bev,226.48816506809308,284.0,-20.250646102784124
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2022,fuel class,bev,219.4789239089925,276.0,-20.478650757611412
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2020,fuel class,hybrid,7.766303241848838,6.0,29.438387364147292
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2021,fuel class,hybrid,7.511613650997131,6.0,25.193560849952192
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2022,fuel class,hybrid,7.253266037994254,6.0,20.887767299904233
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2020,fuel class,other,600845.9267031879,640662.0,-6.214832984758286
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2021,fuel class,other,578857.7540405485,636892.0,-9.112101574435153
+(i) fuel class,"base B: group x age, fitted 2017-2019",Québec,off-road vehicles,2022,fuel class,other,556654.7858927787,614102.0,-9.354669762876744
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2020,group total,all,4946195.024998529,5360820.0,-7.73435733715124
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2021,group total,all,4556129.008602442,5072138.0,-10.173402052498528
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2022,group total,all,4176370.1035112944,4765114.0,-12.355295098684012
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2020,group total,all,491029.7378110347,512881.0,-4.260493601627918
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2021,group total,all,474868.9170640448,510111.0,-6.9087086802588455
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2022,group total,all,458980.0742204777,496775.0,-7.608057124356556
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2020,group total,all,202780.25306583947,219404.0,-7.5767747781082075
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2021,group total,all,189363.19444399394,231216.0,-18.101171872191397
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2022,group total,all,176141.83346068146,228026.0,-22.75361868353545
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2020,group total,all,601083.1949140962,640936.0,-6.217907105530638
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2021,group total,all,579084.5963535947,637182.0,-9.117866425354972
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2022,group total,all,556869.9762623966,614384.0,-9.361250250267494
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2020,fuel class,bev,34273.67392033295,46781.0,-26.73591004823978
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2021,fuel class,bev,34046.71885984609,49312.0,-30.956524051253055
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2022,fuel class,bev,33706.96165264815,47164.0,-28.532436492561807
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2020,fuel class,hybrid,87380.94630761012,102353.0,-14.62786014321991
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2021,fuel class,hybrid,84740.25885830798,103368.0,-18.020800578217653
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2022,fuel class,hybrid,81880.13849084245,99434.0,-17.653781914795292
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2020,fuel class,other,4824540.404770586,5211686.0,-7.428413669384807
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2021,fuel class,other,4437342.030884288,4919458.0,-9.800184677167927
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,automobiles and light trucks,2022,fuel class,other,4060783.0033678035,4618516.0,-12.076021748808415
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2020,fuel class,bev,489.12664201445705,539.0,-9.25294211234563
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2021,fuel class,bev,472.981840899861,572.0,-17.310866975548773
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2022,fuel class,bev,456.07194914836407,547.0,-16.623044031377685
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2020,fuel class,hybrid,324.4831053675683,642.0,-49.4574602231202
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2021,fuel class,hybrid,314.50146176431053,746.0,-57.84162710934175
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2022,fuel class,hybrid,303.7654538788517,750.0,-59.497939482819774
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2020,fuel class,other,490216.1280636527,511700.0,-4.198528813044221
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2021,fuel class,other,474081.4337613806,508793.0,-6.822335652931425
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,"buses, heavy and other",2022,fuel class,other,458220.2368174505,495478.0,-7.519559532925681
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2020,fuel class,bev,285.05937110265666,341.0,-16.40487650948485
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2021,fuel class,bev,270.0000492834591,443.0,-39.051907610957315
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2022,fuel class,bev,254.36583386622976,452.0,-43.72437303844474
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2020,fuel class,hybrid,4.776737501540784,4.0,19.418437538519594
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2021,fuel class,hybrid,4.4965482248728454,4.0,12.413705621821137
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2022,fuel class,hybrid,4.232759133152087,4.0,5.818978328802182
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2020,fuel class,other,202490.41695723528,219059.0,-7.563525371139608
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2021,fuel class,other,189088.69784648562,230769.0,-18.061482328005226
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,motorcycles and mopeds,2022,fuel class,other,175883.23486768207,227570.0,-22.71246874909607
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2020,fuel class,bev,233.21006019020365,268.0,-12.981320824550878
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2021,fuel class,bev,226.48816506809308,284.0,-20.250646102784124
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2022,fuel class,bev,219.4789239089925,276.0,-20.478650757611412
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2020,fuel class,hybrid,7.766303241848838,6.0,29.438387364147292
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2021,fuel class,hybrid,7.511613650997131,6.0,25.193560849952192
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2022,fuel class,hybrid,7.253266037994254,6.0,20.887767299904233
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2020,fuel class,other,600842.2185506641,640662.0,-6.215411784893728
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2021,fuel class,other,578850.5965748755,636892.0,-9.113225385956248
+(i) fuel class,"(i): group x fuel class x age, fitted 2017-2019 (cells of >= 1,000; others as base B)",Québec,off-road vehicles,2022,fuel class,other,556643.2440724495,614102.0,-9.356549225951143
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2020,criterion cohorts (all present in 2019),all,4932543.338216225,5360821.0,-7.989031191001813
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2021,criterion cohorts (all present in 2019),all,4530019.809201876,5072141.0,-10.688212153371216
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,criterion cohorts (all present in 2019),all,4137756.3196519115,4765117.0,-13.165693105711538
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2023,criterion cohorts (all present in 2019),all,3763446.5718970113,4526342.992018993,-16.854587057745018
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2024,criterion cohorts (all present in 2019),all,3403510.2901784335,4175210.8589223414,-18.482912476020207
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",ACURA,42882.68358633171,52409.0,-18.176871174165296
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",AUDI,58894.75480880086,68624.0,-14.177613067147261
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BMW,59466.40822895697,67473.0,-11.866363984175935
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BUICK,34517.89436571056,39748.0,-13.158160496853773
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CADIL,18119.684343104895,19841.0,-8.675548898216347
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHEVR,255007.96203579547,282578.0,-9.756611613149124
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHRYS,30102.457219619664,33412.0,-9.905251946547155
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",DODGE,183481.97269789837,208304.0,-11.916250913137352
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FIAT,10481.267749373646,10724.0,-2.2634488122561875
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FORD,382174.11893994076,417804.0,-8.527893715727767
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",GMC,109514.63934419223,126964.0,-13.743549869102875
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HONDA,428804.3209834446,516812.0,-17.028954245751926
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HYUND,396806.96321377583,448098.0,-11.446388242354166
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",INFIN,20334.158955974013,22697.0,-10.41036720282851
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",JEEP,101980.80549277662,108807.0,-6.273672196847059
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",KIA,226766.87677301082,259389.0,-12.576525306388929
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LEXUS,25593.902151384224,30142.0,-15.088905343427035
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LINCO,10817.182435477538,11286.0,-4.153974521730125
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MAZDA,251067.4688766266,278405.0,-9.819339136643881
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MERCE,66954.07981962638,74852.0,-10.551381633588443
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MINI,13276.363257149667,14776.0,-10.149138757785142
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MITSU,77258.28712560888,91270.0,-15.351936972051185
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",NISSA,288398.09161418816,331035.0,-12.879879283402612
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",OTHER (pooled),34397.83728709328,42278.0,-18.638920272734566
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PONTI,39753.9366140702,43656.0,-8.938206399875854
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PORSC,9463.71253923471,12265.0,-22.83968577876307
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",RAM,65062.02505857266,72608.0,-10.39275967032192
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SATUR,10208.601188494566,10660.0,-4.234510426880248
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUBAR,129455.21919966405,152622.0,-15.179188321694088
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUZUK,20021.33916392639,23504.0,-14.817311249462263
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",TOYOT,543400.0670376613,664027.0,-18.165968095023043
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLKS,168897.19639524573,196737.0,-14.15077164171166
+(ii) make,"main: group x age, fitted 2011-2019",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLVO,24394.04114918008,31246.0,-21.929075244255007
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2020,criterion cohorts (all present in 2019),all,4953904.107462232,5360821.0,-7.590570409602709
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2021,criterion cohorts (all present in 2019),all,4573070.020152513,5072141.0,-9.839453986935439
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,criterion cohorts (all present in 2019),all,4199768.772237386,4765117.0,-11.86430947577183
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2023,criterion cohorts (all present in 2019),all,3829489.019326563,4526342.992018993,-15.395518499617626
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2024,criterion cohorts (all present in 2019),all,3463963.574636877,4175210.8589223414,-17.035002741611077
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",ACURA,43623.89610586835,52409.0,-16.762586376636936
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",AUDI,60226.09268134162,68624.0,-12.237566039080171
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BMW,60567.838581639364,67473.0,-10.233962352882836
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BUICK,35257.19566163675,39748.0,-11.298189439376186
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CADIL,18425.4270823895,19841.0,-7.134584535106605
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHEVR,259831.13022615196,282578.0,-8.049766710022732
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHRYS,30659.709475539497,33412.0,-8.237431235665339
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",DODGE,185078.6664545301,208304.0,-11.149729983807278
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FIAT,10490.096571177128,10724.0,-2.181121119198734
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FORD,387869.9788941489,417804.0,-7.16460854990644
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",GMC,111643.10818153982,126964.0,-12.067114944756135
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HONDA,437094.4755423512,516812.0,-15.424859418444
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HYUND,400885.5350519857,448098.0,-10.536191848214967
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",INFIN,20642.32751171125,22697.0,-9.052617034360269
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",JEEP,103205.777678994,108807.0,-5.14785107668257
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",KIA,228696.1175336611,259389.0,-11.83276178494034
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LEXUS,25906.432196370017,30142.0,-14.052046326156137
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LINCO,10992.218561472648,11286.0,-2.603060770222863
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MAZDA,254263.0311113591,278405.0,-8.671528488583501
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MERCE,67776.60390441357,74852.0,-9.45251442257579
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MINI,13470.623574664512,14776.0,-8.834437096206603
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MITSU,77774.437195824,91270.0,-14.786417009067609
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",NISSA,292578.42913613975,331035.0,-11.61707096345107
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",OTHER (pooled),34779.540179550604,42278.0,-17.736079806162536
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PONTI,41439.89808221768,43656.0,-5.07628256776232
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PORSC,9728.868820831416,12265.0,-20.677791921472352
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",RAM,66236.44904548304,72608.0,-8.775274011840242
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SATUR,10899.722371830449,10660.0,2.2488027376214683
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUBAR,131183.573551371,152622.0,-14.046747158751035
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUZUK,20301.993489721153,23504.0,-13.623240768715311
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",TOYOT,551720.0588752448,664027.0,-16.91300822477929
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLKS,171458.78816752858,196737.0,-12.848732995049952
+(ii) make,"(ii-a0): age band only, no make (the coarsening alone)",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLVO,25060.73073869696,31246.0,-19.79539544678692
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2020,criterion cohorts (all present in 2019),all,4952363.9396955995,5360821.0,-7.619300482228384
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2021,criterion cohorts (all present in 2019),all,4569761.713761093,5072141.0,-9.904679034729257
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,criterion cohorts (all present in 2019),all,4195202.68559817,4765117.0,-11.960132655752831
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2023,criterion cohorts (all present in 2019),all,3823989.389426917,4526342.992018993,-15.51702122067397
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2024,criterion cohorts (all present in 2019),all,3457677.27471698,4175210.8589223414,-17.185565195396222
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",ACURA,46050.37689949229,52409.0,-12.132693049872566
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",AUDI,59600.88991875233,68624.0,-13.148621591932374
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BMW,62313.75737984431,67473.0,-7.646380952611693
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BUICK,34302.61535057472,39748.0,-13.699770175669919
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CADIL,17822.960423848526,19841.0,-10.171057790189375
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHEVR,252320.05189066834,282578.0,-10.707821595924544
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHRYS,27893.110283913877,33412.0,-16.517687405980258
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",DODGE,181619.77910322425,208304.0,-12.810229710795639
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FIAT,10324.688010658514,10724.0,-3.723535894642726
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FORD,371369.20656022074,417804.0,-11.114013613986284
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",GMC,110999.08091097511,126964.0,-12.574366819748029
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HONDA,467357.87664177787,516812.0,-9.569074123321853
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HYUND,383255.82622118056,448098.0,-14.47053407487189
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",INFIN,21653.799898170106,22697.0,-4.596202589901283
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",JEEP,104184.66775161956,108807.0,-4.248193818762062
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",KIA,222065.0510316218,259389.0,-14.389179559803301
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LEXUS,27240.38851342796,30142.0,-9.626472983120037
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LINCO,10673.07267573791,11286.0,-5.430864117154788
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MAZDA,234834.39739904704,278405.0,-15.650079057830485
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MERCE,67029.24313476139,74852.0,-10.450965726017488
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MINI,13516.936060601158,14776.0,-8.521006628308353
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MITSU,80269.56944307142,91270.0,-12.052624692591847
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",NISSA,295332.7861615746,331035.0,-10.785026912086458
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",OTHER (pooled),32776.5020007162,42278.0,-22.473858742806655
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PONTI,33229.14216547963,43656.0,-23.88413467683794
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PORSC,10704.241022266218,12265.0,-12.72530760484127
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",RAM,64596.27102155441,72608.0,-11.034223471856535
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SATUR,9269.26535515423,10660.0,-13.046291227446249
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUBAR,131406.25182680617,152622.0,-13.900845338937918
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUZUK,20209.00368086507,23504.0,-14.018874741043781
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",TOYOT,595995.7566182751,664027.0,-10.245252584868526
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLKS,167649.38854590847,196737.0,-14.785023383548356
+(ii) make,"(ii-a): make x age band, as specified",Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLVO,27336.731696380724,31246.0,-12.511260012863328
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2020,criterion cohorts (all present in 2019),all,4929387.876654048,5360821.0,-8.047892726616904
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2021,criterion cohorts (all present in 2019),all,4522876.503758317,5072141.0,-10.829046279306572
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,criterion cohorts (all present in 2019),all,4128789.14211486,4765117.0,-13.353876890853677
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2023,criterion cohorts (all present in 2019),all,3753265.0117007503,4526342.992018993,-17.079527152081955
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2024,criterion cohorts (all present in 2019),all,3392083.182161407,4175210.8589223414,-18.75660183933959
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",ACURA,45897.296074056874,52409.0,-12.424781861785428
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",AUDI,58222.75919616265,68624.0,-15.156855916060485
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BMW,60446.165357543636,67473.0,-10.414291112676722
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",BUICK,33602.56863869721,39748.0,-15.460982593596638
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CADIL,17400.932176524788,19841.0,-12.29810908459862
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHEVR,248484.62512136623,282578.0,-12.06512003009214
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",CHRYS,27315.207935801678,33412.0,-18.247312535012338
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",DODGE,179572.72488131488,208304.0,-13.79295410490683
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FIAT,9929.473348687357,10724.0,-7.408864708249184
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",FORD,363134.10505925666,417804.0,-13.085057811974833
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",GMC,111698.88186987162,126964.0,-12.023186202489192
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HONDA,462006.0735651801,516812.0,-10.604615689035834
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",HYUND,378111.9255255462,448098.0,-15.618475082337751
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",INFIN,20977.450837024164,22697.0,-7.576107692540142
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",JEEP,102430.71789614929,108807.0,-5.860176370868336
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",KIA,218887.47268556844,259389.0,-15.614203884679595
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LEXUS,27068.68028817108,30142.0,-10.196137322768632
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",LINCO,10339.039607989218,11286.0,-8.390575863997714
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MAZDA,228671.27569576647,278405.0,-17.863804279461046
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MERCE,65830.78688308857,74852.0,-12.052066901233673
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MINI,13157.088135697873,14776.0,-10.956360749202265
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",MITSU,78940.98027657946,91270.0,-13.508293769497689
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",NISSA,287450.16866060457,331035.0,-13.16623056154045
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",OTHER (pooled),31828.563990256564,42278.0,-24.716013079482085
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PONTI,30836.412483678258,43656.0,-29.365007138358397
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",PORSC,10378.497869675359,12265.0,-15.381183288419415
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",RAM,61747.14669667883,72608.0,-14.95820474785309
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SATUR,8598.359143498137,10660.0,-19.33997051127451
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUBAR,131106.41964453386,152622.0,-14.097299442718702
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",SUZUK,19913.173810743734,23504.0,-15.277511016236668
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",TOYOT,593075.259103658,664027.0,-10.685068663825714
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLKS,164951.2472149699,196737.0,-16.15646918730595
+(ii) make,(ii-b): make x age-band ratio on the single-age hazards (builder's variant),Québec,automobiles and light trucks,2022,"make (2022, types recorded)",VOLVO,26777.662440518587,31246.0,-14.300510655704453

@@ -1,0 +1,5 @@
+corner,between,lat,lon,heading_in_deg,heading_out_deg,turn_deg,turn_side,rounding_from_m,rounded_curve_m,smallest_radius_m,passes_corner_at_m,peak_turn_rate_deg_s,pan_frame,camera_plan_frame
+1,leg 1 -> leg 2,45.52357,-73.65274,123,205,82,right,720,1331,534,150.0,136,511,751
+2,leg 2 -> leg 3,45.50445,-73.66532,204,133,71,left,789,1471,630,150.0,113,572,812
+3,leg 3 -> leg 4,45.47321,-73.61069,129,39,90,left,526,912,473,150.0,122,711,951
+4,leg 4 -> leg 5,45.50836,-73.57128,33,304,89,left,503,864,389,150.0,144,835,1075

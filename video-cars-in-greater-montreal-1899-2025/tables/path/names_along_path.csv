@@ -1,0 +1,19 @@
+frame,pan_frame,seconds_from_pan_start,part,municipality,borough,road,borough_as_in_file,frames_until_next_change,under_half_second,kept_by_half_second_proposal,lat,lon
+180,-60,-2.0,hold,Mirabel,,Autoroute 15,,280,,yes,45.75333,-74.01504
+460,220,7.33,pan,Boisbriand,,Autoroute 15,,66,,yes,45.64323,-73.86358
+526,286,9.53,pan,Laval,,Autoroute 15,,137,,yes,45.60937,-73.81218
+663,423,14.1,pan,Montréal,Ahuntsic-Cartierville,Autoroute 15,Ahuntsic-Cartierville,38,,yes,45.54061,-73.71136
+701,461,15.37,pan,Montréal,Saint-Laurent,Autoroute 15,Saint-Laurent,50,,yes,45.53152,-73.67878
+751,511,17.03,pan,Montréal,Saint-Laurent,Autoroute 40,Saint-Laurent,46,,yes,45.52345,-73.65465
+797,557,18.57,pan,Mont-Royal,,Autoroute 40,,16,,yes,45.50865,-73.66223
+813,573,19.1,pan,Mont-Royal,,Autoroute Décarie,,14,yes,yes,45.50428,-73.6634
+827,587,19.57,pan,Montréal,Côte-des-Neiges–Notre-Dame-de-Grâce,Autoroute Décarie,Côte-des-Neiges-Notre-Dame-de-Grâce,124,,yes,45.50046,-73.66212
+951,711,23.7,pan,Montréal,Côte-des-Neiges–Notre-Dame-de-Grâce,rue Sherbrooke,Côte-des-Neiges-Notre-Dame-de-Grâce,15,,yes,45.47456,-73.61079
+966,726,24.2,pan,Westmount,,rue Sherbrooke,,49,,yes,45.47688,-73.60586
+1015,775,25.83,pan,Montréal,Ville-Marie,rue Sherbrooke,Ville-Marie,48,,yes,45.49063,-73.58862
+1063,823,27.43,pan,Montréal,Le Plateau-Mont-Royal,rue Sherbrooke,Le Plateau-Mont-Royal,12,yes,,45.50507,-73.57352
+1075,835,27.83,pan,Montréal,Le Plateau-Mont-Royal,avenue du Parc,Le Plateau-Mont-Royal,35,,yes,45.50803,-73.57314
+1110,870,29.0,pan,Montréal,Ville-Marie,avenue du Parc,Ville-Marie,3,yes,,45.51528,-73.58604
+1113,873,29.1,pan,Montréal,Le Plateau-Mont-Royal,avenue du Parc,Le Plateau-Mont-Royal,53,,,45.51589,-73.58738
+1166,926,30.87,pan,Montréal,Rosemont–La Petite-Patrie,avenue du Parc,Rosemont-La Petite-Patrie,13,yes,,45.5263,-73.61146
+1179,939,31.3,pan,Montréal,Villeray–Saint-Michel–Parc-Extension,avenue du Parc,Villeray-Saint-Michel-Parc-Extension,56,,yes,45.52884,-73.6173

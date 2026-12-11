@@ -1,0 +1,13 @@
+code,meaning_as_printed,group,vehicles_2022,note
+AU,Automobile ou camion léger,automobiles and light trucks,5512365,"all classes (PAU, CAU, RAU, HAU, COT; taxis are AU)"
+MC,Motocyclette,motorcycles and mopeds,219072,
+CY,Cyclomoteur,motorcycles and mopeds,37511,
+MN,Motoneige,off-road vehicles,237201,
+VT,Véhicule tout-terrain,off-road vehicles,452913,
+NV,Autres véhicules hors route,off-road vehicles,13925,"printed: « Pour usage hors route seulement et qui n'est pas du type MN, VT ou VO »"
+AB,Autobus,"buses, heavy and other",20672,includes school buses (class TAS)
+CA,Camion ou tracteur routier,"buses, heavy and other",183221,
+HM,Habitation motorisée,"buses, heavy and other",12602,"motorhomes: a type of its own, not AU"
+VO,Véhicule-outil,"buses, heavy and other",347683,"tool vehicles (tractors, loaders): 82 % class HVO (off the road network) and 18 % CVO in 2022, the same makes in both classes (JOHND, KUBOT, CATER, CASE ...); kept whole by type, as the SAAQ's « tool vehicles » group; moving it to « off-road vehicles » is the owner's call"
+SN,Souffleuse à neige,"buses, heavy and other",474,no model year in any row: always left out
+AT,Aucun type spécifique,"buses, heavy and other",20966,removable plates (prefix X; make AMOVI): no model year in any row: always left out

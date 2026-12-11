@@ -1,0 +1,6 @@
+leg,road,straight_km,bearing_deg,centreline_km,smoothed_km,bin_m,sigma_m,max_dev_m,max_sd_in_bin_m,empty_bins,camera_path_km,pan_frames,pan_seconds,geobase_check,start_lat,start_lon,end_lat,end_lon,peak_turn_rate_deg_s_outside_corners,width_m,speed_kmps
+1,Autoroute 15,38.076,132,40.158,39.273,100.0,600.0,242.3,76.2,0,39.214,511,17.03,90 % of 225 points within 75 m of « autoroute 15 »,45.75333,-74.01504,45.52357,-73.65274,107,6800.0,2.5
+2,Autoroute 40,2.341,205,2.349,2.342,25.0,150.0,18.9,11.6,0,2.248,62,2.07,100 % of 95 points within 75 m of « autoroute 40 or autoroute 15 »,45.52357,-73.65274,45.50445,-73.66532,4,3399.0,1.25
+3,Autoroute Décarie,5.503,129,5.622,5.582,25.0,150.0,44.7,37.7,0,5.45,138,4.6,99 % of 226 points within 75 m of « autoroute 15 »,45.50445,-73.66532,45.47321,-73.61069,62,3399.0,1.25
+4,rue Sherbrooke,4.975,38,5.02,5.002,25.0,150.0,19.2,5.3,0,4.858,124,4.13,100 % of 202 points within 75 m of « rue Sherbrooke Ouest »,45.47321,-73.61069,45.50836,-73.57128,57,3399.0,1.25
+5,avenue du Parc,4.668,301,4.685,4.679,25.0,150.0,15.2,8.6,0,4.61,130,4.33,100 % of 189 points within 75 m of « avenue du Parc »,45.50836,-73.57128,45.53014,-73.62236,49,3399.0,1.25

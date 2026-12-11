@@ -1,0 +1,121 @@
+year,region_code,mrc_code,mrc_name_as_in_file,all_vehicles,municipality_codes,status
+2011,6,66,Montréal,899221,15,computed from the SAAQ's file
+2011,13,65,Laval,270565,1,computed from the SAAQ's file
+2011,14,52,D'Autray,40534,12,computed from the SAAQ's file
+2011,14,60,L'Assomption,93926,6,computed from the SAAQ's file
+2011,14,61,Joliette,53038,9,computed from the SAAQ's file
+2011,14,62,Matawinie,49625,16,computed from the SAAQ's file
+2011,14,63,Montcalm,45550,9,computed from the SAAQ's file
+2011,14,64,Les Moulins,117056,2,computed from the SAAQ's file
+2011,15,72,Deux-Montagnes,75880,7,computed from the SAAQ's file
+2011,15,73,Thérèse-De Blainville,114118,7,computed from the SAAQ's file
+2011,15,74,Mirabel,38059,1,computed from the SAAQ's file
+2011,15,75,La Rivière-du-Nord,95228,5,computed from the SAAQ's file
+2011,15,76,Argenteuil,27289,8,computed from the SAAQ's file
+2011,15,77,Les Pays-d'en-Haut,35440,10,computed from the SAAQ's file
+2011,15,78,Les Laurentides,42865,17,computed from the SAAQ's file
+2011,15,79,Antoine-Labelle,38385,16,computed from the SAAQ's file
+2011,16,46,Brome-Missisquoi,50431,21,computed from the SAAQ's file
+2011,16,47,La Haute-Yamaska,67525,8,computed from the SAAQ's file
+2011,16,48,Acton,15290,7,computed from the SAAQ's file
+2011,16,53,Pierre-De Saurel,44533,10,computed from the SAAQ's file
+2011,16,54,Les Maskoutains,82632,15,computed from the SAAQ's file
+2011,16,55,Rouville,33947,8,computed from the SAAQ's file
+2011,16,56,Le Haut-Richelieu,94239,13,computed from the SAAQ's file
+2011,16,57,La Vallée-du-Richelieu,94401,13,computed from the SAAQ's file
+2011,16,58,Longueuil,254749,5,computed from the SAAQ's file
+2011,16,59,Marguerite-D'Youville,61070,6,computed from the SAAQ's file
+2011,16,67,Roussillon,125936,12,computed from the SAAQ's file
+2011,16,68,Les Jardins-de-Napierville,28976,9,computed from the SAAQ's file
+2011,16,69,Le Haut-Saint-Laurent,22961,13,computed from the SAAQ's file
+2011,16,70,Beauharnois-Salaberry,51167,7,computed from the SAAQ's file
+2011,16,71,Vaudreuil-Soulanges,112555,22,computed from the SAAQ's file
+2016,6,66,Montréal,952528,15,computed from the SAAQ's file
+2016,13,65,Laval,288800,1,computed from the SAAQ's file
+2016,14,52,D'Autray,43220,12,computed from the SAAQ's file
+2016,14,60,L'Assomption,99615,6,computed from the SAAQ's file
+2016,14,61,Joliette,57738,9,computed from the SAAQ's file
+2016,14,62,Matawinie,53613,16,computed from the SAAQ's file
+2016,14,63,Montcalm,52144,9,computed from the SAAQ's file
+2016,14,64,Les Moulins,126846,2,computed from the SAAQ's file
+2016,15,72,Deux-Montagnes,80251,7,computed from the SAAQ's file
+2016,15,73,Thérèse-De Blainville,122392,7,computed from the SAAQ's file
+2016,15,74,Mirabel,47376,1,computed from the SAAQ's file
+2016,15,75,La Rivière-du-Nord,108111,5,computed from the SAAQ's file
+2016,15,76,Argenteuil,29044,8,computed from the SAAQ's file
+2016,15,77,Les Pays-d'en-Haut,38291,10,computed from the SAAQ's file
+2016,15,78,Les Laurentides,45544,17,computed from the SAAQ's file
+2016,15,79,Antoine-Labelle,40460,16,computed from the SAAQ's file
+2016,16,46,Brome-Missisquoi,55106,21,computed from the SAAQ's file
+2016,16,47,La Haute-Yamaska,72939,8,computed from the SAAQ's file
+2016,16,48,Acton,16481,7,computed from the SAAQ's file
+2016,16,53,Pierre-De Saurel,46706,10,computed from the SAAQ's file
+2016,16,54,Les Maskoutains,87213,15,computed from the SAAQ's file
+2016,16,55,Rouville,36256,8,computed from the SAAQ's file
+2016,16,56,Le Haut-Richelieu,100752,13,computed from the SAAQ's file
+2016,16,57,La Vallée-du-Richelieu,100528,13,computed from the SAAQ's file
+2016,16,58,Longueuil,273244,5,computed from the SAAQ's file
+2016,16,59,Marguerite-D'Youville,66138,6,computed from the SAAQ's file
+2016,16,67,Roussillon,136267,12,computed from the SAAQ's file
+2016,16,68,Les Jardins-de-Napierville,32658,9,computed from the SAAQ's file
+2016,16,69,Le Haut-Saint-Laurent,24043,13,computed from the SAAQ's file
+2016,16,70,Beauharnois-Salaberry,55252,7,computed from the SAAQ's file
+2016,16,71,Vaudreuil-Soulanges,124628,22,computed from the SAAQ's file
+2022,6,66,Montréal,1006015,15,computed from the SAAQ's file
+2022,13,65,Laval,309508,1,computed from the SAAQ's file
+2022,14,52,D'Autray,49788,12,computed from the SAAQ's file
+2022,14,60,L'Assomption,104624,5,computed from the SAAQ's file
+2022,14,61,Joliette,65350,9,computed from the SAAQ's file
+2022,14,62,Matawinie,64778,16,computed from the SAAQ's file
+2022,14,63,Montcalm,63185,9,computed from the SAAQ's file
+2022,14,64,Les Moulins,141994,2,computed from the SAAQ's file
+2022,15,72,Deux-Montagnes,87047,7,computed from the SAAQ's file
+2022,15,73,Thérèse-De Blainville,130571,7,computed from the SAAQ's file
+2022,15,74,Mirabel,60115,1,computed from the SAAQ's file
+2022,15,75,La Rivière-du-Nord,126429,5,computed from the SAAQ's file
+2022,15,76,Argenteuil,34638,8,computed from the SAAQ's file
+2022,15,77,Les Pays-d'en-Haut,46064,10,computed from the SAAQ's file
+2022,15,78,Les Laurentides,53323,17,computed from the SAAQ's file
+2022,15,79,Antoine-Labelle,46750,17,computed from the SAAQ's file
+2022,16,48,Acton,18620,7,computed from the SAAQ's file
+2022,16,53,Pierre-De Saurel,51437,10,computed from the SAAQ's file
+2022,16,54,Les Maskoutains,96545,15,computed from the SAAQ's file
+2022,16,55,Rouville,39277,8,computed from the SAAQ's file
+2022,16,56,Le Haut-Richelieu,110492,13,computed from the SAAQ's file
+2022,16,57,La Vallée-du-Richelieu,111788,13,computed from the SAAQ's file
+2022,16,58,Longueuil,291392,5,computed from the SAAQ's file
+2022,16,59,Marguerite-D'Youville,72294,6,computed from the SAAQ's file
+2022,16,67,Roussillon,150701,12,computed from the SAAQ's file
+2022,16,68,Les Jardins-de-Napierville,36913,9,computed from the SAAQ's file
+2022,16,69,Le Haut-Saint-Laurent,27652,13,computed from the SAAQ's file
+2022,16,70,Beauharnois-Salaberry,63655,7,computed from the SAAQ's file
+2022,16,71,Vaudreuil-Soulanges,140332,22,computed from the SAAQ's file
+2024,6,66,Montréal [ISQ 2025 MRC of the matched municipality],995776,15,computed from the SAAQ's file
+2024,13,65,Laval [ISQ 2025 MRC of the matched municipality],308593,1,computed from the SAAQ's file
+2024,14,52,D'Autray [ISQ 2025 MRC of the matched municipality],51075,15,computed from the SAAQ's file
+2024,14,60,L'Assomption [ISQ 2025 MRC of the matched municipality],104888,5,computed from the SAAQ's file
+2024,14,61,Joliette [ISQ 2025 MRC of the matched municipality],66947,10,computed from the SAAQ's file
+2024,14,62,Matawinie [ISQ 2025 MRC of the matched municipality],67812,19,computed from the SAAQ's file
+2024,14,63,Montcalm [ISQ 2025 MRC of the matched municipality],65520,10,computed from the SAAQ's file
+2024,14,64,Les Moulins [ISQ 2025 MRC of the matched municipality],143870,2,computed from the SAAQ's file
+2024,15,72,Deux-Montagnes [ISQ 2025 MRC of the matched municipality],87556,8,computed from the SAAQ's file
+2024,15,73,Thérèse-De Blainville [ISQ 2025 MRC of the matched municipality],130449,7,computed from the SAAQ's file
+2024,15,74,Mirabel [ISQ 2025 MRC of the matched municipality],61000,1,computed from the SAAQ's file
+2024,15,75,La Rivière-du-Nord [ISQ 2025 MRC of the matched municipality],126443,5,computed from the SAAQ's file
+2024,15,76,Argenteuil [ISQ 2025 MRC of the matched municipality],37896,9,computed from the SAAQ's file
+2024,15,77,Les Pays-d'en-Haut [ISQ 2025 MRC of the matched municipality],47062,10,computed from the SAAQ's file
+2024,15,78,Les Laurentides [ISQ 2025 MRC of the matched municipality],54924,20,computed from the SAAQ's file
+2024,15,79,Antoine-Labelle [ISQ 2025 MRC of the matched municipality],48672,18,computed from the SAAQ's file
+2024,16,48,Acton [ISQ 2025 MRC of the matched municipality],18970,8,computed from the SAAQ's file
+2024,16,53,Pierre-De Saurel [ISQ 2025 MRC of the matched municipality],51185,12,computed from the SAAQ's file
+2024,16,54,Les Maskoutains [ISQ 2025 MRC of the matched municipality],91076,17,computed from the SAAQ's file
+2024,16,55,Rouville [ISQ 2025 MRC of the matched municipality],39649,8,computed from the SAAQ's file
+2024,16,56,Le Haut-Richelieu [ISQ 2025 MRC of the matched municipality],111633,14,computed from the SAAQ's file
+2024,16,57,La Vallée-du-Richelieu [ISQ 2025 MRC of the matched municipality],113098,13,computed from the SAAQ's file
+2024,16,58,Longueuil [ISQ 2025 MRC of the matched municipality],293272,5,computed from the SAAQ's file
+2024,16,59,Marguerite-D'Youville [ISQ 2025 MRC of the matched municipality],72521,6,computed from the SAAQ's file
+2024,16,67,Roussillon [ISQ 2025 MRC of the matched municipality],153132,12,computed from the SAAQ's file
+2024,16,68,Les Jardins-de-Napierville [ISQ 2025 MRC of the matched municipality],34029,9,computed from the SAAQ's file
+2024,16,69,Le Haut-Saint-Laurent [ISQ 2025 MRC of the matched municipality],28262,14,computed from the SAAQ's file
+2024,16,70,Beauharnois-Salaberry [ISQ 2025 MRC of the matched municipality],64828,7,computed from the SAAQ's file
+2024,16,71,Vaudreuil-Soulanges [ISQ 2025 MRC of the matched municipality],142891,23,computed from the SAAQ's file

@@ -1,0 +1,114 @@
+
+=== 2011 (open data; computed from the SAAQ's file) ===
+regions: [(6, 'Montréal', 899221), (13, 'Laval', 270565), (14, 'Lanaudière', 399729), (15, 'Laurentides', 467264), (16, 'Montérégie', 1140412)]
+province rows: 5985463
+municipality codes in regions 06,13-16 absent from the ISQ image of 2025: [('60035', 7306), ('60040', 2)]
+
+=== 2016 (open data; computed from the SAAQ's file) ===
+regions: [(6, 'Montréal', 952528), (13, 'Laval', 288800), (14, 'Lanaudière', 433176), (15, 'Laurentides', 511469), (16, 'Montérégie', 1228211)]
+province rows: 6416349
+municipality codes in regions 06,13-16 absent from the ISQ image of 2025: [('60035', 7766), ('60040', 1)]
+
+=== 2022 (open data; computed from the SAAQ's file) ===
+regions: [(6, 'Montréal', 1006015), (13, 'Laval', 309508), (14, 'Lanaudière', 489719), (15, 'Laurentides', 584937), (16, 'Montérégie', 1211098)]
+province rows: 7058605
+municipality codes in regions 06,13-16 absent from the ISQ image of 2025: []
+
+=== 2024 (release under the Act; computed from the SAAQ's file; municipality by NAME) ===
+regions: [(6, 995776), (13, 308593), (14, 500112), (15, 594002), (16, 1218262)]
+province rows: 7189594 | rows with no region: 69457
+2024 rows in regions 06,13-16 not matched to a code: {(16, 'Hemmingford', 'ambiguous'): 3716}
+
+=== The 82 municipalities of the CMM (ISQ list), all vehicles, by part ===
+2011 {'rest': 1050326, 'island (region 06)': 899221, 'Laval (region 13)': 270565} total 2220112 | CMM municipalities found: 80 missing: ["L'Île-Cadieux", "L'Île-Dorval"]
+2016 {'rest': 1136274, 'island (region 06)': 952528, 'Laval (region 13)': 288800} total 2377602 | CMM municipalities found: 80 missing: ["L'Île-Cadieux", "L'Île-Dorval"]
+2022 {'rest': 1244040, 'island (region 06)': 1006015, 'Laval (region 13)': 309508} total 2559563 | CMM municipalities found: 80 missing: ["L'Île-Cadieux", "L'Île-Dorval"]
+2024 {'island (region 06)': 995776, 'rest': 1254814, 'Laval (region 13)': 308593} total 2559183 | CMM municipalities found: 81 missing: ["L'Île-Dorval"]
+
+=== MRCs holding CMM municipalities: vehicles inside and outside the CMM ===
+-- 2011
+   55 Rouville                     in CMM     8758  outside    25189  MRC    33947  share inside  25.8 %
+   57 La Vallée-du-Richelieu       in CMM    85582  outside     8819  MRC    94401  share inside  90.7 %
+   58 Longueuil                    in CMM   254749  outside        0  MRC   254749  share inside 100.0 %
+   59 Marguerite-D'Youville        in CMM    61070  outside        0  MRC    61070  share inside 100.0 %
+   60 L'Assomption                 in CMM    86618  outside     7308  MRC    93926  share inside  92.2 %
+   64 Les Moulins                  in CMM   117056  outside        0  MRC   117056  share inside 100.0 %
+   67 Roussillon                   in CMM   120838  outside     5098  MRC   125936  share inside  96.0 %
+   70 Beauharnois-Salaberry        in CMM     9893  outside    41274  MRC    51167  share inside  19.3 %
+   71 Vaudreuil-Soulanges          in CMM    79672  outside    32883  MRC   112555  share inside  70.8 %
+   72 Deux-Montagnes               in CMM    73913  outside     1967  MRC    75880  share inside  97.4 %
+   73 Thérèse-De Blainville        in CMM   114118  outside        0  MRC   114118  share inside 100.0 %
+   74 Mirabel                      in CMM    38059  outside        0  MRC    38059  share inside 100.0 %
+   rest of CMM 1050326; of which in MRCs only partly inside 465274 (44.3 %); those MRCs' parts outside the CMM 122538; whole-MRC set 1172864 (+11.7 % over the CMM's rest)
+-- 2016
+   55 Rouville                     in CMM     9204  outside    27052  MRC    36256  share inside  25.4 %
+   57 La Vallée-du-Richelieu       in CMM    91449  outside     9079  MRC   100528  share inside  91.0 %
+   58 Longueuil                    in CMM   273244  outside        0  MRC   273244  share inside 100.0 %
+   59 Marguerite-D'Youville        in CMM    66138  outside        0  MRC    66138  share inside 100.0 %
+   60 L'Assomption                 in CMM    91848  outside     7767  MRC    99615  share inside  92.2 %
+   64 Les Moulins                  in CMM   126846  outside        0  MRC   126846  share inside 100.0 %
+   67 Roussillon                   in CMM   130968  outside     5299  MRC   136267  share inside  96.1 %
+   70 Beauharnois-Salaberry        in CMM    10889  outside    44363  MRC    55252  share inside  19.7 %
+   71 Vaudreuil-Soulanges          in CMM    87721  outside    36907  MRC   124628  share inside  70.4 %
+   72 Deux-Montagnes               in CMM    78199  outside     2052  MRC    80251  share inside  97.4 %
+   73 Thérèse-De Blainville        in CMM   122392  outside        0  MRC   122392  share inside 100.0 %
+   74 Mirabel                      in CMM    47376  outside        0  MRC    47376  share inside 100.0 %
+   rest of CMM 1136274; of which in MRCs only partly inside 500278 (44.0 %); those MRCs' parts outside the CMM 132519; whole-MRC set 1268793 (+11.7 % over the CMM's rest)
+-- 2022
+   55 Rouville                     in CMM    10038  outside    29239  MRC    39277  share inside  25.6 %
+   57 La Vallée-du-Richelieu       in CMM   101982  outside     9806  MRC   111788  share inside  91.2 %
+   58 Longueuil                    in CMM   291392  outside        0  MRC   291392  share inside 100.0 %
+   59 Marguerite-D'Youville        in CMM    72294  outside        0  MRC    72294  share inside 100.0 %
+   60 L'Assomption                 in CMM    96138  outside     8486  MRC   104624  share inside  91.9 %
+   64 Les Moulins                  in CMM   141994  outside        0  MRC   141994  share inside 100.0 %
+   67 Roussillon                   in CMM   144347  outside     6354  MRC   150701  share inside  95.8 %
+   70 Beauharnois-Salaberry        in CMM    12626  outside    51029  MRC    63655  share inside  19.8 %
+   71 Vaudreuil-Soulanges          in CMM    97624  outside    42708  MRC   140332  share inside  69.6 %
+   72 Deux-Montagnes               in CMM    84919  outside     2128  MRC    87047  share inside  97.6 %
+   73 Thérèse-De Blainville        in CMM   130571  outside        0  MRC   130571  share inside 100.0 %
+   74 Mirabel                      in CMM    60115  outside        0  MRC    60115  share inside 100.0 %
+   rest of CMM 1244040; of which in MRCs only partly inside 547674 (44.0 %); those MRCs' parts outside the CMM 149750; whole-MRC set 1393790 (+12.0 % over the CMM's rest)
+-- 2024
+   55 Rouville                     in CMM    10287  outside    29362  MRC    39649  share inside  25.9 %
+   57 La Vallée-du-Richelieu       in CMM   103123  outside     9975  MRC   113098  share inside  91.2 %
+   58 Longueuil                    in CMM   293272  outside        0  MRC   293272  share inside 100.0 %
+   59 Marguerite-D'Youville        in CMM    72521  outside        0  MRC    72521  share inside 100.0 %
+   60 L'Assomption                 in CMM    96429  outside     8459  MRC   104888  share inside  91.9 %
+   64 Les Moulins                  in CMM   143870  outside        0  MRC   143870  share inside 100.0 %
+   67 Roussillon                   in CMM   146690  outside     6442  MRC   153132  share inside  95.8 %
+   70 Beauharnois-Salaberry        in CMM    13074  outside    51754  MRC    64828  share inside  20.2 %
+   71 Vaudreuil-Soulanges          in CMM    99294  outside    43597  MRC   142891  share inside  69.5 %
+   72 Deux-Montagnes               in CMM    84805  outside     2751  MRC    87556  share inside  96.9 %
+   73 Thérèse-De Blainville        in CMM   130449  outside        0  MRC   130449  share inside 100.0 %
+   74 Mirabel                      in CMM    61000  outside        0  MRC    61000  share inside 100.0 %
+   rest of CMM 1254814; of which in MRCs only partly inside 553702 (44.1 %); those MRCs' parts outside the CMM 152340; whole-MRC set 1407154 (+12.1 % over the CMM's rest)
+
+=== 2024 and 2011 by 1931 census division (old county) of today's municipality: CMM part / whole ===
+-- 2011 (whole = municipalities of regions 06, 13-16 only)
+   Île-de-Montréal        CMM part   899221  whole old county   899221  share 100.0 %
+   Chambly                CMM part   293456  whole old county   293456  share 100.0 %
+   Île-Jésus              CMM part   270565  whole old county   270565  share 100.0 %
+   Terrebonne             CMM part   196847  whole old county   330326  share  59.6 %
+   L'Assomption           CMM part   120945  whole old county   141593  share  85.4 %
+   Deux-Montagnes         CMM part   111972  whole old county   126058  share  88.8 %
+   Verchères              CMM part    84411  whole old county    88800  share  95.1 %
+   Laprairie              CMM part    78856  whole old county    85784  share  91.9 %
+   Vaudreuil              CMM part    72695  whole old county    83259  share  87.3 %
+   Châteauguay            CMM part    41982  whole old county    58776  share  71.4 %
+   Rouville               CMM part    32292  whole old county    57481  share  56.2 %
+   Beauharnois            CMM part     9893  whole old county    44911  share  22.0 %
+   Soulanges              CMM part     6977  whole old county    29296  share  23.8 %
+-- 2024 (whole = municipalities of regions 06, 13-16 only)
+   Île-de-Montréal        CMM part   995776  whole old county   995776  share 100.0 %
+   Chambly                CMM part   341665  whole old county   341665  share 100.0 %
+   Île-Jésus              CMM part   308593  whole old county   308593  share 100.0 %
+   Terrebonne             CMM part   229291  whole old county   404023  share  56.8 %
+   Deux-Montagnes         CMM part   145805  whole old county   166515  share  87.6 %
+   L'Assomption           CMM part   141457  whole old county   180923  share  78.2 %
+   Verchères              CMM part   100196  whole old county   105004  share  95.4 %
+   Laprairie              CMM part    95362  whole old county   104267  share  91.5 %
+   Vaudreuil              CMM part    90522  whole old county   103693  share  87.3 %
+   Châteauguay            CMM part    51328  whole old county    72445  share  70.9 %
+   Rouville               CMM part    37342  whole old county    66704  share  56.0 %
+   Beauharnois            CMM part    13074  whole old county    57285  share  22.8 %
+   Soulanges              CMM part     8772  whole old county    39198  share  22.4 %

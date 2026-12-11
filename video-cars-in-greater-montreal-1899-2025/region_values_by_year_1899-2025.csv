@@ -1,0 +1,128 @@
+year,island,island_status,laval,laval_status,ring,ring_status,total,status_shown,ring_share_pct
+1899,1,a model,0,a model,0,interpolated or scaled (a model),1,interpolated value,0.0
+1900,2,a model,0,a model,0,interpolated or scaled (a model),2,interpolated value,0.0
+1901,4,a model,0,a model,1,interpolated or scaled (a model),5,interpolated value,20.0
+1902,8,a model,0,a model,1,interpolated or scaled (a model),9,interpolated value,11.11
+1903,15,a model,0,a model,2,interpolated or scaled (a model),17,interpolated value,11.76
+1904,29,a model,1,a model,4,interpolated or scaled (a model),34,interpolated value,11.76
+1905,55,a model,2,a model,7,interpolated or scaled (a model),64,interpolated value,10.94
+1906,106,a model,3,a model,14,interpolated or scaled (a model),123,interpolated value,11.38
+1907,205,a model,6,a model,27,interpolated or scaled (a model),238,interpolated value,11.34
+1908,266,a model,7,a model,35,interpolated or scaled (a model),308,interpolated value,11.36
+1909,387,a model,11,a model,50,interpolated or scaled (a model),448,interpolated value,11.16
+1910,619,a model,17,a model,81,interpolated or scaled (a model),717,interpolated value,11.3
+1911,1562,a model,44,a model,203,interpolated or scaled (a model),1809,interpolated value,11.22
+1912,2862,a model,80,a model,373,interpolated or scaled (a model),3315,interpolated value,11.25
+1913,4214,a model,118,a model,549,interpolated or scaled (a model),4881,interpolated value,11.25
+1914,4977,a model,139,a model,648,interpolated or scaled (a model),5764,interpolated value,11.24
+1915,5109,count as printed,143,a model,665,interpolated or scaled (a model),5917,interpolated value,11.24
+1916,6953,count as printed,194,a model,906,interpolated or scaled (a model),8053,interpolated value,11.25
+1917,9271,count as printed,259,a model,1208,interpolated or scaled (a model),10738,interpolated value,11.25
+1918,11153,count as printed,311,a model,1453,interpolated or scaled (a model),12917,interpolated value,11.25
+1919,13667,count as printed,382,a model,1780,interpolated or scaled (a model),15829,interpolated value,11.25
+1920,15972,count as printed,446,a model,2080,interpolated or scaled (a model),18498,interpolated value,11.24
+1921,22303,count as printed,623,a model,2905,interpolated or scaled (a model),25831,interpolated value,11.25
+1922,25893,count as printed,723,a model,3372,interpolated or scaled (a model),29988,interpolated value,11.24
+1923,29589,count as printed,826,a model,3854,interpolated or scaled (a model),34269,interpolated value,11.25
+1924,35685,count as printed,996,a model,4648,interpolated or scaled (a model),41329,interpolated value,11.25
+1925,40677,count as printed,1136,a model,5298,interpolated or scaled (a model),47111,interpolated value,11.25
+1926,46812,count as printed,1307,sum of published rows,6097,estimate from published counts of a larger area,54216,estimate from published counts of a larger area,11.25
+1927,54815,count as printed,1380,sum of published rows,7454,estimate from published counts of a larger area,63649,estimate from published counts of a larger area,11.71
+1928,63940,count as printed,1853,sum of published rows,8360,estimate from published counts of a larger area,74153,estimate from published counts of a larger area,11.27
+1929,74075,count as printed,1756,sum of published rows,9904,estimate from published counts of a larger area,85735,estimate from published counts of a larger area,11.55
+1930,77875,count as printed,1782,sum of published rows,10172,estimate from published counts of a larger area,89829,estimate from published counts of a larger area,11.32
+1931,78484,count as printed,1823,sum of published rows,10564,estimate from published counts of a larger area,90871,estimate from published counts of a larger area,11.63
+1932,74459,count as printed,1755,sum of published rows,9837,estimate from published counts of a larger area,86051,estimate from published counts of a larger area,11.43
+1933,73393,count as printed,1796,sum of published rows,9485,estimate from published counts of a larger area,84674,estimate from published counts of a larger area,11.2
+1934,74450,count as printed,1800,sum of published rows,9725,estimate from published counts of a larger area,85975,estimate from published counts of a larger area,11.31
+1935,75168,count as printed,1857,sum of published rows,10189,estimate from published counts of a larger area,87214,estimate from published counts of a larger area,11.68
+1936,80664,count as printed,2194,sum of published rows,11588,estimate from published counts of a larger area,94446,estimate from published counts of a larger area,12.27
+1937,83990,count as printed,2285,sum of published rows,12460,estimate from published counts of a larger area,98735,estimate from published counts of a larger area,12.62
+1938,85333,count as printed,2415,sum of published rows,13448,estimate from published counts of a larger area,101196,estimate from published counts of a larger area,13.29
+1939,87080,a model,2601,sum of published rows,14319,estimate from published counts of a larger area,104000,interpolated value,13.77
+1940,88895,a model,2701,sum of published rows,15663,estimate from published counts of a larger area,107259,interpolated value,14.6
+1941,89738,count as printed,3267,published count,17391,estimate from published counts of a larger area,110396,estimate from published counts of a larger area,15.75
+1942,87436,a model,2515,published count,16459,estimate from published counts of a larger area,106410,interpolated value,15.47
+1943,82350,the total less Laval's part (a model): for the dots only,2533,a model: for the dots only,17416,estimate from published counts of a larger area,102299,estimate from published counts of a larger area,17.02
+1944,81908,the total less Laval's part (a model): for the dots only,2587,a model: for the dots only,17623,estimate from published counts of a larger area,102118,estimate from published counts of a larger area,17.26
+1945,82731,the total less Laval's part (a model): for the dots only,2680,a model: for the dots only,17890,estimate from published counts of a larger area,103301,estimate from published counts of a larger area,17.32
+1946,94476,the total less Laval's part (a model): for the dots only,2818,a model: for the dots only,19185,estimate from published counts of a larger area,116479,estimate from published counts of a larger area,16.47
+1947,111119,count as printed,3007,published count,17080,estimate from published counts of a larger area,131206,estimate from published counts of a larger area,13.02
+1948,121022,count as printed,3712,published count,21173,estimate from published counts of a larger area,145907,estimate from published counts of a larger area,14.51
+1949,128096,count as printed,4935,published count,26777,estimate from published counts of a larger area,159808,estimate from published counts of a larger area,16.76
+1950,145576,count as printed,5501,published count,31821,estimate from published counts of a larger area,182898,estimate from published counts of a larger area,17.4
+1951,169672,count as printed,6226,published count,36448,estimate from published counts of a larger area,212346,estimate from published counts of a larger area,17.16
+1952,195249,count as printed,6910,published count,41619,estimate from published counts of a larger area,243778,estimate from published counts of a larger area,17.07
+1953,209061,count as printed,7381,published count,44859,estimate from published counts of a larger area,261301,estimate from published counts of a larger area,17.17
+1954,221250,a model,10886,a model,56697,interpolated or scaled (a model),288833,interpolated value,19.63
+1955,237064,count as printed,15246,published count,72389,estimate from published counts of a larger area,324699,estimate from published counts of a larger area,22.29
+1956,272624,count as printed,14980,a model,79480,estimate from published counts of a larger area,367084,estimate from published counts of a larger area,21.65
+1957,331499,count as printed,14719,published count,53217,estimate from published counts of a larger area,399435,estimate from published counts of a larger area,13.32
+1958,360939,count as printed,18873,published count,61649,estimate from published counts of a larger area,441461,estimate from published counts of a larger area,13.96
+1959,320210,count as printed,22226,published count,75843,estimate from published counts of a larger area,418279,estimate from published counts of a larger area,18.13
+1960,321012,a model,24882,a model,86074,interpolated or scaled (a model),431968,interpolated value,19.93
+1961,323372,a model,27610,a model,96739,interpolated or scaled (a model),447721,interpolated value,21.61
+1962,327241,a model,30393,a model,107756,interpolated or scaled (a model),465390,interpolated value,23.15
+1963,332584,a model,33217,a model,119050,interpolated or scaled (a model),484851,interpolated value,24.55
+1964,339384,a model,36074,a model,130558,interpolated or scaled (a model),506016,interpolated value,25.8
+1965,347636,a model,38961,a model,142231,interpolated or scaled (a model),528828,interpolated value,26.9
+1966,357345,a model,41883,a model,154043,interpolated or scaled (a model),553271,interpolated value,27.84
+1967,368525,a model,44850,a model,165991,interpolated or scaled (a model),579366,interpolated value,28.65
+1968,381197,a model,47882,a model,178095,interpolated or scaled (a model),607174,interpolated value,29.33
+1969,395386,a model,51007,a model,190409,interpolated or scaled (a model),636802,interpolated value,29.9
+1970,411121,a model,54262,a model,203013,interpolated or scaled (a model),668396,interpolated value,30.37
+1971,428432,a model,57694,a model,216022,interpolated or scaled (a model),702148,interpolated value,30.77
+1972,447346,a model,61360,a model,229586,interpolated or scaled (a model),738292,interpolated value,31.1
+1973,467888,a model,65332,a model,243895,interpolated or scaled (a model),777115,interpolated value,31.38
+1974,490076,a model,69697,a model,259184,interpolated or scaled (a model),818957,interpolated value,31.65
+1975,513919,a model,74560,a model,275738,interpolated or scaled (a model),864217,interpolated value,31.91
+1976,539416,a model,80051,a model,293902,interpolated or scaled (a model),913369,interpolated value,32.18
+1977,566546,a model,86329,a model,314098,interpolated or scaled (a model),966973,interpolated value,32.48
+1978,595275,a model,93590,a model,336837,interpolated or scaled (a model),1025702,interpolated value,32.84
+1979,625543,a model,102082,a model,362745,interpolated or scaled (a model),1090370,interpolated value,33.27
+1980,657264,count as printed,112119,published count,392598,estimate from published counts of a larger area,1161981,estimate from published counts of a larger area,33.79
+1981,701053,count as printed,125615,published count,426943,estimate from published counts of a larger area,1253611,estimate from published counts of a larger area,34.06
+1982,697488,count as printed,130065,published count,431884,estimate from published counts of a larger area,1259437,estimate from published counts of a larger area,34.29
+1983,696020,count as printed,133856,published count,444175,estimate from published counts of a larger area,1274051,estimate from published counts of a larger area,34.86
+1984,696296,count as printed,137180,published count,454773,estimate from published counts of a larger area,1288249,estimate from published counts of a larger area,35.3
+1985,701643,count as printed,143144,published count,469920,estimate from published counts of a larger area,1314707,estimate from published counts of a larger area,35.74
+1986,737384,count as printed,155204,published count,505881,estimate from published counts of a larger area,1398469,estimate from published counts of a larger area,36.17
+1987,762184,count as printed,166078,published count,541900,estimate from published counts of a larger area,1470162,estimate from published counts of a larger area,36.86
+1988,776802,count as printed,172194,published count,569266,estimate from published counts of a larger area,1518262,estimate from published counts of a larger area,37.49
+1989,776535,a model,175784,a model,589333,interpolated or scaled (a model),1541652,interpolated value,38.23
+1990,775811,a model,178813,a model,607836,interpolated or scaled (a model),1562460,interpolated value,38.9
+1991,774745,a model,181386,a model,624978,interpolated or scaled (a model),1581109,interpolated value,39.53
+1992,773453,a model,183620,a model,641016,interpolated or scaled (a model),1598089,interpolated value,40.11
+1993,772049,a model,185643,a model,656254,interpolated or scaled (a model),1613946,interpolated value,40.66
+1994,770648,a model,187588,a model,671037,interpolated or scaled (a model),1629273,interpolated value,41.19
+1995,769362,a model,189595,a model,685748,interpolated or scaled (a model),1644705,interpolated value,41.69
+1996,768305,a model,191811,a model,700808,interpolated or scaled (a model),1660924,interpolated value,42.19
+1997,767589,a model,194389,a model,716677,interpolated or scaled (a model),1678655,interpolated value,42.69
+1998,767325,count as printed,197492,published count,733854,estimate from published counts of a larger area,1698671,estimate from published counts of a larger area,43.2
+1999,783363,count as printed,201565,published count,751739,estimate from published counts of a larger area,1736667,estimate from published counts of a larger area,43.29
+2000,797757,count as printed,206168,published count,767761,estimate from published counts of a larger area,1771686,estimate from published counts of a larger area,43.34
+2001,808517,count as printed,211563,published count,789011,estimate from published counts of a larger area,1809091,estimate from published counts of a larger area,43.61
+2002,821082,count as printed,217546,published count,813757,estimate from published counts of a larger area,1852385,estimate from published counts of a larger area,43.93
+2003,843514,count as printed,225431,published count,850481,estimate from published counts of a larger area,1919426,estimate from published counts of a larger area,44.31
+2004,853627,count as printed,232308,published count,883640,estimate from published counts of a larger area,1969575,estimate from published counts of a larger area,44.86
+2005,861727,count as printed,236770,published count,908129,estimate from published counts of a larger area,2006626,estimate from published counts of a larger area,45.26
+2006,868012,count as printed,241485,published count,930633,estimate from published counts of a larger area,2040130,estimate from published counts of a larger area,45.62
+2007,878131,count as printed,246440,published count,958714,estimate from published counts of a larger area,2083285,estimate from published counts of a larger area,46.02
+2008,884590,count as printed,251942,published count,986065,estimate from published counts of a larger area,2122597,estimate from published counts of a larger area,46.46
+2009,894407,count as printed,257197,published count,1008021,estimate from published counts of a larger area,2159625,estimate from published counts of a larger area,46.68
+2010,897827,count as printed,266512,published count,1033214,estimate from published counts of a larger area,2197553,estimate from published counts of a larger area,47.02
+2011,899221,count as printed,270565,published count,1050326,count,2220112,published count,47.31
+2012,904203,count as printed,274886,published count,1068788,count,2247877,published count,47.55
+2013,916666,count as printed,279983,published count,1089313,count,2285962,published count,47.65
+2014,925277,count as printed,282113,published count,1102466,count,2309856,published count,47.73
+2015,938079,count as printed,284860,published count,1118608,count,2341547,published count,47.77
+2016,952528,count as printed,288800,published count,1136274,count,2377602,published count,47.79
+2017,968201,count as printed,295437,published count,1162213,count,2425851,published count,47.91
+2018,969984,count as printed,297038,published count,1176746,count,2443768,published count,48.15
+2019,980834,count as printed,301014,published count,1197197,count,2479045,published count,48.29
+2020,983230,count as printed,304526,published count,1216914,count,2504670,published count,48.59
+2021,1007274,count as printed,307938,published count,1237636,count,2552848,published count,48.48
+2022,1006015,count as printed,309508,published count,1244040,count,2559563,published count,48.6
+2023,998639,count as printed,308821,published count,1256562,count,2564022,published count,49.01
+2024,995777,count as printed,308593,published count,1254814,count,2559184,published count,49.03
+2025,995692,count as printed,310449,published count,1270937,estimate from published counts of a larger area,2577078,estimate from published counts of a larger area,49.32

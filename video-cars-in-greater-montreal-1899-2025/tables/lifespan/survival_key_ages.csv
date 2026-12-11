@@ -1,0 +1,13 @@
+version,group,age_50pct_first_at_or_below,age_50pct_interpolated,age_10pct_first_at_or_below,age_10pct_interpolated,age_5pct_first_at_or_below,age_5pct_interpolated,age_1pct_first_at_or_below,age_1pct_interpolated
+"latest five, 2019->2024",automobiles and light trucks,15,14.34,24,23.66,never (40+ hazard is 0),,never (40+ hazard is 0),
+"latest five, 2019->2024",motorcycles and mopeds,25,24.48,"140 (past 60, by the 40+ hazard)",139.74,"225 (past 60, by the 40+ hazard)",224.5,"422 (past 60, by the 40+ hazard)",421.3
+"latest five, 2019->2024",off-road vehicles,25,24.52,"268 (past 60, by the 40+ hazard)",267.62,"417 (past 60, by the 40+ hazard)",416.54,"763 (past 60, by the 40+ hazard)",762.33
+"latest five, 2019->2024","buses, heavy and other",18,17.69,"61 (past 60, by the 40+ hazard)",60.92,"85 (past 60, by the 40+ hazard)",84.25,"139 (past 60, by the 40+ hazard)",138.43
+"all transitions, 2011->2024",automobiles and light trucks,14,13.17,21,20.66,25,24.26,never (40+ hazard is 0),
+"all transitions, 2011->2024",motorcycles and mopeds,21,20.47,40,39.34,"95 (past 60, by the 40+ hazard)",94.08,"226 (past 60, by the 40+ hazard)",225.29
+"all transitions, 2011->2024",off-road vehicles,22,21.43,"128 (past 60, by the 40+ hazard)",127.61,"209 (past 60, by the 40+ hazard)",208.72,"398 (past 60, by the 40+ hazard)",397.05
+"all transitions, 2011->2024","buses, heavy and other",19,18.64,"76 (past 60, by the 40+ hazard)",75.98,"106 (past 60, by the 40+ hazard)",105.82,"176 (past 60, by the 40+ hazard)",175.09
+"sensitivity: latest five, 2023-2024 group counts scaled to published totals",automobiles and light trucks,15,14.34,24,23.65,never (40+ hazard is 0),,never (40+ hazard is 0),
+"sensitivity: latest five, 2023-2024 group counts scaled to published totals",motorcycles and mopeds,26,25.95,"209 (past 60, by the 40+ hazard)",208.02,"336 (past 60, by the 40+ hazard)",335.55,"632 (past 60, by the 40+ hazard)",631.65
+"sensitivity: latest five, 2023-2024 group counts scaled to published totals",off-road vehicles,26,25.32,"384 (past 60, by the 40+ hazard)",383.45,"597 (past 60, by the 40+ hazard)",596.58,"1092 (past 60, by the 40+ hazard)",1091.46
+"sensitivity: latest five, 2023-2024 group counts scaled to published totals","buses, heavy and other",22,21.61,"93 (past 60, by the 40+ hazard)",92.51,"129 (past 60, by the 40+ hazard)",128.2,"212 (past 60, by the 40+ hazard)",211.1
