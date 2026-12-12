@@ -29,7 +29,7 @@ motor vehicle registered in the 82 municipalities of the Communauté métropolit
 English title « Cars in Greater Montréal, 1899–2025 » (unchanged from the posted version). Signed « OpenMobilityData
 MTL ».
 
-- Video link: to be added when posted
+- Video: https://youtu.be/SVOv3ZPc0j0 (English, « Cars in Greater Montréal, 1899–2025 »); https://youtu.be/BdSiLoHEsLE (French, « L'automobile dans le Grand Montréal, 1899–2025 »), posted December 11, 2026
 - The version without these additions (posted December 9, 2026): https://youtu.be/bs-Gr-v9608
 
 **In short: in the years to 2025 the number shown is a published count where one was found, and elsewhere an
