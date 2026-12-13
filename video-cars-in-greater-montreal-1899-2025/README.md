@@ -319,7 +319,7 @@ covered 38.5 km in 181 frames with an 18 km view.
   and the names: 550 pixels right and 262 pixels down on the screen (the camera 1,948 m left and 928 m up on the
   turned map), eased in over the last 2 seconds of the zoom (frames 2834–2893), held over the hold (2894–2953) and
   eased out over the pan's first 2 seconds (2954–3013). The path itself does not change.
-- **Names in the markers' area.** The municipality under the centre of the view (the Institut's outlines) and, inside
+- **Names in the markers' area.** The municipality under the centre of the view (Statistics Canada's census subdivision outlines) and, inside
   the municipality of Montréal, the borough (the City's outlines), with the road followed: Mirabel, Boisbriand,
   Laval, Ahuntsic-Cartierville, Saint-Laurent, Mont-Royal, Côte-des-Neiges–Notre-Dame-de-Grâce, Westmount,
   Ville-Marie, Le Plateau-Mont-Royal, Villeray–Saint-Michel–Parc-Extension; « Autoroute 15 », « Autoroute 40 »,
@@ -702,7 +702,9 @@ to its sources.
   2011–2022, CC BY 4.0, and the tables released under the Act for 2023–2025, file 03.06.35334).
 - Fuel: the SAAQ's open data, field TYP_CARBU, and its documentation (`vehicules-circulation-documentation.pdf`);
   the published tables of 2023–2025 (file 03.06.35334).
-- The 82: Institut de la statistique du Québec, geographic code of July 31, 2025.
+- The 82: Institut de la statistique du Québec, geographic code of July 31, 2025. Their outlines: Statistics
+  Canada, 2021 Census, census subdivision boundary file (`lcsd000a21a_e`), the 82 kept by their codes (corrected
+  December 13, 2026: this page first called them « the Institut's outlines »).
 - Buildings: Ville de Montréal, property assessment roll (open data); Québec, ministère des Affaires municipales et
   de l'Habitation, « Rôles d'évaluation foncière du Québec géoréférencés », 2026 (Données Québec, CC BY 4.0).
 - Households: Statistics Canada, 2021 Census. Postal areas: DMTI Spatial, CanMap Postal Code Suite, under licence,
