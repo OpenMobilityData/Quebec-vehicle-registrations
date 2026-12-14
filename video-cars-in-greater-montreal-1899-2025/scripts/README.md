@@ -29,6 +29,7 @@ soundtrack's draft tracks and the French texts are not published (the page descr
 | `enhanced/age40/age40_exits.py` | the age-40 rule applied to each dot (into `VLR_CACHE`) and `../tables/age40/` |
 | `enhanced/path/build_path.py`, `enhanced/path/stills_path.py` | the path, its corners, the camera plan and the names along it (`../tables/path/`) |
 | `enhanced/render/build_video_region_enhanced.py`, `enhanced/render/strings_enhanced_en.py` | the frame plan, the frames and the video (`../tables/render/`); every new text on the frames |
+| `scenario/additions_scenario_figure.py` | the figure of the scenario of vehicles added after 2025 (`../figures/additions_scenario_en.png` and `.svg`), from `../tables/additions_scenario_2026_2066.csv` and `../tables/age40/exits_by_year.csv`; unlike the others, this program reads only tables of this folder and runs from it |
 
 **Placeholders** (none of these inputs or working folders is in this repository):
 

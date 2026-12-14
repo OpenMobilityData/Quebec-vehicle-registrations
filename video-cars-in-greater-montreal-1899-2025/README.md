@@ -32,6 +32,13 @@ MTL ».
 - Video: https://youtu.be/SVOv3ZPc0j0 (English, « Cars in Greater Montréal, 1899–2025 »); https://youtu.be/BdSiLoHEsLE (French, « L'automobile dans le Grand Montréal, 1899–2025 »), posted December 11, 2026
 - The version without these additions (posted December 9, 2026): https://youtu.be/bs-Gr-v9608
 
+**The interactive application.** « Cars in Greater Montréal, 1899–2025 », at https://autos.openmobilitydata.ca
+(source: https://github.com/OpenMobilityData/Greater-Montreal-vehicles), shows the same record in the browser, in
+English and French, with four tabs: Map, Density, Charts, Method. Its dots are drawn in the browser from counts by
+50 m cell: its files hold no position finer than the cell, and each dot is drawn at a random place inside its cell.
+It carries one thing the video does not: on its chart of the model after 2025, a scenario of vehicles added after
+2025 (section 7.8).
+
 **In short: in the years to 2025 the number shown is a published count where one was found, and elsewhere an
 estimate from counts of larger areas or an interpolation between counts; the fuel class of a dot is drawn at random
 among the dots of its municipality, so that only the counts by class in each municipality at each year end follow
@@ -502,6 +509,162 @@ rates of 2022–2024), not a cohort table: people born in 1969 will live their l
 and lived their earlier ones under higher rates; migration is not in a life table. **The line compares lifespans,
 not shares:** at that date the vehicles of 2025 are at zero, and the people born in 1969 at about nine in ten.
 
+### 7.8 A scenario of vehicles added after 2025 (the application's chart only)
+
+**What it is, and where it is shown.** The video adds no vehicle after 2025 (sections 7.1 to 7.7). The application's
+chart « After 2025: the vehicles of 2025 that remain, and a scenario of vehicles added » (Charts tab) draws, beside
+the trace of the vehicles of 2025 still registered (the table of section 7.6), a second trace: the vehicles added
+after 2025 and still registered, under one stated rule. It is on that chart only: not in the video, and not on the
+application's map. Wherever its numbers are shown, this fixed line is shown with them: « A scenario, not a forecast:
+vehicles added each year at the average counted in 2012–2024, leaving at the model's rates. »
+
+**Why the additions are counted net, by model-year cohort.** The SAAQ's year-end files carry no vehicle identifier:
+a vehicle cannot be followed from one file to the next. A cohort can: the vehicles of one model year, counted at
+each year end. For each year Y from 2012 to 2024, for the 82 together and every type of vehicle:
+
+- **net additions (Y)** = the sum, over the model-year cohorts that are larger at the end of Y than at the end of
+  Y−1, of their growth;
+- **net departures (Y)** = the sum, over the cohorts that are smaller, of their fall.
+
+Both are **floors**: inside a cohort, arrivals and departures cancel (a cohort that gained 100 vehicles and lost 30
+in a year shows 70 added and none departed). A move into the 82 counts as an addition and a move out of the 82 as a
+departure; a move inside the 82 counts as neither. So the additions are not sales and not first registrations: they
+include used vehicles arriving and moves into the 82. The rows kept are those with a usable model year (left out: no
+model year, or one below 1900; a model year above the file's year + 1): in the 82 the rows left out are 7,200 in
+2011, rising to 9,648 in 2022, then 200 in 2023 and 249 in 2024, which is why the totals of the table file are
+below those of section 2. A vehicle's municipality is the recorded code in 2011–2022 and the municipality's name in
+the files of 2023–2024. **Nothing is counted for 2025:** there is no vehicle-by-vehicle file for that year (section
+7.2).
+
+| Year | Net additions | Net departures |
+|---|---:|---:|
+| 2012 | 186,303 | 158,675 |
+| 2013 | 190,127 | 152,203 |
+| 2014 | 189,578 | 165,575 |
+| 2015 | 198,706 | 167,362 |
+| 2016 | 192,278 | 156,525 |
+| 2017 | 194,387 | 146,643 |
+| 2018 | 195,699 | 177,924 |
+| 2019 | 192,529 | 157,428 |
+| 2020 | 153,747 | 128,361 |
+| 2021 | 183,759 | 135,866 |
+| 2022 | 160,780 | 154,328 |
+| 2023 | 170,128 | 156,221 |
+| 2024 | 183,101 | 187,989 |
+| Mean of the thirteen years | 183,932 | |
+
+The table file, [`tables/net_additions_departures_2012-2024.csv`](tables/net_additions_departures_2012-2024.csv),
+also gives the totals at both year ends, their change, the number of cohorts that grew and shrank, and the basis of
+the municipality in each year.
+
+**The checks made on this table.**
+
+- Net additions − net departures = the change of the total, in each of the 13 years.
+- The rows kept plus the rows left out, in the 82, equal to the vehicle the sum over the 82 of this repository's
+  municipal table ([`../derived/tables/vehicles_by_municipality.csv`](../derived/tables/vehicles_by_municipality.csv))
+  in each of the 14 years 2011–2024. Against the column `total` of
+  [`region_values_by_year_1899-2025.csv`](region_values_by_year_1899-2025.csv): equal in 2011–2023; for 2024 that
+  table reads 2,559,184 and the municipal rows give 2,559,183 (its island figure is the SAAQ's published regional
+  count).
+- A second computation that shares no code with the first (one database query straight on the files, with its own
+  join and filters): 78 cells (13 years × totals, additions, departures, cohorts that grew, cohorts that shrank)
+  equal to the vehicle.
+- Three sensitivities, each defined before any number was read:
+  - with cohorts cut finer, by model year × vehicle group (the four groups of section 7.3, and a fifth cell for the
+    vehicles to which the inference of 2023–2024 gives no type), both floors rise, as finer cells net less: in
+    2012–2022 and 2024 the additions are 0.0 to 0.8 % above the table's and the departures 0.0 to 1.1 % above; in
+    2023 they are 5.2 % and 5.7 % above, which measures the change of source of the files in that year more than
+    vehicles;
+  - the cohorts of model year Y−1 or later are 99.76 to 99.99 % of the net additions; older cohorts that grew add
+    19 to 412 vehicles a year;
+  - without the cohorts aged 40 or more at the end of Y, the additions are 99.77 to 99.99 % of the table's (19 to
+    387 vehicles removed) and the departures 99.36 to 99.97 % (47 to 1,203 removed; the 1,203 in 2024).
+
+**The scenario's rule.**
+
+- **How many.** In each year from 2026 to 2066, a constant number of vehicles is added: 183,932, the mean of the
+  thirteen years of the table (their sum is 2,391,122; the scenario's table writes 183932.462). A band goes from
+  153,747 a year (2020, the lowest year counted) to 198,706 (2015, the highest). The band is the range of the
+  counted years only: it carries no uncertainty of the departure rates.
+- **Which vehicles.** The split of a year's additions by vehicle group and by age at the year end when they are
+  first counted is that of the additions counted in 2012–2024, pooled, in cells of model year × vehicle group, and
+  is the same every year: automobiles and light trucks 91.053 %; buses, heavy and other 4.572 %; motorcycles and
+  mopeds 2.507 %; off-road vehicles 1.868 %. By age (the year − the model year): −1 (a model year one ahead of the
+  year) 20.872 %; 0: 76.403 %; 1: 2.478 %; 2: 0.064 %; 3 to 39: 0.075 %; 40 or more: 0.1078 %.
+- **How they leave.** By the same pooled departure rates as the vehicles of 2025 (section 7.3: by group and age,
+  the transitions of 2011→2024 together; a rate set to 0 stays 0), and by the same exit at 40 years of age (section
+  7.5): a vehicle is in the trace at a year end only while its age there is under 40. The additions already aged 40
+  or more when counted (the 0.1078 % above) are never in the trace, so a year's 183,932 put 183,734 vehicles in the
+  trace at their own year end.
+- **The additions with no vehicle group.** In the files of 2023–2024, 9,852 of the 2,404,660 additions counted by
+  model year × group over 2012–2024 (0.41 %: 7,757 in 2023 and 2,095 in 2024) are vehicles to which the inference
+  gives no type: they are in no group and have no departure rate. They are left out of the split (the shares of the
+  four groups add to 1; the number added each year is not changed). The alternative, spreading them over the four
+  groups in proportion to the groups' additions at the same age, moves the trace by at most 1,847 vehicles (0.08 %)
+  at any year end at the central rate. (The 2,404,660 is the pooled sum by model year × group, slightly above the
+  table's 2,391,122, as finer cells net less; only its shares are used.)
+- **The values.** They are computed from the rates directly and carry decimals; they are not draws of whole
+  vehicles, as the dots are. At the end of 2025 no vehicle has been added after 2025: each trace starts from 0 at
+  that year end, which is not a row of the table.
+- **Checks.** With every rate set to zero and no exit at 40, the trace equals the number added × the years elapsed
+  at every year end, for the three rates. A second program that shares no code with the first gives the same 123
+  values (41 year ends × 3 rates) to within 0.0005 vehicle. For an automobile or light truck added at age 0, the
+  share still registered equals that of the departure rates' own table at each age compared (5, 10, 15, 20 and 30).
+  Applied to the vehicles of the end of 2025, the same rates and age rule give the model's own yearly values at
+  every year end from 2025 to 2066 (2,379,084.7 at the end of 2026, as in section 7.6).
+
+**The result.** The table
+[`tables/additions_scenario_2026_2066.csv`](tables/additions_scenario_2026_2066.csv) (a copy, byte for byte, of the
+table the application reads, `prep/sources/additions_scenario_2026_2066.csv` in its repository) gives, for each
+year end from 2026 to 2066 and for each of the three rates, the vehicles added after 2025 and still registered.
+
+| End of | Central (183,932 a year) | Low (153,747 a year) | High (198,706 a year) |
+|---|---:|---:|---:|
+| 2030 | 876,912 | 733,001 | 947,346 |
+| 2040 | 2,171,201 | 1,814,881 | 2,345,593 |
+| 2050 | 2,540,095 | 2,123,236 | 2,744,117 |
+| 2066 | 2,677,482 | 2,238,076 | 2,892,539 |
+
+At the central rate the trace crosses that of the vehicles of 2025 still registered between the ends of 2032 and
+2033: at the end of 2032, 1,188,598 added and still registered against 1,382,508 vehicles of 2025 remaining; at the
+end of 2033, 1,337,585 against 1,242,422. At the high rate the crossing is between the same two year ends; at the
+low rate, between the ends of 2033 and 2034. The trace rises at every year end, by 1,624 vehicles in the last year
+at the central rate.
+
+![After 2025: the vehicles of 2025 that remain, and a scenario of vehicles added](figures/additions_scenario_en.png)
+
+The figure ([`figures/additions_scenario_en.png`](figures/additions_scenario_en.png), with an SVG copy beside it)
+is drawn by [`scripts/scenario/additions_scenario_figure.py`](scripts/scenario/additions_scenario_figure.py), which
+reads only two tables of this folder: `tables/additions_scenario_2026_2066.csv` and, for the vehicles of 2025 still
+registered, the column `remaining` of `tables/age40/exits_by_year.csv`. Unlike the other programs of this folder, it
+runs from it.
+
+**What it is not.**
+
+- **It is not a forecast** of the vehicles that are added after 2025, of their number in any year, or of the size
+  of the fleet. It answers one question: if the same number of vehicles were added every year as on average in
+  2012–2024, and if they left at the model's rates, how many of them would still be registered at each year end.
+- **The two traces are not added together.** Their sum is not drawn in the application and is not given here, in
+  any table or figure.
+- **The number added is held constant** because nothing in the files supports another choice for the years after
+  2025; the band shows only the lowest and the highest year counted.
+- **No fuel split** of the added vehicles is made: a split would be a forecast of electrification.
+- **The number added is a net number** (a floor, by model-year cohort, moves into the 82 included): it is not a
+  count of vehicles registered for the first time.
+- **The departure rates are those of the method that failed its test** (section 7.4): fitted on 2011→2019, it
+  retired vehicles too fast after 2019. In the table above, the net departures counted in 2019–2023 run from
+  128,361 (2020) to 157,428 (2019), below the 183,555 vehicles that leave the model's picture in its first year
+  (2026; column `leaving_total` of `tables/age40/exits_by_year.csv`); those of 2024 do not: 187,989, the highest of
+  the thirteen years and the only year in which departures exceed additions (a change of the total of −4,888). The
+  two are not the same measure: the counted departures are those of all the vehicles of the 82, of every age; the
+  model's are those of the 2,562,510 vehicles under 40 of the end of 2025, exits at 40 included. With slower
+  departures the added trace would lie higher; that was not computed.
+- **2023 and 2024 come from the files released under the Act**, in which a vehicle's municipality is found from
+  its name, not a recorded code. In 2023 the rows left out for want of a model year fall from 9,648 to 200: of the
+  rise of 13,907 in the total kept that year, 4,459 is the rise of all the rows in the 82 and 9,448 is fewer rows
+  left out, which can only raise the additions or lower the departures of 2023. These two years enter the scenario
+  through the mean and through the pooled split.
+
 ## 8. Milestones « for orientation only »
 
 In the fade-out, the markers' area shows dates set in official texts, as the posted video shows historical events:
@@ -678,6 +841,19 @@ times of leaving:
 - Each dot's time of leaving is a random draw (counts within 1.74 standard deviations of the model's expected values).
 - The opacity is held at its 2025 value in this part, unlike the years to 2025.
 
+**The scenario of vehicles added after 2025 (the application's chart only; section 7.8):**
+- **A scenario, not a forecast.** The number added each year is held constant at the average counted in 2012–2024
+  (183,932; band 153,747 to 198,706, the lowest and the highest year counted) because nothing in the files supports
+  another choice; it is a net number by model-year cohort (a floor, moves into the 82 included), not a count of
+  vehicles registered for the first time. No fuel split is made. The two traces of the chart are not added
+  together, and their sum is given nowhere.
+- The added vehicles leave at the departure rates of the method that failed its test (section 7.4). The net
+  departures counted in 2019–2023 (128,361 to 157,428 a year) ran below the model's first year (183,555); those of
+  2024 (187,989) did not. With slower departures the trace would lie higher.
+- 2023 and 2024 come from the files released under the Act (municipality from the name; in 2023, 9,448 fewer rows
+  left out for want of a model year); 0.41 % of the additions counted by vehicle group, all of 2023–2024, have no
+  group and are left out of the split.
+
 **The milestones and the last lines:**
 - Dates set in plans, targets and goals, with their status as read on December 10, 2026; they can change, and the
   2035 target has. Québec's « zero-emission » counts plug-in hybrids and is a percentage of credits. Canada's 90 % is
@@ -738,6 +914,9 @@ that are not published are named as such):
 | [`tables/milestones/life_table_reading_2026-12-10.md`](tables/milestones/life_table_reading_2026-12-10.md) | the life-table figures |
 | `scripts/enhanced/render/strings_enhanced_en.py` | every new text on the frames |
 | [`tables/render/`](tables/render/): `frame_plan.csv`, `render_log_master.txt`, `checksums_master_v4.txt` (and the renderer's other tables, with `checksums_master_v3.txt` of the previous master); program `scripts/enhanced/render/build_video_region_enhanced.py`; not published: the working report | the parts and frames, the renderer's checks, the fuel segment, the bar chart, the Mirabel hold's offset, the master v4 (SHA-256 3d5ba273…) |
+| [`tables/net_additions_departures_2012-2024.csv`](tables/net_additions_departures_2012-2024.csv); not published: the working report and its programs (they read the SAAQ's vehicle files) | the net additions and departures by model-year cohort, 2012–2024 (section 7.8), their checks and sensitivities |
+| [`tables/additions_scenario_2026_2066.csv`](tables/additions_scenario_2026_2066.csv), a copy, byte for byte, of `prep/sources/additions_scenario_2026_2066.csv` in the application's repository (https://github.com/OpenMobilityData/Greater-Montreal-vehicles); not published: the working report and its programs | the scenario of vehicles added after 2025 (section 7.8): the three rates and the vehicles still registered at each year end; the split, the additions with no group, the checks |
+| [`figures/additions_scenario_en.png`](figures/additions_scenario_en.png), [`figures/additions_scenario_en.svg`](figures/additions_scenario_en.svg); program [`scripts/scenario/additions_scenario_figure.py`](scripts/scenario/additions_scenario_figure.py), which reads only the table above and `tables/age40/exits_by_year.csv` | the figure of section 7.8 |
 
 Not in any repository: the dots file and every layer of building or lot coordinates, the files of classes and times
 of leaving (`dot_class_events_v2.parquet`, `dot_retirements.parquet`, `dot_exits_age40.parquet`), and the SAAQ's
