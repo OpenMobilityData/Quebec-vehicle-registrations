@@ -627,7 +627,7 @@ times of leaving:
 
 **The record (as in the posted region video):**
 - Outside the island of Montréal and Laval the municipalities themselves are counted only in 2011–2024; before 2011
-  the ring's part is an estimate from counts of a larger area (56 years) or interpolated or scaled from the island
+  the ring's part is an estimate from counts of a larger area (55 years) or interpolated or scaled from the island
   (57 years), and its 2025 figure is an estimate.
 - The shares of 2011 are carried back to the old counties of 1926–1959; nothing tests them. The whole-county figure,
   the upper end, is about 40 to 45 % above the value used in 1926–1953 (39.4 to 45.1 % in the table). Counting the towns directly would give 5.6 to 9.8 %
