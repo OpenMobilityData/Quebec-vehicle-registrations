@@ -36,8 +36,10 @@ MTL ».
 (source: https://github.com/OpenMobilityData/Greater-Montreal-vehicles), shows the same record in the browser, in
 English and French, with four tabs: Map, Density, Charts, Method. Its dots are drawn in the browser from counts by
 50 m cell: its files hold no position finer than the cell, and each dot is drawn at a random place inside its cell.
-It carries one thing the video does not: on its chart of the model after 2025, a scenario of vehicles added after
-2025 (section 7.8).
+It differs from the video in two things: on its chart of the model after 2025, a scenario of vehicles added after
+2025 (section 7.8); and it draws the Autoroute Métropolitaine from 1960, the year La Presse of January 25, 1960
+(p. 3) reports that the section from boulevard Pie-IX to a point a little west of the Autoroute des Laurentides
+opened to traffic (January 24, 1960); the ministry's Répertoire des autoroutes du Québec gives 1959.
 
 **In short: in the years to 2025 the number shown is a published count where one was found, and elsewhere an
 estimate from counts of larger areas or an interpolation between counts; the fuel class of a dot is drawn at random
